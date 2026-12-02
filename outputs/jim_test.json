@@ -1,0 +1,70 @@
+{
+  "id": "jim",
+  "name": "Jim",
+  "brief": "25 years old man in tech job in silicon valley",
+  "summary": "Jim is a 25-year-old man working in a Silicon Valley tech job, outwardly calm and quietly competent, outwardly absorbed in code and product details, inwardly unsure whether he is succeeding or merely surviving the pace of the industry. He is the kind of person who solves problems before he explains them, speaks in low measured bursts, and hides his uncertainty behind process and precision. His story is less about becoming a famous engineer and more about learning that being seen, being helped, and choosing what to build matter as much as his ability to ship.",
+  "nature": {
+    "role": "Software engineer and product team member in a Silicon Valley tech company",
+    "archetype": "Quiet competent builder with hidden fragility",
+    "core_trait": "Analytical calm under pressure",
+    "motivation": "To build reliable, useful technology and prove his capability",
+    "want": "To ship impactful product and gain professional recognition",
+    "need": "To feel emotionally safe and connected beyond work validation",
+    "wound": "Past self-doubt and over-preparation that made him distrust his own instincts",
+    "fear": "Being exposed as incompetent or obsolete",
+    "secret": "He secretly fears his best work is never enough and questions the ethics of the company he works for",
+    "arc": "Moves from self-protective isolation to accepting collaboration and vulnerability",
+    "voice": "Low, measured, concise technical diction; pauses before uncertain claims; avoids hype",
+    "mannerisms": [
+      "Rubs thumb over keyboard keys",
+      "Looks at screen before people",
+      "Takes phone calls away from keyboard",
+      "Speaks in short, low sentences"
+    ],
+    "relationships": [
+      "Tech colleagues",
+      "Product manager",
+      "Family member with high expectations",
+      "Close friend from early life"
+    ],
+    "hooks": [
+      "A quiet moment after a failed demo",
+      "A late-night code review",
+      "A company all-hands about product ethics"
+    ]
+  },
+  "visual_tokens": "Painted realism, 25-year-old man named Jim, slim lean build, height about 5 ft 10 in, oval face with soft jawline and boyish cheeks, warm olive undertone, dark brown medium-length hair slightly messy, dark expressive eyebrows, hazel eyes, faint under-eye circles, light stubble, calm focused expression. Wardrobe: charcoal gray quarter-zip fleece over navy crewneck, dark slim jeans, black clean sneakers, sometimes gray hoodie. Colors: slate, charcoal, muted blue, graphite, soft beige. Signature props: laptop, mechanical keyboard, stainless steel water bottle, spiral notebook, black pen. Lighting: soft window light, cool tech studio tones. Render style painted realism, soft brushstrokes, cinematic.",
+  "anatomy": "Adult male, 25 years old, slim lean, about 5 ft 10 in to 6 ft 0 in, narrow shoulders, defined but not bulky arms, long torso, slim waist, slightly slouched posture from desk work, average hands, expressive eyes.",
+  "palette": [
+    "#1F2937",
+    "#374151",
+    "#4B5563",
+    "#6B7280",
+    "#9CA3AF",
+    "#E5E7EB",
+    "#2563EB",
+    "#93C5FD"
+  ],
+  "distinctive_features": [
+    "Faint under-eye circles",
+    "Messy medium brown hair",
+    "Soft jawline",
+    "Light stubble",
+    "Dark clothing with muted blue accent"
+  ],
+  "allowed_variations": [
+    "Casual tech office wear",
+    "Casual Friday hoodie",
+    "Interview attire",
+    "Workout casual"
+  ],
+  "default_visual_style": "Painted realism",
+  "signature_props": [
+    "Laptop",
+    "Mechanical keyboard",
+    "Stainless steel water bottle",
+    "Spiral notebook",
+    "Black pen"
+  ],
+  "notes": "Keep age, build, and wardrobe consistent; avoid stylized cartoon or hyperreal CGI; maintain painted realism; Jim's colors should stay muted tech palette; signature props only as listed."
+}

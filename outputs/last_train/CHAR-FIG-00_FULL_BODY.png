@@ -1,0 +1,18 @@
+# The Figure Full Body
+
+- **Asset ID:** `CHAR-FIG-00-FB`
+- **Type:** `character_full_body`
+- **Source ID:** `CHAR-FIG-00`
+- **Suggested file:** `CHAR-FIG-00_FULL_BODY.png`
+
+## Prompt
+
+Sketchbook ink-wash naturalism, The Figure recurring platform presence, seated silhouette, hat brim diameter 34 cm, coat hem mid-calf, hat crown 1.28 m, hands folded, two wash values, FACE-0 withheld, no motion lines, no supernatural FX.
+
+## Negative Prompt
+
+photorealism, 3D render, anime/manga eye, chibi, cel shading, neon, gradient airbrush, lens flare, glow/bloom, double shadows, opaque white paint, texture overlay, halftone dots, watermark, signature, logo, text other than sanctioned signage/notebook, extra fingers, modern devices, plastic packaging, branded clothing, Western medical machinery.
+
+## Notes
+
+Locked silhouette sheet.

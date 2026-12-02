@@ -1,0 +1,18 @@
+# Cracked Mirror reference
+
+- **Asset ID:** `REF-PRP-04`
+- **Type:** `prop`
+- **Source ID:** `PRP-04`
+- **Suggested file:** `ref_prp04_mirror.png`
+
+## Prompt
+
+[STYLE-GOTHIC-EU-01] [PRP-04] polished silvered bronze 0.7x1.4m oak frame 6cm, GRAVEMOSS tarnish edges, spider crack 7 radials 2 concentric rings from 18cm above centre, states: DORMANT crypt reflection, HOLLOW-SHOWING CH-05 P01 background, SPIDERED 8th radial salt broken
+
+## Negative Prompt
+
+glass mirror, accurate reflection, frame carving, more/less than 7 radials
+
+## Notes
+
+Silvered bronze not glass. Crack pattern locked. Reflection never accurate.

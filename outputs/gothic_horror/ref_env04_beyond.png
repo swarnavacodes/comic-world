@@ -1,0 +1,18 @@
+# The Beyond reference
+
+- **Asset ID:** `REF-ENV-04`
+- **Type:** `environment`
+- **Source ID:** `ENV-04`
+- **Suggested file:** `ref_env04_beyond.png`
+
+## Prompt
+
+[STYLE-GOTHIC-EU-01] [ENV-04] flat P01 VOID field, faint P03 horizon 60% height tilted 4° clockwise, no geometry, no figures, at most 5 P07 dust motes 20%
+
+## Negative Prompt
+
+any geometry, floor, walls, figures, light sources, colour
+
+## Notes
+
+Panel 5 background through sealed door

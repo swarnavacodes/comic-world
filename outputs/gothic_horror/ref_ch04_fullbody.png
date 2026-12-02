@@ -1,0 +1,18 @@
+# Choir of Four full body reference
+
+- **Asset ID:** `REF-CH-04-FB`
+- **Type:** `character_full_body`
+- **Source ID:** `CH-04`
+- **Suggested file:** `ref_ch04_fullbody.png`
+
+## Prompt
+
+[STYLE-GOTHIC-EU-01] [CH-04:CIRCLING] four figures turnaround, identical CRYPTINK wool hooded robes, hood peak 6cm, bone cords three knots, grey kid gloves, bare feet P09, hood interior VOID with 2mm P12 pinprick at 1.55m, heights 1.55/1.62/1.70/1.78m
+
+## Negative Prompt
+
+visible faces, individual marks, weapons, levitation, three or five figures
+
+## Notes
+
+Exactly four, identical, faces never visible

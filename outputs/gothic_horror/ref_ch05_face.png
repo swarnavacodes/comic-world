@@ -1,0 +1,18 @@
+# Hollow face reference
+
+- **Asset ID:** `REF-CH-05-FACE`
+- **Type:** `character_face`
+- **Source ID:** `CH-05`
+- **Suggested file:** `ref_ch05_face.png`
+
+## Prompt
+
+[STYLE-GOTHIC-EU-01] [CH-05] face closeup: no eyes smooth skin, 7 black stitches mouth, P04 vascular tracery temples throat, VELLUM skin, HOLLOW-GESTURING one hand raised palm out
+
+## Negative Prompt
+
+eyes, eyelids, open mouth, teeth, tongue, colour, specular, expression
+
+## Notes
+
+No eyes, mouth sewn shut, vascular tracery always visible

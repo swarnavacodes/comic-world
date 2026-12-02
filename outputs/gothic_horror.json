@@ -1,0 +1,2071 @@
+{
+  "title": "The Dead Remember",
+  "art_style_guide": "Gothic European horror. Painterly-ink hybrid: fully resolved drawing under a soft oil glaze. Everything rendered as if lit by one dying flame in a stone room. Depth from value collapse, not detail. Background falls to CRYPTINK within 4 metres. No glossy 3D, no cel shading, no anime line reduction, no flat vector, no photoreal skin pore detail.",
+  "characters": [
+    {
+      "id": "CH-01",
+      "name": "Aldric, the Oathbound",
+      "visual_tokens": "34-year-old male, 1.85m, knight-athletic build, shoulder span 0.52m, waist 0.78m. Left forearm 1.5cm shorter and rotated 8° from old break. Black hair #12100F shoulder-length (12cm), centre-left part, soaked to temples, three strands across right brow. Square jaw, wide mouth, thin lower lip. Nose broken once, bridge deviated 4mm right. Eyes grey-green #5E6E62, heavy upper lid. Scar 3cm through outer left eyebrow, hairless. Stubble uniform 2mm. Blackened half-plate: breastplate, pauldrons, vambraces, no helm, no greaves (mail chausses). 4-in-1 riveted mail coif pushed back. Oxblood #4A1119 surcoat, ankle-length back, swallowtail torn away below left knee, hem frayed, right shoulder seam split. 6cm umber #2A1D16 leather belt, brass #8A6A2E buckle. Fingerless mail gloves. Sword baldric left hip. Lead pilgrim badge PRP-09 on boot lace right ankle.",
+      "anatomy": "Human male, 2 arms / 2 legs / 10 fingers / 10 toes. No mutation, no extra anatomy in any state.",
+      "palette": [
+        "P02 CRYPTINK",
+        "P03 SLATE",
+        "P19 SILVER 15%",
+        "P14 OXBLOOD",
+        "#2A1D16 umber leather",
+        "P04 BRUISE",
+        "P09 BONE"
+      ],
+      "distinctive_features": [
+        "Shadow that lags and disobeys (FX-01)",
+        "When EYE-FLARE active, both irises replaced by P12 CANDLEGOLD pinpoints with no pupil",
+        "Left forearm 1.5cm shorter and rotated 8°",
+        "Scar through outer left eyebrow",
+        "Surcoat swallowtail torn below left knee"
+      ],
+      "allowed_variations": [
+        "BASE",
+        "BLOODSPATTER (dry, P14, right side only)",
+        "EYE-FLARE",
+        "KNEELING",
+        "SWINGING",
+        "SHADOW-LAG",
+        "TEAR-TRACKS (P10, 2% spec)"
+      ],
+      "default_visual_style": "Gothic European horror, painterly-ink hybrid, chiaroscuro lighting"
+    },
+    {
+      "id": "CH-02",
+      "name": "Lady Elowen, the Unrememberer",
+      "visual_tokens": "Apparent 58, 1.72m, stooped 3° forward, eyeline 1.63m. Gaunt 61kg, wrists 14cm, long-fingered hands 9.5cm middle finger. White-silver #D8D6CE hair, centre-parted, two 20cm strands framing face, rest in single 3-strand braid coiled twice at nape, fixed with plain silver pin. Long oval face, severe cheekbones, hollow temples. Deep-set eyes, irises clouded pearl #C9CBD0, pupils barely distinguishable (reads as blind). Thin lips, upper lip shadowed. Two vertical nasolabial cuts. 4cm pale brand over sternum (never visible). Floor-length charcoal wool #1A1A1F gown, high collar to jaw, 128 gores, hem 4cm off floor mud-darkened. Bell sleeves, cuff opening 22cm, lined P14. Widow's veil same charcoal, 90cm, falling to mid-back, worn up in Panels 1,4,5 and down over crown in Panel 3. Silver reliquary chain P19 at throat holding PRP-08. Four silver rings: index, middle, ring, little of left hand only. No shoes visible.",
+      "anatomy": "Human female, 2 arms / 2 legs / 10 fingers / 10 toes.",
+      "palette": [
+        "#1A1A1F wool",
+        "P19 SILVER",
+        "P20 SILVERSPEC 1%",
+        "P02 CRYPTINK",
+        "P09/P10 face light",
+        "P04 BRUISE",
+        "P17 VERDIGRIS 4%"
+      ],
+      "distinctive_features": [
+        "Never blinks on-panel",
+        "Left hand always the gesturing hand",
+        "Never touches Aldric",
+        "Veil worn up in Panels 1,4,5; down in Panel 3"
+      ],
+      "allowed_variations": [
+        "VEIL-UP",
+        "VEIL-DOWN",
+        "STAFF-RAISED",
+        "STAFF-GROUNDED",
+        "PRESENTING-CHALICE",
+        "WARNING (double-border bubble)"
+      ],
+      "default_visual_style": "Gothic European horror, painterly-ink hybrid, chiaroscuro lighting"
+    },
+    {
+      "id": "CH-03",
+      "name": "The Wraith of the Unremembered Knight",
+      "visual_tokens": "Non-corporeal revenant, human-derived, legs absent. Floats; crown at 2.10m, eyeline 1.85m, ground clearance of mist plume 0.10m. No legs, no knees, no feet below mid-thigh. Both femurs terminate at 40cm below hip inside shredded mail. From truncation down, body dissolves into tapering mist plume (FX-02 WRAITH-TRAIL) 55cm tall, wider at top, frayed into 5-7 tendrils. Exactly two arms. Hands 1.5x human length (22cm), five digits each (four fingers plus thumb), elongated, hairless, no nails, tendons exposed as P08 cords. Right hand skeletal; left hand gloved in rusted plate. Human skull proportions. No mandible - jaw is rusted steel plate hinged at both ears, hanging 3cm open, motionless. No teeth, no tongue. Mouth vertical void slit 4cm tall. Eyes: empty sockets, no eyeballs; single P12 CANDLEGOLD pinprick (3mm) at floor of each socket. Broken circlet fused into frontal bone, three points remaining. Rusted 15th-c. breastplate split vertically; through 4cm split, nine rib pairs visible each side, P09, no organs, no heart. Absent left pauldron. Absent right vambrace. Mail skirt shredded to 12cm. Full harness P16 RUST with P03 shadows; tabard VERDIGRIS #2F5D52, knee-length before truncation, sigil fully erased to blank field. Always unarmed. Hovers 0.10m off floor, never touches ground, casts no shadow. Moves by drifting.",
+      "anatomy": "Non-corporeal revenant, human-derived. No legs, no mandible, no teeth, no tongue, no eyeballs. Two arms, five digits per hand. Ribs visible through breastplate split.",
+      "palette": [
+        "P16 RUST 45%",
+        "P08 WRAITHPALLOR 20%",
+        "P09 BONE 10%",
+        "P17 VERDIGRIS 12%",
+        "P07 ASH (mist)",
+        "P12 CANDLEGOLD (eye pinpricks ≤0.5%)",
+        "P02 CRYPTINK (core shadow)"
+      ],
+      "distinctive_features": [
+        "No legs - mist plume from mid-thigh",
+        "Rusted steel jaw plate hinged at ears",
+        "Empty eye sockets with P12 pinpricks",
+        "Broken circlet fused to frontal bone",
+        "Nine rib pairs visible through breastplate split",
+        "Sigil erased to blank field",
+        "Casts no shadow, hovers 0.10m"
+      ],
+      "allowed_variations": [
+        "RISING",
+        "CLAWING-ALTAR",
+        "DRIFTING",
+        "LAUGHING (jaw plate drops 2cm, sockets flare)",
+        "DISSIPATING"
+      ],
+      "default_visual_style": "Gothic European horror, painterly-ink hybrid, chiaroscuro lighting, non-corporeal rendering"
+    },
+    {
+      "id": "CH-04",
+      "name": "The Choir of Four",
+      "visual_tokens": "Always exactly four. Heights 1.55/1.62/1.70/1.78m clockwise from coffin head. Indistinct under robe; shoulders 0.42-0.48m. Faces never visible - inside each hood: flat P01 VOID, no features, with one 2mm P12 pinprick at 1.55m height. Identical floor-length hooded robe, P02 CRYPTINK wool, hood peak 6cm forward, sleeves wide hanging past hands. Bone #C8C1AF knotted cord at waist, three knots. Grey kid gloves #6B6E73. Bare feet, P09, ash-grey.",
+      "anatomy": "Four human-derived bipeds, hidden. Hands 5 digits.",
+      "palette": [
+        "P02 70%",
+        "P01 (hood interior) 12%",
+        "P09 (cord, feet) 10%",
+        "P12 0.2%"
+      ],
+      "distinctive_features": [
+        "Exactly four figures, never three or five",
+        "Faces never visible - VOID interior with single P12 pinprick",
+        "Identical robes and positioning"
+      ],
+      "allowed_variations": [
+        "CIRCLING",
+        "CANTOR-MOUTHS-OPEN (hood interior widens 2cm, pinprick brightens)",
+        "SCATTERED (Panel 3 only)"
+      ],
+      "default_visual_style": "Gothic European horror, painterly-ink hybrid, chiaroscuro lighting"
+    },
+    {
+      "id": "CH-05",
+      "name": "The Hollow (Mirror Double of Aldric)",
+      "visual_tokens": "Exists only inside PRP-04. Never in room, never in other reflective surfaces, never overlapping Aldric. Age 34, height 1.85m identical to CH-01. Same skeleton, mass reduced to ~48kg. Ribs 7-10 countable through chest. Clavicles severe. Cheek hollows 1cm deep. Same 8° forearm rotation. Skin VELLUM #E7DFCC with P04 BRUISE vascular tracery across temples, throat, forearms - visible, always, fine as hair. No blood. No eyes - both sockets covered by smooth unbroken skin, seamless, no lid line. Mouth sewn shut with black thread, exactly seven stitches, X-pattern, 1.5cm apart, spanning 11cm. Never opens. Hair same cut and part as CH-01 but dry, lank, #3A342E, no sheen. Identical armour and surcoat but surcoat desaturated to #3A1418, all metal P03 with zero specular, sword absent - baldric empty. Casts no reflection, no shadow. Mirrors Aldric's pose inverted with 0.4s lag.",
+      "anatomy": "Human male, 2 arms / 2 legs / 10 fingers / 10 toes. No eyes, mouth sewn shut.",
+      "palette": [
+        "P10 30%",
+        "P09 25%",
+        "P04 20%",
+        "P03 20%",
+        "P01 5%"
+      ],
+      "distinctive_features": [
+        "Exists only inside PRP-04 cracked mirror",
+        "No eyes - smooth skin over sockets",
+        "Mouth sewn shut with seven black stitches",
+        "Skin VELLUM with P04 vascular tracery",
+        "Zero specular on metal",
+        "Mirrors Aldric's pose inverted with 0.4s lag",
+        "Casts no reflection, no shadow"
+      ],
+      "allowed_variations": [
+        "HOLLOW-SHOWING",
+        "HOLLOW-GESTURING (one hand raised, palm out)"
+      ],
+      "default_visual_style": "Gothic European horror, painterly-ink hybrid, mirror reflection rendering, zero specular"
+    },
+    {
+      "id": "CH-06",
+      "name": "She Who Binds (Off-Page Entity)",
+      "visual_tokens": "Never depicted. No figure, no silhouette, no face, no hand, no shape in the dark. Represented only by PRP-06 sigil geometry and warm CORRUPTGOLD rim light from off-panel direction at 25° camera-left.",
+      "anatomy": "Never depicted - no anatomy.",
+      "palette": [
+        "P13 CORRUPTGOLD (rim light only)"
+      ],
+      "distinctive_features": [
+        "Never depicted in art",
+        "Only represented by sigil and off-panel rim light"
+      ],
+      "allowed_variations": [],
+      "default_visual_style": "Not rendered - off-page entity only"
+    }
+  ],
+  "panels": [
+    {
+      "panel_number": 1,
+      "page_number": 1,
+      "panel_on_page": 1,
+      "panel_layout": "Full-width horizontal tier; page 1600x2400 (2:3); panel approx 1600x533 (3:1)",
+      "camera_shot_and_angle": "Wide symmetrical master (CAM-01). 24mm equivalent, camera height 1.5m, 0° tilt, centred on coffin axis (ENV-01.B). Eye-level with coffin; vanishing point inside frame at coffin centre.",
+      "lighting_and_mood": "Key: LIGHT-01 iron corona 12 candles 2.6m above coffin, P12 CANDLEGOLD (~2200K), top-centred, falloff to nothing at 3m. Fill: LIGHT-02 six altar votives, P12 (~2200K), 30% intensity, zone C only. Rim: LIGHT-03 two floor candelabra flanking threshold, P12 (~2200K), rim on Aldric from behind camera-left. Accent: LIGHT-04 moon shaft through west rose window (PRP-11), P18 COBALT (~4500K), hard parallelogram 1.2x3.5m on floor at x=-2, y=-1; never moves. Warm candle gold vs cold cobalt moonlight; high contrast between pools and void. Chiaroscuro only. Shadow floor CRYPTINK (P02); contact shadow ellipses 40% opacity under all figures; hard cast shadows within 1.5m, soft beyond. No ambient fill; bounce faked with P04 glaze at 12%. Palest mist 0.2-0.6m, densest at zone B; 40-80 dust motes (P10, 60%); damp stone 5% specular sheen. Desperation and dread - light shrinking, shadows encroaching. Final beat: FX-10 sputter, LIGHT-01 dims 40%; frigid finger (PRP-02 FINGER) half-hidden in coffin shadow. 12% dead negative space in darkest corner (upper-left) reserved for caption.",
+      "visual_action": "Candle-lit crypt in crumbling Gothic church. Four cloaked figures (CH-04) circle iron coffin at N/E/S/W radius 1.6m facing coffin centre. Lady Elowen (CH-02) at coffin head raises silver staff (PRP-01 STAFF-RAISED, VEIL-UP) in left hand, begins chant. Aldric (CH-01 BASE) stands motionless at threshold arch (ENV-01.A) facing into crypt, blade sheathed on left hip. Iron coffin (PRP-02 AJAR) lid offset 3cm west, single Aldric-identical finger (PRP-02 FINGER) 7cm visible from lid gap. Iron corona (PRP-10 SPUTTERING) 11 lit, one guttering with smoke thread. Dark sigil (PRP-06 DORMANT) scratched faintly into altar SE corner at 15% opacity. Rose window (PRP-11 INTACT) admits moon shaft. Vault never drawn, ceiling lost to CRYPTINK.",
+      "dialogue_and_sfx": [
+        "Caption: \"The dead remember when they are unremembered.\"",
+        "Lady Elowen: \"Your shadow knows our pact... or your own?\""
+      ],
+      "image_generation_prompt": "Gothic European horror. Painterly-ink hybrid: fully resolved drawing under a soft oil glaze. Everything rendered as if lit by one dying flame in a stone room. Depth from value collapse, not detail. Background falls to CRYPTINK within 4 metres. No glossy 3D, no cel shading, no anime line reduction, no flat vector, no photoreal skin pore detail; linework: Brush-nib ink, variable weight 0.6pt→3.2pt at 1600px page width. Heaviest line always contact shadow (form meets ground or overlap); lightest lines interior texture. All lines broken, never closed uniformly. Gaps 20-30% perimeter on cloth and stone. Rock/stone edges: chisel-flat with chipped micro-notches. Cloth edges: dry-brush fray. Metal edges: single clean highlight line plus one broken shadow line. Crosshatching only in darkest 15% value range; spacing irregular, direction follows form. No pure black outline. Outline colour CRYPTINK or SLATE; locked palette: P01 VOID #06060A, P02 CRYPTINK #101019, P03 SLATE #1B2030, P04 BRUISE #2E2440, P05 COLDSTONE #39404F, P06 GRAVEMOSS #3B4436, P07 ASH #8A8C90, P08 WRAITHPALLOR #B7BEC9, P09 BONE #C8C1AF, P10 VELLUM #E7DFCC, P11 FLAMECORE #FFF4D6, P12 CANDLEGOLD #E2A94F, P13 CORRUPTGOLD #B27A1F, P14 OXBLOOD #4A1119, P15 ARTERIAL #7E1622, P16 RUST #6B3A22, P17 VERDIGRIS #2F5D52, P18 COBALT #1C3A6B, P19 SILVER #A7AEBB, P20 SILVERSPEC #E9EEF4; Aldric, the Oathbound (CH-01): 34-year-old male, 1.85m, knight-athletic build, shoulder span 0.52m, waist 0.78m. Left forearm 1.5cm shorter and rotated 8° from old break. Black hair #12100F shoulder-length (12cm), centre-left part, soaked to temples, three strands across right brow. Square jaw, wide mouth, thin lower lip. Nose broken once, bridge deviated 4mm right. Eyes grey-green #5E6E62, heavy upper lid. Scar 3cm through outer left eyebrow, hairless. Stubble uniform 2mm. Blackened half-plate: breastplate, pauldrons, vambraces, no helm, no greaves (mail chausses). 4-in-1 riveted mail coif pushed back. Oxblood #4A1119 surcoat, ankle-length back, swallowtail torn away below left knee, hem frayed, right shoulder seam split. 6cm umber #2A1D16 leather belt, brass #8A6A2E buckle. Fingerless mail gloves. Sword baldric left hip. Lead pilgrim badge PRP-09 on boot lace right ankle. | anatomy: Human male, 2 arms / 2 legs / 10 fingers / 10 toes. No mutation, no extra anatomy in any state. | palette: P02 CRYPTINK, P03 SLATE, P19 SILVER 15%, P14 OXBLOOD, #2A1D16 umber leather, P04 BRUISE, P09 BONE | distinctive features: Shadow that lags and disobeys (FX-01), When EYE-FLARE active, both irises replaced by P12 CANDLEGOLD pinpoints with no pupil, Left forearm 1.5cm shorter and rotated 8°, Scar through outer left eyebrow, Surcoat swallowtail torn below left knee | Gothic European horror, painterly-ink hybrid, chiaroscuro lighting; Lady Elowen, the Unrememberer (CH-02): Apparent 58, 1.72m, stooped 3° forward, eyeline 1.63m. Gaunt 61kg, wrists 14cm, long-fingered hands 9.5cm middle finger. White-silver #D8D6CE hair, centre-parted, two 20cm strands framing face, rest in single 3-strand braid coiled twice at nape, fixed with plain silver pin. Long oval face, severe cheekbones, hollow temples. Deep-set eyes, irises clouded pearl #C9CBD0, pupils barely distinguishable (reads as blind). Thin lips, upper lip shadowed. Two vertical nasolabial cuts. 4cm pale brand over sternum (never visible). Floor-length charcoal wool #1A1A1F gown, high collar to jaw, 128 gores, hem 4cm off floor mud-darkened. Bell sleeves, cuff opening 22cm, lined P14. Widow's veil same charcoal, 90cm, falling to mid-back, worn up in Panels 1,4,5 and down over crown in Panel 3. Silver reliquary chain P19 at throat holding PRP-08. Four silver rings: index, middle, ring, little of left hand only. No shoes visible. | anatomy: Human female, 2 arms / 2 legs / 10 fingers / 10 toes. | palette: #1A1A1F wool, P19 SILVER, P20 SILVERSPEC 1%, P02 CRYPTINK, P09/P10 face light, P04 BRUISE, P17 VERDIGRIS 4% | distinctive features: Never blinks on-panel, Left hand always the gesturing hand, Never touches Aldric, Veil worn up in Panels 1,4,5; down in Panel 3 | Gothic European horror, painterly-ink hybrid, chiaroscuro lighting; The Choir of Four (CH-04): Always exactly four. Heights 1.55/1.62/1.70/1.78m clockwise from coffin head. Indistinct under robe; shoulders 0.42-0.48m. Faces never visible - inside each hood: flat P01 VOID, no features, with one 2mm P12 pinprick at 1.55m height. Identical floor-length hooded robe, P02 CRYPTINK wool, hood peak 6cm forward, sleeves wide hanging past hands. Bone #C8C1AF knotted cord at waist, three knots. Grey kid gloves #6B6E73. Bare feet, P09, ash-grey. | anatomy: Four human-derived bipeds, hidden. Hands 5 digits. | palette: P02 70%, P01 (hood interior) 12%, P09 (cord, feet) 10%, P12 0.2% | distinctive features: Exactly four figures, never three or five, Faces never visible - VOID interior with single P12 pinprick, Identical robes and positioning | Gothic European horror, painterly-ink hybrid, chiaroscuro lighting; scene state for CH-01 | expression: Motionless, dread | pose: Standing at threshold, blade sheathed | gesture: None | position: Threshold arch ENV-01.A | emotional state: Dread, frozen anticipation | temporary appearance: BASE - no bloodspatter, no eye-flare, shadow-lag off; scene state for CH-02 | expression: Chanting, intense | pose: Staff raised in left hand, veil up | gesture: Left hand gesturing with staff | position: Coffin head/ritual axis | emotional state: Desperate determination | temporary appearance: VEIL-UP, STAFF-RAISED; scene state for CH-04 | expression: Hood interior VOID with P12 pinprick | pose: Circling coffin at cardinal points | gesture: Cantor mouths open (implied) | position: N/E/S/W radius 1.6m from coffin | emotional state: Ritual focus | temporary appearance: CIRCLING; location Crypt of the Church of Saint-Cendre (ENV-01) | Late Gothic c.1450 Low Countries/Burgundian. Pointed arches, chipped voussoirs, hand-blown crown glass, iron ecclesiastical hardware. Full plate harness 1440s, no Maximilian fluting. Polished silvered bronze mirrors, no glass mirrors. Stone always damp, vault lost to CRYPTINK. | layout: North up, grid 1m=1 square. ENV-01.A Threshold: pointed arch 3.2x2.4m at y=-6, chipped voussoirs, worn concave threshold. ENV-01.B Coffin Ring: centre 0,0, iron coffin 2.1x0.75x0.6m lid offset 3cm west, 8-point compass rose COLDSTONE/SLATE 4.2m diameter, four cantors at N/E/S/W radius 1.6m. ENV-01.C Altar Apse: north y=+5..+8 raised 0.54m on three steps, altar block 2.0x0.9x1.0m COLDSTONE chipped SE corner, triptych reredos paint lost to GRAVEMOSS. ENV-01.D Mirror Niche: west wall y=0, pointed recess 0.9m wide 2.4m tall 0.3m deep, holds PRP-04. ENV-01.E Sealed Door: NW x=-4,y=+6, low round-headed 1.8m bricked up crossed by two iron bands, behind it ENV-04. ENV-01.F Stair: south of threshold descending 7 visible steps off-panel. | fixed light sources: LIGHT-01: Iron corona 12 candles suspended 2.6m above coffin, P12 CANDLEGOLD, key for crypt, falloff 3m, sputters P1, LIGHT-02: Six votives on altar steps, P12 weaker, fill zone C 30% LIGHT-01, LIGHT-03: Two floor candelabra flanking threshold, P12, rim on Aldric from behind camera-left, LIGHT-04: Moon shaft through west rose window PRP-11, P18 COBALT, hard parallelogram 1.2x3.5m floor x=-2,y=-1, never moves, LIGHT-05: PRP-06 sigil underlight, P15 ARTERIAL, Panels 3-4 only, from floor upward 25° tilt, LIGHT-06: Arrow-loop at step 4 ENV-02, P18 COBALT, 5% area, LIGHT-07: Cold WRAITHPALLOR bounce from within mirror PRP-04, 8% area, source inside glass; prop Silver Staff (Elowen) (PRP-01) | 1.95m shaft, 2.2cm diameter, SILVER #A7AEBB with 15% VERDIGRIS tarnish lower third. Head: open quatrefoil claw 14cm wide cradling dull unlit glass bead 3cm P18. Three knop rings at 0.4/1.0/1.6m. Leather grip wrap 1.0-1.2m #2A1D16. | state: STAFF-RAISED; prop Iron Coffin (PRP-02) | 2.1x0.75x0.6m hammered iron P02/P03, six strap hinges. Lid bears worn effigy of knight with face chiselled away - blank oval, never a face. Interior lined with rotted VERDIGRIS velvet. Water pool 1cm in base. | state: AJAR + FINGER; prop The Dark Sigil (PRP-06) | Nine-fold geometry: circle 1.4m diameter struck by nine chords, 4cm hollow centre. Renders as RADIANT (P10/P11 line 2% area) or DARK (P15 core with P02 line, edges eating light). | state: DORMANT - scratched faintly into altar SE corner visible Panel 1 background 15% opacity; prop Iron Corona & Candles (PRP-10) | Iron ring 1.1m diameter, twelve sockets, three suspension chains lost to dark above, tallow candles uneven height, wax runs 8-14cm. | state: SPUTTERING - 11 lit, one guttering, smoke thread; prop Rose Window \"The Unremembered\" (PRP-11) | 3.4m diameter, nine petals hand-blown crown glass: P18 COBALT, P14, P17 VERDIGRIS, P12 centre boss; lead cames 8mm; two petals cracked and sagging. | state: INTACT; dominant visual idea: The desperate ritual circle that summons the unremembered dead; focal point: Lady Elowen raising her silver staff (center of composition); secondary details: Four cloaked cantors circling the coffin (CH-04), The wick sputtering and frigid finger sliding from coffin lid (final beat), Aldric's badge on right ankle (PRP-09); emotional read: Desperation and dread, palpable tension about a cursed pact; framing: Full-width horizontal tier; page 1600x2400 (2:3); panel approx 1600x533 (3:1); camera: Wide symmetrical master (CAM-01). 24mm equivalent, camera height 1.5m, 0° tilt, centred on coffin axis (ENV-01.B). Eye-level with coffin; vanishing point inside frame at coffin centre; lighting: Key: LIGHT-01 iron corona 12 candles 2.6m above coffin, P12 CANDLEGOLD (~2200K), top-centred, falloff to nothing at 3m. Fill: LIGHT-02 six altar votives, P12 (~2200K), 30% intensity, zone C only. Rim: LIGHT-03 two floor candelabra flanking threshold, P12 (~2200K), rim on Aldric from behind camera-left. Accent: LIGHT-04 moon shaft through west rose window (PRP-11), P18 COBALT (~4500K), hard parallelogram 1.2x3.5m on floor at x=-2, y=-1; never moves. Warm candle gold vs cold cobalt moonlight; high contrast between pools and void. Chiaroscuro only. Shadow floor CRYPTINK (P02); contact shadow ellipses 40% opacity under all figures; hard cast shadows within 1.5m, soft beyond. No ambient fill; bounce faked with P04 glaze at 12%. Palest mist 0.2-0.6m, densest at zone B; 40-80 dust motes (P10, 60%); damp stone 5% specular sheen. Desperation and dread - light shrinking, shadows encroaching. Final beat: FX-10 sputter, LIGHT-01 dims 40%; action: Candle-lit crypt in crumbling Gothic church. Four cloaked figures (CH-04) circle iron coffin at N/E/S/W radius 1.6m facing coffin centre. Lady Elowen (CH-02) at coffin head raises silver staff (PRP-01 STAFF-RAISED, VEIL-UP) in left hand, begins chant. Aldric (CH-01 BASE) stands motionless at threshold arch (ENV-01.A) facing into crypt, blade sheathed on left hip. Iron coffin (PRP-02 AJAR) lid offset 3cm west, single Aldric-identical finger (PRP-02 FINGER) 7cm visible from lid gap. Iron corona (PRP-10 SPUTTERING) 11 lit, one guttering with smoke thread. Dark sigil (PRP-06 DORMANT) scratched faintly into altar SE corner at 15% opacity. Rose window (PRP-11 INTACT) admits moon shaft. Vault never drawn, ceiling lost to CRYPTINK; character positions: CH-01: Threshold arch (ENV-01.A) at y=-6, facing north into crypt, CH-02: Coffin head/ritual axis at 0,0, facing coffin, CH-04: Four positions at N/E/S/W radius 1.6m from coffin centre, facing coffin | character orientation: CH-01: Facing north into crypt/coffin axis, CH-02: Facing coffin/chant direction, CH-04: Facing coffin centre/altar axis | lighting state: LIGHT-01 key (sputtering final beat), LIGHT-02 fill zone C, LIGHT-03 rim on Aldric, LIGHT-04 moon shaft fixed, LIGHT-05 off | weather: Indoor crypt; palest mist 0.2-0.6m densest at zone B; damp stone 5% specular; no speech bubbles, no captions, no lettering, no text, no watermarks, no panel borders",
+      "character_ids": [
+        "CH-01",
+        "CH-02",
+        "CH-04"
+      ],
+      "environment_id": "ENV-01",
+      "prop_ids": [
+        "PRP-01",
+        "PRP-02",
+        "PRP-06",
+        "PRP-10",
+        "PRP-11"
+      ],
+      "composition": {
+        "dominant_visual_idea": "The desperate ritual circle that summons the unremembered dead",
+        "focal_point": "Lady Elowen raising her silver staff (center of composition)",
+        "secondary_details": [
+          "Four cloaked cantors circling the coffin (CH-04)",
+          "The wick sputtering and frigid finger sliding from coffin lid (final beat)",
+          "Aldric's badge on right ankle (PRP-09)"
+        ],
+        "emotion": "Desperation and dread, palpable tension about a cursed pact",
+        "visual_message": "A ritual on the edge of catastrophe; the dead are being called forth"
+      },
+      "continuity": {
+        "environment_id": "ENV-01",
+        "character_positions": {
+          "CH-01": "Threshold arch (ENV-01.A) at y=-6, facing north into crypt",
+          "CH-02": "Coffin head/ritual axis at 0,0, facing coffin",
+          "CH-04": "Four positions at N/E/S/W radius 1.6m from coffin centre, facing coffin"
+        },
+        "character_orientations": {
+          "CH-01": "Facing north into crypt/coffin axis",
+          "CH-02": "Facing coffin/chant direction",
+          "CH-04": "Facing coffin centre/altar axis"
+        },
+        "prop_states": {
+          "PRP-02": "AJAR + FINGER",
+          "PRP-01": "STAFF-RAISED",
+          "PRP-10": "SPUTTERING",
+          "PRP-06": "DORMANT",
+          "PRP-11": "INTACT"
+        },
+        "lighting_state": "LIGHT-01 key (sputtering final beat), LIGHT-02 fill zone C, LIGHT-03 rim on Aldric, LIGHT-04 moon shaft fixed, LIGHT-05 off",
+        "weather": "Indoor crypt; palest mist 0.2-0.6m densest at zone B; damp stone 5% specular",
+        "transition_from_previous": "Opening beat. Final beat: wick sputters (FX-10), LIGHT-01 dims 40%, frigid finger slides from coffin lid half-hidden in shadow, drawing Aldric's gaze"
+      },
+      "character_states": [
+        {
+          "character_id": "CH-01",
+          "expression": "Motionless, dread",
+          "pose": "Standing at threshold, blade sheathed",
+          "gesture": "None",
+          "position": "Threshold arch ENV-01.A",
+          "emotional_state": "Dread, frozen anticipation",
+          "temporary_appearance": "BASE - no bloodspatter, no eye-flare, shadow-lag off"
+        },
+        {
+          "character_id": "CH-02",
+          "expression": "Chanting, intense",
+          "pose": "Staff raised in left hand, veil up",
+          "gesture": "Left hand gesturing with staff",
+          "position": "Coffin head/ritual axis",
+          "emotional_state": "Desperate determination",
+          "temporary_appearance": "VEIL-UP, STAFF-RAISED"
+        },
+        {
+          "character_id": "CH-04",
+          "expression": "Hood interior VOID with P12 pinprick",
+          "pose": "Circling coffin at cardinal points",
+          "gesture": "Cantor mouths open (implied)",
+          "position": "N/E/S/W radius 1.6m from coffin",
+          "emotional_state": "Ritual focus",
+          "temporary_appearance": "CIRCLING"
+        }
+      ],
+      "lettering": {
+        "dialogue": [
+          "Lady Elowen: \"Your shadow knows our pact... or your own?\""
+        ],
+        "captions": [
+          "\"The dead remember when they are unremembered.\""
+        ],
+        "sound_effects": [
+          "FX-10: SPUTTER (wick gutter, smoke thread)"
+        ]
+      },
+      "negative_prompt": "no extra fingers, no deformed hands, no duplicate characters, no inconsistent character design; No pure #000000 in panel art; No glossy 3D, cel shading, anime line reduction, flat vector, photoreal pores; No helm/cape/long clean hair/glowing veins/horns/bare chest/two-handed sword grip on Aldric; No youthful/hood/crown/bare arms/black eyes/glowing eyes/right-hand staff on Elowen; No legs/feet/jawbone/teeth/eyeballs/weapon/wings/tail/extra arms on Wraith; No visible faces/individual marks/weapons/levitation on Choir; No eyes/open mouth/colour/specular/outside mirror/sword on Hollow; No CH-06 figure ever; No more than 4 cantors ever; No architecture <40% panel area; No caption >2 lines; No round balloons; No letterspaced body copy; No justified/hyphenated text; no speech bubbles, no captions, no lettering, no text, no watermarks, no panel borders",
+      "provider": "generic",
+      "reference_images": []
+    },
+    {
+      "panel_number": 2,
+      "page_number": 1,
+      "panel_on_page": 2,
+      "panel_layout": "Full-width horizontal tier; 3:1",
+      "camera_shot_and_angle": "Composite wide. CAM-05 THRESHOLD POV for Aldric (40mm, camera 1.78m, arch framing 30% of frame) composited with CAM-01 WIDE SYMMETRICAL for wraith/altar (24mm, centred on coffin axis).",
+      "lighting_and_mood": "Key: LIGHT-01 corona above coffin, P12 CANDLEGOLD (~2200K), illuminating wraith and altar from above (recovered from sputter). Fill: LIGHT-02 altar votives, P12 (~2200K), weaker, zone C only. Rim: LIGHT-03 threshold candelabra, P12 (~2200K), rim on Aldric from behind camera-left. Accent: LIGHT-04 moon shaft, P18 COBALT (~4500K), hard parallelogram on floor near threshold; never moves. LIGHT-05 OFF. Warm candle key vs cold cobalt accent; tension between threshold warmth and altar dread. Wraith casts no shadow (CH-03 lock). Aldric's contact shadow ellipse P02 40% at threshold; hard edges near candelabra, softening into crypt depth. Shadow floor CRYPTINK. Tension, mist, dread; 40-80 dust motes; stone damp. 12% dead negative space in darkest corner for caption.",
+      "visual_action": "Wraith (CH-03 RISING) floats 0.10m above floor at altar, crown 2.10m, eyeline 1.85m, mist plume (FX-02 WRAITH-TRAIL) dissolving below mid-thigh, clawing altar block (ENV-01.C). Aldric (CH-01 BASE) frozen in doorway, blade sheathed (PRP-05 SHEATHED) on left hip. Lady Elowen (CH-02 STAFF-GROUNDED, VEIL-UP) near altar/coffin facing ritual axis. Choir (CH-04) off-panel. Iron coffin (PRP-02 BREACHED) - lid on floor, interior visible, empty. Dark blood vein (PRP-07 OOZING) - altar floor cracks revealing pulsating vein of dark blood oozing outward, 1.2m of ooze toward camera, P15 interior, P02 walls, edges P14 crusted. Dark sigil (PRP-06 DORMANT) not yet active. Swirling mist ground-hugging 0.2-0.6m. Vault CRYPTINK.",
+      "dialogue_and_sfx": [
+        "Caption: \"From darkness comes a name you've forgotten.\"",
+        "Wraith: \"Thy honor will fall like dust.\""
+      ],
+      "image_generation_prompt": "Gothic European horror. Painterly-ink hybrid: fully resolved drawing under a soft oil glaze. Everything rendered as if lit by one dying flame in a stone room. Depth from value collapse, not detail. Background falls to CRYPTINK within 4 metres. No glossy 3D, no cel shading, no anime line reduction, no flat vector, no photoreal skin pore detail; linework: Brush-nib ink, variable weight 0.6pt→3.2pt at 1600px page width. Heaviest line always contact shadow (form meets ground or overlap); lightest lines interior texture. All lines broken, never closed uniformly. Gaps 20-30% perimeter on cloth and stone. Rock/stone edges: chisel-flat with chipped micro-notches. Cloth edges: dry-brush fray. Metal edges: single clean highlight line plus one broken shadow line. Crosshatching only in darkest 15% value range; spacing irregular, direction follows form. No pure black outline. Outline colour CRYPTINK or SLATE; locked palette: P01 VOID #06060A, P02 CRYPTINK #101019, P03 SLATE #1B2030, P04 BRUISE #2E2440, P05 COLDSTONE #39404F, P06 GRAVEMOSS #3B4436, P07 ASH #8A8C90, P08 WRAITHPALLOR #B7BEC9, P09 BONE #C8C1AF, P10 VELLUM #E7DFCC, P11 FLAMECORE #FFF4D6, P12 CANDLEGOLD #E2A94F, P13 CORRUPTGOLD #B27A1F, P14 OXBLOOD #4A1119, P15 ARTERIAL #7E1622, P16 RUST #6B3A22, P17 VERDIGRIS #2F5D52, P18 COBALT #1C3A6B, P19 SILVER #A7AEBB, P20 SILVERSPEC #E9EEF4; Aldric, the Oathbound (CH-01): 34-year-old male, 1.85m, knight-athletic build, shoulder span 0.52m, waist 0.78m. Left forearm 1.5cm shorter and rotated 8° from old break. Black hair #12100F shoulder-length (12cm), centre-left part, soaked to temples, three strands across right brow. Square jaw, wide mouth, thin lower lip. Nose broken once, bridge deviated 4mm right. Eyes grey-green #5E6E62, heavy upper lid. Scar 3cm through outer left eyebrow, hairless. Stubble uniform 2mm. Blackened half-plate: breastplate, pauldrons, vambraces, no helm, no greaves (mail chausses). 4-in-1 riveted mail coif pushed back. Oxblood #4A1119 surcoat, ankle-length back, swallowtail torn away below left knee, hem frayed, right shoulder seam split. 6cm umber #2A1D16 leather belt, brass #8A6A2E buckle. Fingerless mail gloves. Sword baldric left hip. Lead pilgrim badge PRP-09 on boot lace right ankle. | anatomy: Human male, 2 arms / 2 legs / 10 fingers / 10 toes. No mutation, no extra anatomy in any state. | palette: P02 CRYPTINK, P03 SLATE, P19 SILVER 15%, P14 OXBLOOD, #2A1D16 umber leather, P04 BRUISE, P09 BONE | distinctive features: Shadow that lags and disobeys (FX-01), When EYE-FLARE active, both irises replaced by P12 CANDLEGOLD pinpoints with no pupil, Left forearm 1.5cm shorter and rotated 8°, Scar through outer left eyebrow, Surcoat swallowtail torn below left knee | Gothic European horror, painterly-ink hybrid, chiaroscuro lighting; Lady Elowen, the Unrememberer (CH-02): Apparent 58, 1.72m, stooped 3° forward, eyeline 1.63m. Gaunt 61kg, wrists 14cm, long-fingered hands 9.5cm middle finger. White-silver #D8D6CE hair, centre-parted, two 20cm strands framing face, rest in single 3-strand braid coiled twice at nape, fixed with plain silver pin. Long oval face, severe cheekbones, hollow temples. Deep-set eyes, irises clouded pearl #C9CBD0, pupils barely distinguishable (reads as blind). Thin lips, upper lip shadowed. Two vertical nasolabial cuts. 4cm pale brand over sternum (never visible). Floor-length charcoal wool #1A1A1F gown, high collar to jaw, 128 gores, hem 4cm off floor mud-darkened. Bell sleeves, cuff opening 22cm, lined P14. Widow's veil same charcoal, 90cm, falling to mid-back, worn up in Panels 1,4,5 and down over crown in Panel 3. Silver reliquary chain P19 at throat holding PRP-08. Four silver rings: index, middle, ring, little of left hand only. No shoes visible. | anatomy: Human female, 2 arms / 2 legs / 10 fingers / 10 toes. | palette: #1A1A1F wool, P19 SILVER, P20 SILVERSPEC 1%, P02 CRYPTINK, P09/P10 face light, P04 BRUISE, P17 VERDIGRIS 4% | distinctive features: Never blinks on-panel, Left hand always the gesturing hand, Never touches Aldric, Veil worn up in Panels 1,4,5; down in Panel 3 | Gothic European horror, painterly-ink hybrid, chiaroscuro lighting; The Wraith of the Unremembered Knight (CH-03): Non-corporeal revenant, human-derived, legs absent. Floats; crown at 2.10m, eyeline 1.85m, ground clearance of mist plume 0.10m. No legs, no knees, no feet below mid-thigh. Both femurs terminate at 40cm below hip inside shredded mail. From truncation down, body dissolves into tapering mist plume (FX-02 WRAITH-TRAIL) 55cm tall, wider at top, frayed into 5-7 tendrils. Exactly two arms. Hands 1.5x human length (22cm), five digits each (four fingers plus thumb), elongated, hairless, no nails, tendons exposed as P08 cords. Right hand skeletal; left hand gloved in rusted plate. Human skull proportions. No mandible - jaw is rusted steel plate hinged at both ears, hanging 3cm open, motionless. No teeth, no tongue. Mouth vertical void slit 4cm tall. Eyes: empty sockets, no eyeballs; single P12 CANDLEGOLD pinprick (3mm) at floor of each socket. Broken circlet fused into frontal bone, three points remaining. Rusted 15th-c. breastplate split vertically; through 4cm split, nine rib pairs visible each side, P09, no organs, no heart. Absent left pauldron. Absent right vambrace. Mail skirt shredded to 12cm. Full harness P16 RUST with P03 shadows; tabard VERDIGRIS #2F5D52, knee-length before truncation, sigil fully erased to blank field. Always unarmed. Hovers 0.10m off floor, never touches ground, casts no shadow. Moves by drifting. | anatomy: Non-corporeal revenant, human-derived. No legs, no mandible, no teeth, no tongue, no eyeballs. Two arms, five digits per hand. Ribs visible through breastplate split. | palette: P16 RUST 45%, P08 WRAITHPALLOR 20%, P09 BONE 10%, P17 VERDIGRIS 12%, P07 ASH (mist), P12 CANDLEGOLD (eye pinpricks ≤0.5%), P02 CRYPTINK (core shadow) | distinctive features: No legs - mist plume from mid-thigh, Rusted steel jaw plate hinged at ears, Empty eye sockets with P12 pinpricks, Broken circlet fused to frontal bone, Nine rib pairs visible through breastplate split, Sigil erased to blank field, Casts no shadow, hovers 0.10m | Gothic European horror, painterly-ink hybrid, chiaroscuro lighting, non-corporeal rendering; scene state for CH-01 | expression: Frozen, wide-eyed | pose: Standing in doorway, blade sheathed | gesture: None - frozen | position: Threshold/doorway | emotional state: Terror, paralysis | temporary appearance: BASE; scene state for CH-02 | expression: Grim resolve | pose: Staff grounded, veil up | gesture: Left hand on staff | position: Near altar/coffin | emotional state: Grim determination | temporary appearance: VEIL-UP, STAFF-GROUNDED; scene state for CH-03 | expression: Empty sockets with P12 pinpricks, jaw plate hinged | pose: Rising, clawing altar | gesture: Right skeletal hand clawing altar | position: Altar/altar apse, floating 0.10m | emotional state: Ancient malevolence | temporary appearance: RISING, WRAITH-TRAIL; location Crypt of the Church of Saint-Cendre (ENV-01) | Late Gothic c.1450 Low Countries/Burgundian. Pointed arches, chipped voussoirs, hand-blown crown glass, iron ecclesiastical hardware. Full plate harness 1440s, no Maximilian fluting. Polished silvered bronze mirrors, no glass mirrors. Stone always damp, vault lost to CRYPTINK. | layout: North up, grid 1m=1 square. ENV-01.A Threshold: pointed arch 3.2x2.4m at y=-6, chipped voussoirs, worn concave threshold. ENV-01.B Coffin Ring: centre 0,0, iron coffin 2.1x0.75x0.6m lid offset 3cm west, 8-point compass rose COLDSTONE/SLATE 4.2m diameter, four cantors at N/E/S/W radius 1.6m. ENV-01.C Altar Apse: north y=+5..+8 raised 0.54m on three steps, altar block 2.0x0.9x1.0m COLDSTONE chipped SE corner, triptych reredos paint lost to GRAVEMOSS. ENV-01.D Mirror Niche: west wall y=0, pointed recess 0.9m wide 2.4m tall 0.3m deep, holds PRP-04. ENV-01.E Sealed Door: NW x=-4,y=+6, low round-headed 1.8m bricked up crossed by two iron bands, behind it ENV-04. ENV-01.F Stair: south of threshold descending 7 visible steps off-panel. | fixed light sources: LIGHT-01: Iron corona 12 candles suspended 2.6m above coffin, P12 CANDLEGOLD, key for crypt, falloff 3m, sputters P1, LIGHT-02: Six votives on altar steps, P12 weaker, fill zone C 30% LIGHT-01, LIGHT-03: Two floor candelabra flanking threshold, P12, rim on Aldric from behind camera-left, LIGHT-04: Moon shaft through west rose window PRP-11, P18 COBALT, hard parallelogram 1.2x3.5m floor x=-2,y=-1, never moves, LIGHT-05: PRP-06 sigil underlight, P15 ARTERIAL, Panels 3-4 only, from floor upward 25° tilt, LIGHT-06: Arrow-loop at step 4 ENV-02, P18 COBALT, 5% area, LIGHT-07: Cold WRAITHPALLOR bounce from within mirror PRP-04, 8% area, source inside glass; prop Iron Coffin (PRP-02) | 2.1x0.75x0.6m hammered iron P02/P03, six strap hinges. Lid bears worn effigy of knight with face chiselled away - blank oval, never a face. Interior lined with rotted VERDIGRIS velvet. Water pool 1cm in base. | state: BREACHED - lid on floor, interior visible, empty; prop Longsword (Aldric) (PRP-05) | Blade 92cm double-edged, fuller 60cm, P03 with P19 edge line; cross-guard straight 20cm SLATE with P19 spec; grip 22cm oxblood leather over cord; scent-stopper pommel P19 engraved with crossed-out pilgrim shell. Scabbard: oxblood tooled leather, chape P19, two suspension bands. | state: SHEATHED - Panels 1,2 locked; prop Dark Blood Vein (PRP-07) | Fissure following floor crack from ENV-03 to compass rose, 4cm wide, walls P02, interior P15 with slow 3s pulse; edges crusted P14. | state: OOZING - Panel 2, 1.2m of ooze toward camera; dominant visual idea: The sudden emergence of the ancient wraith threatening the hero; focal point: The wraith clawing the altar (mid-center); secondary details: Swirling mist plume (WRAITH-TRAIL), Aldric's sheathed blade and frozen stance (CH-01 BASE), Altar floor cracking to reveal dark blood vein oozing outward (PRP-07); emotional read: High tension, anticipation of confrontation with ancient terror; framing: Full-width horizontal tier; 3:1; camera: Composite wide. CAM-05 THRESHOLD POV for Aldric (40mm, camera 1.78m, arch framing 30% of frame) composited with CAM-01 WIDE SYMMETRICAL for wraith/altar (24mm, centred on coffin axis); lighting: Key: LIGHT-01 corona above coffin, P12 CANDLEGOLD (~2200K), illuminating wraith and altar from above (recovered from sputter). Fill: LIGHT-02 altar votives, P12 (~2200K), weaker, zone C only. Rim: LIGHT-03 threshold candelabra, P12 (~2200K), rim on Aldric from behind camera-left. Accent: LIGHT-04 moon shaft, P18 COBALT (~4500K), hard parallelogram on floor near threshold; never moves. LIGHT-05 OFF. Warm candle key vs cold cobalt accent; tension between threshold warmth and altar dread. Wraith casts no shadow (CH-03 lock). Aldric's contact shadow ellipse P02 40% at threshold; hard edges near candelabra, softening into crypt depth. Shadow floor CRYPTINK. Tension, mist, dread; 40-80 dust motes; action: Wraith (CH-03 RISING) floats 0.10m above floor at altar, crown 2.10m, eyeline 1.85m, mist plume (FX-02 WRAITH-TRAIL) dissolving below mid-thigh, clawing altar block (ENV-01.C). Aldric (CH-01 BASE) frozen in doorway, blade sheathed (PRP-05 SHEATHED) on left hip. Lady Elowen (CH-02 STAFF-GROUNDED, VEIL-UP) near altar/coffin facing ritual axis. Choir (CH-04) off-panel. Iron coffin (PRP-02 BREACHED) - lid on floor, interior visible, empty. Dark blood vein (PRP-07 OOZING) - altar floor cracks revealing pulsating vein of dark blood oozing outward, 1.2m of ooze toward camera, P15 interior, P02 walls, edges P14 crusted. Dark sigil (PRP-06 DORMANT) not yet active. Swirling mist ground-hugging 0.2-0.6m. Vault CRYPTINK; character positions: CH-01: Threshold/doorway, frozen, CH-02: Near altar/coffin, facing ritual axis, CH-03: At altar/altar apse, floating 0.10m above floor | character orientation: CH-01: Facing wraith/altar, CH-02: Facing ritual axis, CH-03: Clawing altar, facing south toward threshold | lighting state: LIGHT-01 key (recovered), LIGHT-02 fill zone C, LIGHT-03 rim on Aldric, LIGHT-04 moon shaft fixed, LIGHT-05 off | weather: Indoor crypt; tension, mist, dread; mist ground-hugging 0.2-0.6m densest at B; WRAITH-TRAIL variant 55cm tall; no speech bubbles, no captions, no lettering, no text, no watermarks, no panel borders",
+      "character_ids": [
+        "CH-01",
+        "CH-02",
+        "CH-03"
+      ],
+      "environment_id": "ENV-01",
+      "prop_ids": [
+        "PRP-02",
+        "PRP-05",
+        "PRP-07"
+      ],
+      "composition": {
+        "dominant_visual_idea": "The sudden emergence of the ancient wraith threatening the hero",
+        "focal_point": "The wraith clawing the altar (mid-center)",
+        "secondary_details": [
+          "Swirling mist plume (WRAITH-TRAIL)",
+          "Aldric's sheathed blade and frozen stance (CH-01 BASE)",
+          "Altar floor cracking to reveal dark blood vein oozing outward (PRP-07)"
+        ],
+        "emotion": "High tension, anticipation of confrontation with ancient terror",
+        "visual_message": "The ritual has summoned something ancient and terrible; the hero hesitates at the threshold"
+      },
+      "continuity": {
+        "environment_id": "ENV-01",
+        "character_positions": {
+          "CH-01": "Threshold/doorway, frozen",
+          "CH-02": "Near altar/coffin, facing ritual axis",
+          "CH-03": "At altar/altar apse, floating 0.10m above floor"
+        },
+        "character_orientations": {
+          "CH-01": "Facing wraith/altar",
+          "CH-02": "Facing ritual axis",
+          "CH-03": "Clawing altar, facing south toward threshold"
+        },
+        "prop_states": {
+          "PRP-02": "BREACHED",
+          "PRP-05": "SHEATHED",
+          "PRP-07": "OOZING"
+        },
+        "lighting_state": "LIGHT-01 key (recovered), LIGHT-02 fill zone C, LIGHT-03 rim on Aldric, LIGHT-04 moon shaft fixed, LIGHT-05 off",
+        "weather": "Indoor crypt; tension, mist, dread; mist ground-hugging 0.2-0.6m densest at B; WRAITH-TRAIL variant 55cm tall",
+        "transition_from_previous": "From Panel 1: wick sputters, frigid finger slides from coffin lid drawing Aldric's gaze. To Panel 2: wraith rises from swirling mist clawing altar; Aldric freezes in doorway; altar floor cracks revealing dark blood vein oozing. Camera move: CAM-01 to composite CAM-05+CAM-01"
+      },
+      "character_states": [
+        {
+          "character_id": "CH-01",
+          "expression": "Frozen, wide-eyed",
+          "pose": "Standing in doorway, blade sheathed",
+          "gesture": "None - frozen",
+          "position": "Threshold/doorway",
+          "emotional_state": "Terror, paralysis",
+          "temporary_appearance": "BASE"
+        },
+        {
+          "character_id": "CH-02",
+          "expression": "Grim resolve",
+          "pose": "Staff grounded, veil up",
+          "gesture": "Left hand on staff",
+          "position": "Near altar/coffin",
+          "emotional_state": "Grim determination",
+          "temporary_appearance": "VEIL-UP, STAFF-GROUNDED"
+        },
+        {
+          "character_id": "CH-03",
+          "expression": "Empty sockets with P12 pinpricks, jaw plate hinged",
+          "pose": "Rising, clawing altar",
+          "gesture": "Right skeletal hand clawing altar",
+          "position": "Altar/altar apse, floating 0.10m",
+          "emotional_state": "Ancient malevolence",
+          "temporary_appearance": "RISING, WRAITH-TRAIL"
+        }
+      ],
+      "lettering": {
+        "dialogue": [
+          "Wraith: \"Thy honor will fall like dust.\""
+        ],
+        "captions": [
+          "\"From darkness comes a name you've forgotten.\""
+        ],
+        "sound_effects": []
+      },
+      "negative_prompt": "no extra fingers, no deformed hands, no duplicate characters, no inconsistent character design; No pure #000000 in panel art; No glossy 3D, cel shading, anime line reduction, flat vector, photoreal pores; No helm/cape/long clean hair/glowing veins/horns/bare chest/two-handed sword grip on Aldric; No youthful/hood/crown/bare arms/black eyes/glowing eyes/right-hand staff on Elowen; No legs/feet/jawbone/teeth/eyeballs/weapon/wings/tail/extra arms on Wraith; No visible faces/individual marks/weapons/levitation on Choir; No eyes/open mouth/colour/specular/outside mirror/sword on Hollow; No CH-06 figure ever; No more than 4 cantors ever; No architecture <40% panel area; No caption >2 lines; No round balloons; No letterspaced body copy; No justified/hyphenated text; no speech bubbles, no captions, no lettering, no text, no watermarks, no panel borders",
+      "provider": "generic",
+      "reference_images": []
+    },
+    {
+      "panel_number": 3,
+      "page_number": 1,
+      "panel_on_page": 3,
+      "panel_layout": "Full-width horizontal tier; 3:1",
+      "camera_shot_and_angle": "Low heroic (CAM-02). 35mm equivalent, camera height 0.6m, up-angle ≤20°, slightly off-axis on Aldric (asymmetry for the hero).",
+      "lighting_and_mood": "Key: LIGHT-01 corona, P12 CANDLEGOLD (~2200K), top. Rim: LIGHT-03 threshold candelabra, P12 (~2200K), from behind camera-left. Accent: LIGHT-04 moon shaft, P18 COBALT (~4500K), hard parallelogram on floor. Active underlight: LIGHT-05 PRP-06 sigil underlight, P15 ARTERIAL (~1800K red), from floor upward 25° tilt, painting underside of Aldric and runes. FX: FX-03 lightning - P20 core, P12 halo (~5600K blinding white), 3 branches max, entering top-right. Chaotic mix - warm candle, cold cobalt, arterial red, blinding white lightning. Extreme chiaroscuro. Lightning blows out to P20/P11 spec (≤2% panel area); remainder drops to CRYPTINK. Contact shadows under figures; Aldric's shadow lags 0.4s (FX-01). Hard edges within 1.5m, soft beyond. Triumphant violence mixed with corruption; explosive shards, lightning arcs, mist swirling; 40-80 dust motes catching white light. 12% dead negative space in darkest corner for caption.",
+      "visual_action": "Aldric (CH-01 SWINGING, EYE-FLARE, SHADOW-LAG, BLOODSPATTER) mid-swing off-axis from coffin axis, irises replaced by P12 pinpoints (FX-07), shadow lags 0.4s, bloodspatter dry P14 right side only. Energy volley shards (FX-04, nine discrete shards P10 core/P12 edge) radiating from PRP-05 SWING-ARC; explosive stone shards scatter toward camera. Lady Elowen (CH-02 VEIL-DOWN, WARNING) gesturing left hand, double-border warning bubble. Choir (CH-04 SCATTERED) in background ring. PRP-09 CRACKED at right ankle. PRP-06 RADIANT-FORMING→CONTRACTING (P10/P11 line) on floor. PRP-07 OOZING blood vein (P15 interior, P02 walls) crossing compass rose. Vault CRYPTINK.",
+      "dialogue_and_sfx": [
+        "Caption: \"Honor meets its ruin.\"",
+        "Aldric: \"Let the dam burst!\"",
+        "Lady Elowen (warning): \"Run, Aldric! The seal breaks now!\""
+      ],
+      "image_generation_prompt": "Gothic European horror. Painterly-ink hybrid: fully resolved drawing under a soft oil glaze. Everything rendered as if lit by one dying flame in a stone room. Depth from value collapse, not detail. Background falls to CRYPTINK within 4 metres. No glossy 3D, no cel shading, no anime line reduction, no flat vector, no photoreal skin pore detail; linework: Brush-nib ink, variable weight 0.6pt→3.2pt at 1600px page width. Heaviest line always contact shadow (form meets ground or overlap); lightest lines interior texture. All lines broken, never closed uniformly. Gaps 20-30% perimeter on cloth and stone. Rock/stone edges: chisel-flat with chipped micro-notches. Cloth edges: dry-brush fray. Metal edges: single clean highlight line plus one broken shadow line. Crosshatching only in darkest 15% value range; spacing irregular, direction follows form. No pure black outline. Outline colour CRYPTINK or SLATE; locked palette: P01 VOID #06060A, P02 CRYPTINK #101019, P03 SLATE #1B2030, P04 BRUISE #2E2440, P05 COLDSTONE #39404F, P06 GRAVEMOSS #3B4436, P07 ASH #8A8C90, P08 WRAITHPALLOR #B7BEC9, P09 BONE #C8C1AF, P10 VELLUM #E7DFCC, P11 FLAMECORE #FFF4D6, P12 CANDLEGOLD #E2A94F, P13 CORRUPTGOLD #B27A1F, P14 OXBLOOD #4A1119, P15 ARTERIAL #7E1622, P16 RUST #6B3A22, P17 VERDIGRIS #2F5D52, P18 COBALT #1C3A6B, P19 SILVER #A7AEBB, P20 SILVERSPEC #E9EEF4; Aldric, the Oathbound (CH-01): 34-year-old male, 1.85m, knight-athletic build, shoulder span 0.52m, waist 0.78m. Left forearm 1.5cm shorter and rotated 8° from old break. Black hair #12100F shoulder-length (12cm), centre-left part, soaked to temples, three strands across right brow. Square jaw, wide mouth, thin lower lip. Nose broken once, bridge deviated 4mm right. Eyes grey-green #5E6E62, heavy upper lid. Scar 3cm through outer left eyebrow, hairless. Stubble uniform 2mm. Blackened half-plate: breastplate, pauldrons, vambraces, no helm, no greaves (mail chausses). 4-in-1 riveted mail coif pushed back. Oxblood #4A1119 surcoat, ankle-length back, swallowtail torn away below left knee, hem frayed, right shoulder seam split. 6cm umber #2A1D16 leather belt, brass #8A6A2E buckle. Fingerless mail gloves. Sword baldric left hip. Lead pilgrim badge PRP-09 on boot lace right ankle. | anatomy: Human male, 2 arms / 2 legs / 10 fingers / 10 toes. No mutation, no extra anatomy in any state. | palette: P02 CRYPTINK, P03 SLATE, P19 SILVER 15%, P14 OXBLOOD, #2A1D16 umber leather, P04 BRUISE, P09 BONE | distinctive features: Shadow that lags and disobeys (FX-01), When EYE-FLARE active, both irises replaced by P12 CANDLEGOLD pinpoints with no pupil, Left forearm 1.5cm shorter and rotated 8°, Scar through outer left eyebrow, Surcoat swallowtail torn below left knee | Gothic European horror, painterly-ink hybrid, chiaroscuro lighting; Lady Elowen, the Unrememberer (CH-02): Apparent 58, 1.72m, stooped 3° forward, eyeline 1.63m. Gaunt 61kg, wrists 14cm, long-fingered hands 9.5cm middle finger. White-silver #D8D6CE hair, centre-parted, two 20cm strands framing face, rest in single 3-strand braid coiled twice at nape, fixed with plain silver pin. Long oval face, severe cheekbones, hollow temples. Deep-set eyes, irises clouded pearl #C9CBD0, pupils barely distinguishable (reads as blind). Thin lips, upper lip shadowed. Two vertical nasolabial cuts. 4cm pale brand over sternum (never visible). Floor-length charcoal wool #1A1A1F gown, high collar to jaw, 128 gores, hem 4cm off floor mud-darkened. Bell sleeves, cuff opening 22cm, lined P14. Widow's veil same charcoal, 90cm, falling to mid-back, worn up in Panels 1,4,5 and down over crown in Panel 3. Silver reliquary chain P19 at throat holding PRP-08. Four silver rings: index, middle, ring, little of left hand only. No shoes visible. | anatomy: Human female, 2 arms / 2 legs / 10 fingers / 10 toes. | palette: #1A1A1F wool, P19 SILVER, P20 SILVERSPEC 1%, P02 CRYPTINK, P09/P10 face light, P04 BRUISE, P17 VERDIGRIS 4% | distinctive features: Never blinks on-panel, Left hand always the gesturing hand, Never touches Aldric, Veil worn up in Panels 1,4,5; down in Panel 3 | Gothic European horror, painterly-ink hybrid, chiaroscuro lighting; The Choir of Four (CH-04): Always exactly four. Heights 1.55/1.62/1.70/1.78m clockwise from coffin head. Indistinct under robe; shoulders 0.42-0.48m. Faces never visible - inside each hood: flat P01 VOID, no features, with one 2mm P12 pinprick at 1.55m height. Identical floor-length hooded robe, P02 CRYPTINK wool, hood peak 6cm forward, sleeves wide hanging past hands. Bone #C8C1AF knotted cord at waist, three knots. Grey kid gloves #6B6E73. Bare feet, P09, ash-grey. | anatomy: Four human-derived bipeds, hidden. Hands 5 digits. | palette: P02 70%, P01 (hood interior) 12%, P09 (cord, feet) 10%, P12 0.2% | distinctive features: Exactly four figures, never three or five, Faces never visible - VOID interior with single P12 pinprick, Identical robes and positioning | Gothic European horror, painterly-ink hybrid, chiaroscuro lighting; scene state for CH-01 | expression: Eyes flared to P12 pinpoints (FX-07), rage | pose: Mid-swing, off-axis | gesture: Swinging sword two-handed (but right hand only on hilt per lock) | position: Off-axis from coffin centre | emotional state: Empowered yet poisoned, rage | temporary appearance: SWINGING, EYE-FLARE, SHADOW-LAG, BLOODSPATTER; scene state for CH-02 | expression: Urgent warning | pose: Veil down, gesturing left hand | gesture: Left hand raised in warning | position: Near altar/coffin | emotional state: Desperate urgency | temporary appearance: VEIL-DOWN, WARNING; scene state for CH-04 | expression: Hood interior VOID | pose: Scattered from circle | gesture: None | position: Background ring, scattered | emotional state: Disrupted ritual | temporary appearance: SCATTERED; location Crypt of the Church of Saint-Cendre (ENV-01) | Late Gothic c.1450 Low Countries/Burgundian. Pointed arches, chipped voussoirs, hand-blown crown glass, iron ecclesiastical hardware. Full plate harness 1440s, no Maximilian fluting. Polished silvered bronze mirrors, no glass mirrors. Stone always damp, vault lost to CRYPTINK. | layout: North up, grid 1m=1 square. ENV-01.A Threshold: pointed arch 3.2x2.4m at y=-6, chipped voussoirs, worn concave threshold. ENV-01.B Coffin Ring: centre 0,0, iron coffin 2.1x0.75x0.6m lid offset 3cm west, 8-point compass rose COLDSTONE/SLATE 4.2m diameter, four cantors at N/E/S/W radius 1.6m. ENV-01.C Altar Apse: north y=+5..+8 raised 0.54m on three steps, altar block 2.0x0.9x1.0m COLDSTONE chipped SE corner, triptych reredos paint lost to GRAVEMOSS. ENV-01.D Mirror Niche: west wall y=0, pointed recess 0.9m wide 2.4m tall 0.3m deep, holds PRP-04. ENV-01.E Sealed Door: NW x=-4,y=+6, low round-headed 1.8m bricked up crossed by two iron bands, behind it ENV-04. ENV-01.F Stair: south of threshold descending 7 visible steps off-panel. | fixed light sources: LIGHT-01: Iron corona 12 candles suspended 2.6m above coffin, P12 CANDLEGOLD, key for crypt, falloff 3m, sputters P1, LIGHT-02: Six votives on altar steps, P12 weaker, fill zone C 30% LIGHT-01, LIGHT-03: Two floor candelabra flanking threshold, P12, rim on Aldric from behind camera-left, LIGHT-04: Moon shaft through west rose window PRP-11, P18 COBALT, hard parallelogram 1.2x3.5m floor x=-2,y=-1, never moves, LIGHT-05: PRP-06 sigil underlight, P15 ARTERIAL, Panels 3-4 only, from floor upward 25° tilt, LIGHT-06: Arrow-loop at step 4 ENV-02, P18 COBALT, 5% area, LIGHT-07: Cold WRAITHPALLOR bounce from within mirror PRP-04, 8% area, source inside glass; prop Longsword (Aldric) (PRP-05) | Blade 92cm double-edged, fuller 60cm, P03 with P19 edge line; cross-guard straight 20cm SLATE with P19 spec; grip 22cm oxblood leather over cord; scent-stopper pommel P19 engraved with crossed-out pilgrim shell. Scabbard: oxblood tooled leather, chape P19, two suspension bands. | state: SWING-ARC - Panel 3; prop The Dark Sigil (PRP-06) | Nine-fold geometry: circle 1.4m diameter struck by nine chords, 4cm hollow centre. Renders as RADIANT (P10/P11 line 2% area) or DARK (P15 core with P02 line, edges eating light). | state: RADIANT-FORMING to CONTRACTING; prop Dark Blood Vein (PRP-07) | Fissure following floor crack from ENV-03 to compass rose, 4cm wide, walls P02, interior P15 with slow 3s pulse; edges crusted P14. | state: OOZING - Panel 2, 1.2m of ooze toward camera; prop Lead Pilgrim Badge (Aldric) (PRP-09) | 4cm lead disc P07 with P02 oxidation, embossed pilgrim shell, one hole at top threaded with boot lace. | state: CRACKED - single fracture through shell Panel 3; dominant visual idea: Aldric's violent, corrupted strike that mixes triumph with poison; focal point: Aldric's sword and the volley of energy shards; secondary details: Nine energy shards scattering stone (FX-04), Lightning arcs bathing Aldric in blinding white (FX-03), Elowen's double-border warning bubble (CH-02 WARNING); emotional read: Triumphant violence mixed with corruption; hero feels empowered yet poisoned; framing: Full-width horizontal tier; 3:1; camera: Low heroic (CAM-02). 35mm equivalent, camera height 0.6m, up-angle ≤20°, slightly off-axis on Aldric (asymmetry for the hero); lighting: Key: LIGHT-01 corona, P12 CANDLEGOLD (~2200K), top. Rim: LIGHT-03 threshold candelabra, P12 (~2200K), from behind camera-left. Accent: LIGHT-04 moon shaft, P18 COBALT (~4500K), hard parallelogram on floor. Active underlight: LIGHT-05 PRP-06 sigil underlight, P15 ARTERIAL (~1800K red), from floor upward 25° tilt, painting underside of Aldric and runes. FX: FX-03 lightning - P20 core, P12 halo (~5600K blinding white), 3 branches max, entering top-right. Chaotic mix - warm candle, cold cobalt, arterial red, blinding white lightning. Extreme chiaroscuro. Lightning blows out to P20/P11 spec (≤2% panel area); remainder drops to CRYPTINK. Contact shadows under figures; Aldric's shadow lags 0.4s (FX-01). Hard edges within 1.5m, soft beyond. Triumphant violence mixed with corruption; explosive shards, lightning arcs, mist swirling; action: Aldric (CH-01 SWINGING, EYE-FLARE, SHADOW-LAG, BLOODSPATTER) mid-swing off-axis from coffin axis, irises replaced by P12 pinpoints (FX-07), shadow lags 0.4s, bloodspatter dry P14 right side only. Energy volley shards (FX-04, nine discrete shards P10 core/P12 edge) radiating from PRP-05 SWING-ARC; explosive stone shards scatter toward camera. Lady Elowen (CH-02 VEIL-DOWN, WARNING) gesturing left hand, double-border warning bubble. Choir (CH-04 SCATTERED) in background ring. PRP-09 CRACKED at right ankle. PRP-06 RADIANT-FORMING→CONTRACTING (P10/P11 line) on floor. PRP-07 OOZING blood vein (P15 interior, P02 walls) crossing compass rose. Vault CRYPTINK; character positions: CH-01: Mid-swing off-axis from coffin axis, CH-02: Gesturing, veil down, CH-04: Scattered in background ring | character orientation: CH-01: Along swing arc, off-axis, CH-02: Facing Aldric, left hand gesturing, CH-04: Scattered positions | lighting state: LIGHT-01 key, LIGHT-03 rim, LIGHT-04 moon shaft, LIGHT-05 arterial underlight active, FX-03 lightning | weather: Indoor crypt; explosive violence, mist swirling; no speech bubbles, no captions, no lettering, no text, no watermarks, no panel borders",
+      "character_ids": [
+        "CH-01",
+        "CH-02",
+        "CH-04"
+      ],
+      "environment_id": "ENV-01",
+      "prop_ids": [
+        "PRP-05",
+        "PRP-06",
+        "PRP-07",
+        "PRP-09"
+      ],
+      "composition": {
+        "dominant_visual_idea": "Aldric's violent, corrupted strike that mixes triumph with poison",
+        "focal_point": "Aldric's sword and the volley of energy shards",
+        "secondary_details": [
+          "Nine energy shards scattering stone (FX-04)",
+          "Lightning arcs bathing Aldric in blinding white (FX-03)",
+          "Elowen's double-border warning bubble (CH-02 WARNING)"
+        ],
+        "emotion": "Triumphant violence mixed with corruption; hero feels empowered yet poisoned",
+        "visual_message": "The hero strikes with corrupted power; the seal breaks as Elowen warns him to run"
+      },
+      "continuity": {
+        "environment_id": "ENV-01",
+        "character_positions": {
+          "CH-01": "Mid-swing off-axis from coffin axis",
+          "CH-02": "Gesturing, veil down",
+          "CH-04": "Scattered in background ring"
+        },
+        "character_orientations": {
+          "CH-01": "Along swing arc, off-axis",
+          "CH-02": "Facing Aldric, left hand gesturing",
+          "CH-04": "Scattered positions"
+        },
+        "prop_states": {
+          "PRP-05": "SWING-ARC",
+          "PRP-06": "RADIANT-FORMING to CONTRACTING",
+          "PRP-07": "OOZING",
+          "PRP-09": "CRACKED"
+        },
+        "lighting_state": "LIGHT-01 key, LIGHT-03 rim, LIGHT-04 moon shaft, LIGHT-05 arterial underlight active, FX-03 lightning",
+        "weather": "Indoor crypt; explosive violence, mist swirling",
+        "transition_from_previous": "From Panel 2: Aldric swings launching volley of energy; explosive shards scatter stone; lightning arcs. Elowen warns: \"Run, Aldric! The seal breaks now!\" CH-04 scattered. PRP-06 radiant runes bloom contracting into dark sigil racing toward Aldric's chest"
+      },
+      "character_states": [
+        {
+          "character_id": "CH-01",
+          "expression": "Eyes flared to P12 pinpoints (FX-07), rage",
+          "pose": "Mid-swing, off-axis",
+          "gesture": "Swinging sword two-handed (but right hand only on hilt per lock)",
+          "position": "Off-axis from coffin centre",
+          "emotional_state": "Empowered yet poisoned, rage",
+          "temporary_appearance": "SWINGING, EYE-FLARE, SHADOW-LAG, BLOODSPATTER"
+        },
+        {
+          "character_id": "CH-02",
+          "expression": "Urgent warning",
+          "pose": "Veil down, gesturing left hand",
+          "gesture": "Left hand raised in warning",
+          "position": "Near altar/coffin",
+          "emotional_state": "Desperate urgency",
+          "temporary_appearance": "VEIL-DOWN, WARNING"
+        },
+        {
+          "character_id": "CH-04",
+          "expression": "Hood interior VOID",
+          "pose": "Scattered from circle",
+          "gesture": "None",
+          "position": "Background ring, scattered",
+          "emotional_state": "Disrupted ritual",
+          "temporary_appearance": "SCATTERED"
+        }
+      ],
+      "lettering": {
+        "dialogue": [
+          "Aldric: \"Let the dam burst!\"",
+          "Lady Elowen: \"Run, Aldric! The seal breaks now!\""
+        ],
+        "captions": [
+          "\"Honor meets its ruin.\""
+        ],
+        "sound_effects": [
+          "FX-03: LIGHTNING (blinding white arcs)",
+          "FX-04: ENERGY VOLLEY (nine shards scattering)"
+        ]
+      },
+      "negative_prompt": "no extra fingers, no deformed hands, no duplicate characters, no inconsistent character design; No pure #000000 in panel art; No glossy 3D, cel shading, anime line reduction, flat vector, photoreal pores; No helm/cape/long clean hair/glowing veins/horns/bare chest/two-handed sword grip on Aldric; No youthful/hood/crown/bare arms/black eyes/glowing eyes/right-hand staff on Elowen; No legs/feet/jawbone/teeth/eyeballs/weapon/wings/tail/extra arms on Wraith; No visible faces/individual marks/weapons/levitation on Choir; No eyes/open mouth/colour/specular/outside mirror/sword on Hollow; No CH-06 figure ever; No more than 4 cantors ever; No architecture <40% panel area; No caption >2 lines; No round balloons; No letterspaced body copy; No justified/hyphenated text; no speech bubbles, no captions, no lettering, no text, no watermarks, no panel borders",
+      "provider": "generic",
+      "reference_images": []
+    },
+    {
+      "panel_number": 4,
+      "page_number": 1,
+      "panel_on_page": 4,
+      "panel_layout": "Split tier; full page width 1600x533 (3:1), internally split 55% mirror (left) / 45% altar (right)",
+      "camera_shot_and_angle": "Eye-level two-shot (CAM-03). 50mm equivalent, camera height 1.65m, 0° tilt, straight-on to mirror and altar; vanishing point inside frame.",
+      "lighting_and_mood": "Left key: LIGHT-01 raking from camera-right at 70°, P12 CANDLEGOLD (~2200K) across mirror surface. Left accent: LIGHT-07 cold WRAITHPALLOR bounce from within mirror (~6500K), 8% area, source inside glass; illuminates CH-05; Hollow casts no shadow. Right key: LIGHT-01 corona from above, P12 (~2200K). Right fill: LIGHT-02 altar votives, P12 (~2200K), 30%. Right underlight: LIGHT-05 PRP-06 sigil underlight, P15 ARTERIAL (~1800K red), from floor upward 25° under altar and chalice. Left side cold ghostly bounce vs warm candle rake; right side warm candle with arterial red underlight. Mirror side deep CRYPTINK, P02 floor, contact shadow under Aldric; altar side chiaroscuro with CRYPTINK floor, hard shadows from chalice and Elowen. No ambient fill; P04 bounce glaze at 12% only. Horror deepens, desperate bargain; damp stone specular; dust motes. 12% dead negative space in darkest corner (lower-left mirror void) for caption.",
+      "visual_action": "Left (mirror, 55%): Mirror niche (ENV-03), pointed recess 0.9m wide; PRP-04 cracked mirror (spider crack, seven radial fractures); salt line along sill (hairline break); Aldric (CH-01 BASE) peering into mirror from right edge of left zone. CH-05 HOLLOW-SHOWING inside PRP-04 - gaunt double, no eyes, seven stitches, skin VELLUM with P04 vascular tracery, surcoat desaturated #3A1418, zero specular, empty baldric; mirror background replaced by P01 VOID (no crypt reflection). Right foreground (altar, 45%): Altar block (ENV-01.C) with chipped SE corner; Elowen (CH-02 PRESENTING-CHALICE, VEIL-UP) left hand presenting PRP-03 SILVER CHALICE at chest height; state transitioning PRESENTED→FRACTURED→SHATTERED→RELEASED. Right background: Altar steps with LIGHT-02 votives; reredos with GRAVEMOSS; vault CRYPTINK.",
+      "dialogue_and_sfx": [
+        "Caption: \"The past bleeds his hands.\"",
+        "Lady Elowen: \"Only she can bind him - forever.\""
+      ],
+      "image_generation_prompt": "Gothic European horror. Painterly-ink hybrid: fully resolved drawing under a soft oil glaze. Everything rendered as if lit by one dying flame in a stone room. Depth from value collapse, not detail. Background falls to CRYPTINK within 4 metres. No glossy 3D, no cel shading, no anime line reduction, no flat vector, no photoreal skin pore detail; linework: Brush-nib ink, variable weight 0.6pt→3.2pt at 1600px page width. Heaviest line always contact shadow (form meets ground or overlap); lightest lines interior texture. All lines broken, never closed uniformly. Gaps 20-30% perimeter on cloth and stone. Rock/stone edges: chisel-flat with chipped micro-notches. Cloth edges: dry-brush fray. Metal edges: single clean highlight line plus one broken shadow line. Crosshatching only in darkest 15% value range; spacing irregular, direction follows form. No pure black outline. Outline colour CRYPTINK or SLATE; locked palette: P01 VOID #06060A, P02 CRYPTINK #101019, P03 SLATE #1B2030, P04 BRUISE #2E2440, P05 COLDSTONE #39404F, P06 GRAVEMOSS #3B4436, P07 ASH #8A8C90, P08 WRAITHPALLOR #B7BEC9, P09 BONE #C8C1AF, P10 VELLUM #E7DFCC, P11 FLAMECORE #FFF4D6, P12 CANDLEGOLD #E2A94F, P13 CORRUPTGOLD #B27A1F, P14 OXBLOOD #4A1119, P15 ARTERIAL #7E1622, P16 RUST #6B3A22, P17 VERDIGRIS #2F5D52, P18 COBALT #1C3A6B, P19 SILVER #A7AEBB, P20 SILVERSPEC #E9EEF4; Aldric, the Oathbound (CH-01): 34-year-old male, 1.85m, knight-athletic build, shoulder span 0.52m, waist 0.78m. Left forearm 1.5cm shorter and rotated 8° from old break. Black hair #12100F shoulder-length (12cm), centre-left part, soaked to temples, three strands across right brow. Square jaw, wide mouth, thin lower lip. Nose broken once, bridge deviated 4mm right. Eyes grey-green #5E6E62, heavy upper lid. Scar 3cm through outer left eyebrow, hairless. Stubble uniform 2mm. Blackened half-plate: breastplate, pauldrons, vambraces, no helm, no greaves (mail chausses). 4-in-1 riveted mail coif pushed back. Oxblood #4A1119 surcoat, ankle-length back, swallowtail torn away below left knee, hem frayed, right shoulder seam split. 6cm umber #2A1D16 leather belt, brass #8A6A2E buckle. Fingerless mail gloves. Sword baldric left hip. Lead pilgrim badge PRP-09 on boot lace right ankle. | anatomy: Human male, 2 arms / 2 legs / 10 fingers / 10 toes. No mutation, no extra anatomy in any state. | palette: P02 CRYPTINK, P03 SLATE, P19 SILVER 15%, P14 OXBLOOD, #2A1D16 umber leather, P04 BRUISE, P09 BONE | distinctive features: Shadow that lags and disobeys (FX-01), When EYE-FLARE active, both irises replaced by P12 CANDLEGOLD pinpoints with no pupil, Left forearm 1.5cm shorter and rotated 8°, Scar through outer left eyebrow, Surcoat swallowtail torn below left knee | Gothic European horror, painterly-ink hybrid, chiaroscuro lighting; Lady Elowen, the Unrememberer (CH-02): Apparent 58, 1.72m, stooped 3° forward, eyeline 1.63m. Gaunt 61kg, wrists 14cm, long-fingered hands 9.5cm middle finger. White-silver #D8D6CE hair, centre-parted, two 20cm strands framing face, rest in single 3-strand braid coiled twice at nape, fixed with plain silver pin. Long oval face, severe cheekbones, hollow temples. Deep-set eyes, irises clouded pearl #C9CBD0, pupils barely distinguishable (reads as blind). Thin lips, upper lip shadowed. Two vertical nasolabial cuts. 4cm pale brand over sternum (never visible). Floor-length charcoal wool #1A1A1F gown, high collar to jaw, 128 gores, hem 4cm off floor mud-darkened. Bell sleeves, cuff opening 22cm, lined P14. Widow's veil same charcoal, 90cm, falling to mid-back, worn up in Panels 1,4,5 and down over crown in Panel 3. Silver reliquary chain P19 at throat holding PRP-08. Four silver rings: index, middle, ring, little of left hand only. No shoes visible. | anatomy: Human female, 2 arms / 2 legs / 10 fingers / 10 toes. | palette: #1A1A1F wool, P19 SILVER, P20 SILVERSPEC 1%, P02 CRYPTINK, P09/P10 face light, P04 BRUISE, P17 VERDIGRIS 4% | distinctive features: Never blinks on-panel, Left hand always the gesturing hand, Never touches Aldric, Veil worn up in Panels 1,4,5; down in Panel 3 | Gothic European horror, painterly-ink hybrid, chiaroscuro lighting; The Hollow (Mirror Double of Aldric) (CH-05): Exists only inside PRP-04. Never in room, never in other reflective surfaces, never overlapping Aldric. Age 34, height 1.85m identical to CH-01. Same skeleton, mass reduced to ~48kg. Ribs 7-10 countable through chest. Clavicles severe. Cheek hollows 1cm deep. Same 8° forearm rotation. Skin VELLUM #E7DFCC with P04 BRUISE vascular tracery across temples, throat, forearms - visible, always, fine as hair. No blood. No eyes - both sockets covered by smooth unbroken skin, seamless, no lid line. Mouth sewn shut with black thread, exactly seven stitches, X-pattern, 1.5cm apart, spanning 11cm. Never opens. Hair same cut and part as CH-01 but dry, lank, #3A342E, no sheen. Identical armour and surcoat but surcoat desaturated to #3A1418, all metal P03 with zero specular, sword absent - baldric empty. Casts no reflection, no shadow. Mirrors Aldric's pose inverted with 0.4s lag. | anatomy: Human male, 2 arms / 2 legs / 10 fingers / 10 toes. No eyes, mouth sewn shut. | palette: P10 30%, P09 25%, P04 20%, P03 20%, P01 5% | distinctive features: Exists only inside PRP-04 cracked mirror, No eyes - smooth skin over sockets, Mouth sewn shut with seven black stitches, Skin VELLUM with P04 vascular tracery, Zero specular on metal, Mirrors Aldric's pose inverted with 0.4s lag, Casts no reflection, no shadow | Gothic European horror, painterly-ink hybrid, mirror reflection rendering, zero specular; scene state for CH-01 | expression: Horror, recognition | pose: Peering into mirror | gesture: None | position: Right edge of mirror zone | emotional state: Horror at seeing hollow self | temporary appearance: BASE, FX-01 shadow-lag faces wrong way; scene state for CH-02 | expression: Grim resolve | pose: Presenting chalice at chest height | gesture: Left hand presenting chalice | position: At altar | emotional state: Desperate determination | temporary appearance: VEIL-UP, PRESENTING-CHALICE; scene state for CH-05 | expression: No eyes (smooth skin), mouth sewn shut | pose: Mirroring Aldric inverted with 0.4s lag | gesture: None (or HOLLOW-GESTURING if raised hand) | position: Inside PRP-04 mirror | emotional state: Hollow, empty | temporary appearance: HOLLOW-SHOWING; location Crypt of the Church of Saint-Cendre (ENV-01) | Late Gothic c.1450 Low Countries/Burgundian. Pointed arches, chipped voussoirs, hand-blown crown glass, iron ecclesiastical hardware. Full plate harness 1440s, no Maximilian fluting. Polished silvered bronze mirrors, no glass mirrors. Stone always damp, vault lost to CRYPTINK. | layout: North up, grid 1m=1 square. ENV-01.A Threshold: pointed arch 3.2x2.4m at y=-6, chipped voussoirs, worn concave threshold. ENV-01.B Coffin Ring: centre 0,0, iron coffin 2.1x0.75x0.6m lid offset 3cm west, 8-point compass rose COLDSTONE/SLATE 4.2m diameter, four cantors at N/E/S/W radius 1.6m. ENV-01.C Altar Apse: north y=+5..+8 raised 0.54m on three steps, altar block 2.0x0.9x1.0m COLDSTONE chipped SE corner, triptych reredos paint lost to GRAVEMOSS. ENV-01.D Mirror Niche: west wall y=0, pointed recess 0.9m wide 2.4m tall 0.3m deep, holds PRP-04. ENV-01.E Sealed Door: NW x=-4,y=+6, low round-headed 1.8m bricked up crossed by two iron bands, behind it ENV-04. ENV-01.F Stair: south of threshold descending 7 visible steps off-panel. | fixed light sources: LIGHT-01: Iron corona 12 candles suspended 2.6m above coffin, P12 CANDLEGOLD, key for crypt, falloff 3m, sputters P1, LIGHT-02: Six votives on altar steps, P12 weaker, fill zone C 30% LIGHT-01, LIGHT-03: Two floor candelabra flanking threshold, P12, rim on Aldric from behind camera-left, LIGHT-04: Moon shaft through west rose window PRP-11, P18 COBALT, hard parallelogram 1.2x3.5m floor x=-2,y=-1, never moves, LIGHT-05: PRP-06 sigil underlight, P15 ARTERIAL, Panels 3-4 only, from floor upward 25° tilt, LIGHT-06: Arrow-loop at step 4 ENV-02, P18 COBALT, 5% area, LIGHT-07: Cold WRAITHPALLOR bounce from within mirror PRP-04, 8% area, source inside glass; prop Silver Chalice (PRP-03) | 18cm tall, 11cm bowl diameter, SILVER with VERDIGRIS in engraving; six lobes; band of empty cartouches around bowl (never lettered); stem knop black glass; foot 9cm. | state: SHATTERED→RELEASED; prop Cracked Mirror (PRP-04) | Polished silvered bronze 0.7x1.4m in plain oak frame 6cm wide no carving. Surface tarnish GRAVEMOSS at edges. Spider crack radiating from point 18cm above centre with seven radial fractures and two concentric rings. Reflection never physically accurate. | state: HOLLOW-SHOWING - CH-05 present, crypt behind him unreflected replaced by P01; prop The Dark Sigil (PRP-06) | Nine-fold geometry: circle 1.4m diameter struck by nine chords, 4cm hollow centre. Renders as RADIANT (P10/P11 line 2% area) or DARK (P15 core with P02 line, edges eating light). | state: CONTRACTING→RACING→DEVOURING; dominant visual idea: The confrontation with one's hollow self and the binding rite; focal point: Aldric's reflection in the cracked mirror (left side); secondary details: Cracked mirror showing the hollow Aldric (CH-05 HOLLOW-SHOWING), Silver chalice shattering and releasing golden runes (PRP-03 SHATTERED→RELEASED), Dark sigil contracting (PRP-06 DEVOURING); emotional read: Deepening horror, desperate bargain for salvation; framing: Split tier; full page width 1600x533 (3:1), internally split 55% mirror (left) / 45% altar (right); camera: Eye-level two-shot (CAM-03). 50mm equivalent, camera height 1.65m, 0° tilt, straight-on to mirror and altar; vanishing point inside frame; lighting: Left key: LIGHT-01 raking from camera-right at 70°, P12 CANDLEGOLD (~2200K) across mirror surface. Left accent: LIGHT-07 cold WRAITHPALLOR bounce from within mirror (~6500K), 8% area, source inside glass; illuminates CH-05; Hollow casts no shadow. Right key: LIGHT-01 corona from above, P12 (~2200K). Right fill: LIGHT-02 altar votives, P12 (~2200K), 30%. Right underlight: LIGHT-05 PRP-06 sigil underlight, P15 ARTERIAL (~1800K red), from floor upward 25° under altar and chalice. Left side cold ghostly bounce vs warm candle rake; right side warm candle with arterial red underlight. Mirror side deep CRYPTINK, P02 floor, contact shadow under Aldric; altar side chiaroscuro with CRYPTINK floor, hard shadows from chalice and Elowen. No ambient fill; P04 bounce glaze at 12% only. Horror deepens, desperate bargain; damp stone specular; action: Left (mirror, 55%): Mirror niche (ENV-03), pointed recess 0.9m wide; PRP-04 cracked mirror (spider crack, seven radial fractures); salt line along sill (hairline break); Aldric (CH-01 BASE) peering into mirror from right edge of left zone. CH-05 HOLLOW-SHOWING inside PRP-04 - gaunt double, no eyes, seven stitches, skin VELLUM with P04 vascular tracery, surcoat desaturated #3A1418, zero specular, empty baldric; mirror background replaced by P01 VOID (no crypt reflection). Right foreground (altar, 45%): Altar block (ENV-01.C) with chipped SE corner; Elowen (CH-02 PRESENTING-CHALICE, VEIL-UP) left hand presenting PRP-03 SILVER CHALICE at chest height; state transitioning PRESENTED→FRACTURED→SHATTERED→RELEASED. Right background: Altar steps with LIGHT-02 votives; reredos with GRAVEMOSS; vault CRYPTINK; character positions: CH-01: Right edge of left zone, peering into mirror, CH-02: At altar, right zone, presenting chalice, CH-05: Inside PRP-04 mirror, mirror niche ENV-03 | character orientation: CH-01: Facing mirror, west, CH-02: Facing camera/altar, presenting chalice, CH-05: Mirroring Aldric inverted with 0.4s lag | lighting state: LIGHT-01 raking mirror, LIGHT-07 bounce from mirror, LIGHT-02 altar fill, LIGHT-05 arterial underlight | weather: Indoor; horror deepens, desperate bargain; no speech bubbles, no captions, no lettering, no text, no watermarks, no panel borders",
+      "character_ids": [
+        "CH-01",
+        "CH-02",
+        "CH-05"
+      ],
+      "environment_id": "ENV-01",
+      "prop_ids": [
+        "PRP-03",
+        "PRP-04",
+        "PRP-06"
+      ],
+      "composition": {
+        "dominant_visual_idea": "The confrontation with one's hollow self and the binding rite",
+        "focal_point": "Aldric's reflection in the cracked mirror (left side)",
+        "secondary_details": [
+          "Cracked mirror showing the hollow Aldric (CH-05 HOLLOW-SHOWING)",
+          "Silver chalice shattering and releasing golden runes (PRP-03 SHATTERED→RELEASED)",
+          "Dark sigil contracting (PRP-06 DEVOURING)"
+        ],
+        "emotion": "Deepening horror, desperate bargain for salvation",
+        "visual_message": "Aldric confronts his hollow reflection as Elowen shatters the chalice to bind him with dark sigil"
+      },
+      "continuity": {
+        "environment_id": "ENV-01",
+        "character_positions": {
+          "CH-01": "Right edge of left zone, peering into mirror",
+          "CH-02": "At altar, right zone, presenting chalice",
+          "CH-05": "Inside PRP-04 mirror, mirror niche ENV-03"
+        },
+        "character_orientations": {
+          "CH-01": "Facing mirror, west",
+          "CH-02": "Facing camera/altar, presenting chalice",
+          "CH-05": "Mirroring Aldric inverted with 0.4s lag"
+        },
+        "prop_states": {
+          "PRP-04": "HOLLOW-SHOWING",
+          "PRP-03": "SHATTERED→RELEASED",
+          "PRP-06": "CONTRACTING→RACING→DEVOURING"
+        },
+        "lighting_state": "LIGHT-01 raking mirror, LIGHT-07 bounce from mirror, LIGHT-02 altar fill, LIGHT-05 arterial underlight",
+        "weather": "Indoor; horror deepens, desperate bargain; damp stone specular",
+        "transition_from_previous": "From Panel 3: Aldric swings, energy volley, lightning, radiant runes contracting. To Panel 4: Aldric peers into cracked mirror sees Hollow; Elowen places silver chalice on altar demanding binding rite; chalice shatters releasing golden runes forming dark sigil devouring Aldric's life force"
+      },
+      "character_states": [
+        {
+          "character_id": "CH-01",
+          "expression": "Horror, recognition",
+          "pose": "Peering into mirror",
+          "gesture": "None",
+          "position": "Right edge of mirror zone",
+          "emotional_state": "Horror at seeing hollow self",
+          "temporary_appearance": "BASE, FX-01 shadow-lag faces wrong way"
+        },
+        {
+          "character_id": "CH-02",
+          "expression": "Grim resolve",
+          "pose": "Presenting chalice at chest height",
+          "gesture": "Left hand presenting chalice",
+          "position": "At altar",
+          "emotional_state": "Desperate determination",
+          "temporary_appearance": "VEIL-UP, PRESENTING-CHALICE"
+        },
+        {
+          "character_id": "CH-05",
+          "expression": "No eyes (smooth skin), mouth sewn shut",
+          "pose": "Mirroring Aldric inverted with 0.4s lag",
+          "gesture": "None (or HOLLOW-GESTURING if raised hand)",
+          "position": "Inside PRP-04 mirror",
+          "emotional_state": "Hollow, empty",
+          "temporary_appearance": "HOLLOW-SHOWING"
+        }
+      ],
+      "lettering": {
+        "dialogue": [
+          "Lady Elowen: \"Only she can bind him - forever.\""
+        ],
+        "captions": [
+          "\"The past bleeds his hands.\""
+        ],
+        "sound_effects": [
+          "FX-08: GOLD RUNE BURST (P13 glyphs rising from shards)"
+        ]
+      },
+      "negative_prompt": "no extra fingers, no deformed hands, no duplicate characters, no inconsistent character design; No pure #000000 in panel art; No glossy 3D, cel shading, anime line reduction, flat vector, photoreal pores; No helm/cape/long clean hair/glowing veins/horns/bare chest/two-handed sword grip on Aldric; No youthful/hood/crown/bare arms/black eyes/glowing eyes/right-hand staff on Elowen; No legs/feet/jawbone/teeth/eyeballs/weapon/wings/tail/extra arms on Wraith; No visible faces/individual marks/weapons/levitation on Choir; No eyes/open mouth/colour/specular/outside mirror/sword on Hollow; No CH-06 figure ever; No more than 4 cantors ever; No architecture <40% panel area; No caption >2 lines; No round balloons; No letterspaced body copy; No justified/hyphenated text; no speech bubbles, no captions, no lettering, no text, no watermarks, no panel borders",
+      "provider": "generic",
+      "reference_images": []
+    },
+    {
+      "panel_number": 5,
+      "page_number": 1,
+      "panel_on_page": 5,
+      "panel_layout": "Full-bleed; page 1600x2400 (2:3); panel bleeds all four sides",
+      "camera_shot_and_angle": "High collapse (CAM-04). 28mm equivalent, camera height 3.2m looking down 45°, centred on collapse axis; vanishing point inside frame.",
+      "lighting_and_mood": "Only active: LIGHT-04 moon shaft through fractured west rose window (PRP-11 FRACTURED), P18 COBALT (~4500K); hard-edged broken parallelogram on floor, cracked by window fracture. LIGHT-01/02/03 OFF (candles cold). LIGHT-05 conflict resolved: OFF (sigil devouring is self-illuminating P15 rim). Monochromatic cold cobalt moonlight. Extreme chiaroscuro; nearly entire panel CRYPTINK/P02/P01; moonlight creates sharp fractured rectangles; contact shadows minimal under rubble; Aldric's tear tracks catch P10 spec. Overwhelming dread, forced surrender, blackout; dust motes minimal (at most 5 in P07 at 20% per ENV-04); stone damp but unreadable in darkness. 12% dead negative space preserved for whisper before blackout.",
+      "visual_action": "Rubble and masonry fragments (FX-09, 12 motion streaks, 5° leftward drift). PRP-05 DROPPED lying point-north across compass rose. PRP-02 EMPTY coffin. PRP-03 SHATTERED shards (SH-01...SH-09 locked arrangement on altar top). Aldric (CH-01 KNEELING, TEAR-TRACKS) kneeling amid rubble, tears P10 2% spec. Walls imploding inward; surviving trio swallowed - only 2 robes (CH-02) and 1 hem (CH-04) visible in rubble. PRP-07 DRAINED (dry P14 crust only). PRP-10 COLD (0 lit). PRP-06 DEVOURING (no longer shape; P01 void 20cm across in Aldric's chest with P15 rim). PRP-11 FRACTURED (two cracked petals). Bricked north-west door (ENV-01.E) opening to ENV-04 - flat P01 VOID with faint P03 horizon line at 60% frame height tilted 4° clockwise; no geometry, no figure (CH-06 never depicted). Vault CRYPTINK.",
+      "dialogue_and_sfx": [
+        "Caption: \"Choose between broken wings and endless night.\"",
+        "Inner monologue (Aldric): \"My soul chooses silence.\"",
+        "Whisper: \"Did you hear that?\""
+      ],
+      "image_generation_prompt": "Gothic European horror. Painterly-ink hybrid: fully resolved drawing under a soft oil glaze. Everything rendered as if lit by one dying flame in a stone room. Depth from value collapse, not detail. Background falls to CRYPTINK within 4 metres. No glossy 3D, no cel shading, no anime line reduction, no flat vector, no photoreal skin pore detail; linework: Brush-nib ink, variable weight 0.6pt→3.2pt at 1600px page width. Heaviest line always contact shadow (form meets ground or overlap); lightest lines interior texture. All lines broken, never closed uniformly. Gaps 20-30% perimeter on cloth and stone. Rock/stone edges: chisel-flat with chipped micro-notches. Cloth edges: dry-brush fray. Metal edges: single clean highlight line plus one broken shadow line. Crosshatching only in darkest 15% value range; spacing irregular, direction follows form. No pure black outline. Outline colour CRYPTINK or SLATE; locked palette: P01 VOID #06060A, P02 CRYPTINK #101019, P03 SLATE #1B2030, P04 BRUISE #2E2440, P05 COLDSTONE #39404F, P06 GRAVEMOSS #3B4436, P07 ASH #8A8C90, P08 WRAITHPALLOR #B7BEC9, P09 BONE #C8C1AF, P10 VELLUM #E7DFCC, P11 FLAMECORE #FFF4D6, P12 CANDLEGOLD #E2A94F, P13 CORRUPTGOLD #B27A1F, P14 OXBLOOD #4A1119, P15 ARTERIAL #7E1622, P16 RUST #6B3A22, P17 VERDIGRIS #2F5D52, P18 COBALT #1C3A6B, P19 SILVER #A7AEBB, P20 SILVERSPEC #E9EEF4; Aldric, the Oathbound (CH-01): 34-year-old male, 1.85m, knight-athletic build, shoulder span 0.52m, waist 0.78m. Left forearm 1.5cm shorter and rotated 8° from old break. Black hair #12100F shoulder-length (12cm), centre-left part, soaked to temples, three strands across right brow. Square jaw, wide mouth, thin lower lip. Nose broken once, bridge deviated 4mm right. Eyes grey-green #5E6E62, heavy upper lid. Scar 3cm through outer left eyebrow, hairless. Stubble uniform 2mm. Blackened half-plate: breastplate, pauldrons, vambraces, no helm, no greaves (mail chausses). 4-in-1 riveted mail coif pushed back. Oxblood #4A1119 surcoat, ankle-length back, swallowtail torn away below left knee, hem frayed, right shoulder seam split. 6cm umber #2A1D16 leather belt, brass #8A6A2E buckle. Fingerless mail gloves. Sword baldric left hip. Lead pilgrim badge PRP-09 on boot lace right ankle. | anatomy: Human male, 2 arms / 2 legs / 10 fingers / 10 toes. No mutation, no extra anatomy in any state. | palette: P02 CRYPTINK, P03 SLATE, P19 SILVER 15%, P14 OXBLOOD, #2A1D16 umber leather, P04 BRUISE, P09 BONE | distinctive features: Shadow that lags and disobeys (FX-01), When EYE-FLARE active, both irises replaced by P12 CANDLEGOLD pinpoints with no pupil, Left forearm 1.5cm shorter and rotated 8°, Scar through outer left eyebrow, Surcoat swallowtail torn below left knee | Gothic European horror, painterly-ink hybrid, chiaroscuro lighting; scene state for CH-01 | expression: Tear-tracked, hollow resignation | pose: Kneeling amid rubble | gesture: None | position: Centre of collapse | emotional state: Overwhelming dread, forced surrender | temporary appearance: KNEELING, TEAR-TRACKS; location Crypt of the Church of Saint-Cendre (ENV-01) | Late Gothic c.1450 Low Countries/Burgundian. Pointed arches, chipped voussoirs, hand-blown crown glass, iron ecclesiastical hardware. Full plate harness 1440s, no Maximilian fluting. Polished silvered bronze mirrors, no glass mirrors. Stone always damp, vault lost to CRYPTINK. | layout: North up, grid 1m=1 square. ENV-01.A Threshold: pointed arch 3.2x2.4m at y=-6, chipped voussoirs, worn concave threshold. ENV-01.B Coffin Ring: centre 0,0, iron coffin 2.1x0.75x0.6m lid offset 3cm west, 8-point compass rose COLDSTONE/SLATE 4.2m diameter, four cantors at N/E/S/W radius 1.6m. ENV-01.C Altar Apse: north y=+5..+8 raised 0.54m on three steps, altar block 2.0x0.9x1.0m COLDSTONE chipped SE corner, triptych reredos paint lost to GRAVEMOSS. ENV-01.D Mirror Niche: west wall y=0, pointed recess 0.9m wide 2.4m tall 0.3m deep, holds PRP-04. ENV-01.E Sealed Door: NW x=-4,y=+6, low round-headed 1.8m bricked up crossed by two iron bands, behind it ENV-04. ENV-01.F Stair: south of threshold descending 7 visible steps off-panel. | fixed light sources: LIGHT-01: Iron corona 12 candles suspended 2.6m above coffin, P12 CANDLEGOLD, key for crypt, falloff 3m, sputters P1, LIGHT-02: Six votives on altar steps, P12 weaker, fill zone C 30% LIGHT-01, LIGHT-03: Two floor candelabra flanking threshold, P12, rim on Aldric from behind camera-left, LIGHT-04: Moon shaft through west rose window PRP-11, P18 COBALT, hard parallelogram 1.2x3.5m floor x=-2,y=-1, never moves, LIGHT-05: PRP-06 sigil underlight, P15 ARTERIAL, Panels 3-4 only, from floor upward 25° tilt, LIGHT-06: Arrow-loop at step 4 ENV-02, P18 COBALT, 5% area, LIGHT-07: Cold WRAITHPALLOR bounce from within mirror PRP-04, 8% area, source inside glass; prop Iron Coffin (PRP-02) | 2.1x0.75x0.6m hammered iron P02/P03, six strap hinges. Lid bears worn effigy of knight with face chiselled away - blank oval, never a face. Interior lined with rotted VERDIGRIS velvet. Water pool 1cm in base. | state: EMPTY - interior empty; prop Silver Chalice (PRP-03) | 18cm tall, 11cm bowl diameter, SILVER with VERDIGRIS in engraving; six lobes; band of empty cartouches around bowl (never lettered); stem knop black glass; foot 9cm. | state: SHATTERED - nine named shards SH-01...SH-09 on altar top, arrangement locked: bowl rim in three arcs facing camera, stem in two pieces pointing north; prop Longsword (Aldric) (PRP-05) | Blade 92cm double-edged, fuller 60cm, P03 with P19 edge line; cross-guard straight 20cm SLATE with P19 spec; grip 22cm oxblood leather over cord; scent-stopper pommel P19 engraved with crossed-out pilgrim shell. Scabbard: oxblood tooled leather, chape P19, two suspension bands. | state: DROPPED - Panel 5, lying point-north across compass rose; prop The Dark Sigil (PRP-06) | Nine-fold geometry: circle 1.4m diameter struck by nine chords, 4cm hollow centre. Renders as RADIANT (P10/P11 line 2% area) or DARK (P15 core with P02 line, edges eating light). | state: DEVOURING - no longer shape; P01 void 20cm across in Aldric's chest with P15 rim; prop Dark Blood Vein (PRP-07) | Fissure following floor crack from ENV-03 to compass rose, 4cm wide, walls P02, interior P15 with slow 3s pulse; edges crusted P14. | state: DRAINED - dry, P14 crust only; prop Iron Corona & Candles (PRP-10) | Iron ring 1.1m diameter, twelve sockets, three suspension chains lost to dark above, tallow candles uneven height, wax runs 8-14cm. | state: COLD - 0 lit Panel 5; prop Rose Window \"The Unremembered\" (PRP-11) | 3.4m diameter, nine petals hand-blown crown glass: P18 COBALT, P14, P17 VERDIGRIS, P12 centre boss; lead cames 8mm; two petals cracked and sagging. | state: FRACTURED - two cracked petals Panel 5; dominant visual idea: The hall's collapse and Aldric's forced surrender to endless night; focal point: Aldric kneeling amid the rubble (center); secondary details: Dropped longsword lying point-north across compass rose (PRP-05 DROPPED), Empty iron coffin (PRP-02 EMPTY), Blackout with lingering whisper (TYPE-GOTHIC-01 whisper); emotional read: Overwhelming dread, resignation, chilling promise of whatever lies beyond; framing: Full-bleed; page 1600x2400 (2:3); panel bleeds all four sides; camera: High collapse (CAM-04). 28mm equivalent, camera height 3.2m looking down 45°, centred on collapse axis; vanishing point inside frame; lighting: Only active: LIGHT-04 moon shaft through fractured west rose window (PRP-11 FRACTURED), P18 COBALT (~4500K); hard-edged broken parallelogram on floor, cracked by window fracture. LIGHT-01/02/03 OFF (candles cold). LIGHT-05 conflict resolved: OFF (sigil devouring is self-illuminating P15 rim). Monochromatic cold cobalt moonlight. Extreme chiaroscuro; nearly entire panel CRYPTINK/P02/P01; moonlight creates sharp fractured rectangles; contact shadows minimal under rubble; Aldric's tear tracks catch P10 spec. Overwhelming dread, forced surrender, blackout; dust motes minimal (at most 5 in P07 at 20% per ENV-04); stone damp but unreadable in darkness. 12% dead negative space preserved for whisper before blackout; action: Rubble and masonry fragments (FX-09, 12 motion streaks, 5° leftward drift). PRP-05 DROPPED lying point-north across compass rose. PRP-02 EMPTY coffin. PRP-03 SHATTERED shards (SH-01...SH-09 locked arrangement on altar top). Aldric (CH-01 KNEELING, TEAR-TRACKS) kneeling amid rubble, tears P10 2% spec. Walls imploding inward; surviving trio swallowed - only 2 robes (CH-02) and 1 hem (CH-04) visible in rubble. PRP-07 DRAINED (dry P14 crust only). PRP-10 COLD (0 lit). PRP-06 DEVOURING (no longer shape; P01 void 20cm across in Aldric's chest with P15 rim). PRP-11 FRACTURED (two cracked petals). Bricked north-west door (ENV-01.E) opening to ENV-04 - flat P01 VOID with faint P03 horizon line at 60% frame height tilted 4° clockwise; no geometry, no figure (CH-06 never depicted). Vault CRYPTINK; character positions: CH-01: Kneeling amid rubble at centre, CH-02: Swallowed - only 2 robes visible in rubble, CH-04: Swallowed - only 1 hem visible in rubble | character orientation: CH-01: Facing forward, head bowed, CH-02: Indistinct in rubble, CH-04: Indistinct in rubble | lighting state: LIGHT-04 only (moon shaft through fractured rose window); LIGHT-01/02/03/05 OFF | weather: ENV-04 beyond: flat P01 VOID, faint P03 horizon; indoor collapse, blackout; no speech bubbles, no captions, no lettering, no text, no watermarks, no panel borders",
+      "character_ids": [
+        "CH-01"
+      ],
+      "environment_id": "ENV-01",
+      "prop_ids": [
+        "PRP-02",
+        "PRP-03",
+        "PRP-05",
+        "PRP-06",
+        "PRP-07",
+        "PRP-10",
+        "PRP-11"
+      ],
+      "composition": {
+        "dominant_visual_idea": "The hall's collapse and Aldric's forced surrender to endless night",
+        "focal_point": "Aldric kneeling amid the rubble (center)",
+        "secondary_details": [
+          "Dropped longsword lying point-north across compass rose (PRP-05 DROPPED)",
+          "Empty iron coffin (PRP-02 EMPTY)",
+          "Blackout with lingering whisper (TYPE-GOTHIC-01 whisper)"
+        ],
+        "emotion": "Overwhelming dread, resignation, chilling promise of whatever lies beyond",
+        "visual_message": "The ritual has failed utterly; Aldric kneels in ruin as the void claims him"
+      },
+      "continuity": {
+        "environment_id": "ENV-01",
+        "character_positions": {
+          "CH-01": "Kneeling amid rubble at centre",
+          "CH-02": "Swallowed - only 2 robes visible in rubble",
+          "CH-04": "Swallowed - only 1 hem visible in rubble"
+        },
+        "character_orientations": {
+          "CH-01": "Facing forward, head bowed",
+          "CH-02": "Indistinct in rubble",
+          "CH-04": "Indistinct in rubble"
+        },
+        "prop_states": {
+          "PRP-02": "EMPTY",
+          "PRP-03": "SHATTERED",
+          "PRP-05": "DROPPED",
+          "PRP-06": "DEVOURING",
+          "PRP-07": "DRAINED",
+          "PRP-10": "COLD",
+          "PRP-11": "FRACTURED"
+        },
+        "lighting_state": "LIGHT-04 only (moon shaft through fractured rose window); LIGHT-01/02/03/05 OFF",
+        "weather": "ENV-04 beyond: flat P01 VOID, faint P03 horizon; indoor collapse, blackout",
+        "transition_from_previous": "From Panel 4: chalice shatters releasing golden runes forming dark sigil devouring Aldric's life force. To Panel 5: hall groans, walls implode swallowing trio; Aldric kneels amid rubble; distant chilling laugh from beyond doorway; blackout with whisper \"Did you hear that?\" - wraith's laughter hints battle's aftermath"
+      },
+      "character_states": [
+        {
+          "character_id": "CH-01",
+          "expression": "Tear-tracked, hollow resignation",
+          "pose": "Kneeling amid rubble",
+          "gesture": "None",
+          "position": "Centre of collapse",
+          "emotional_state": "Overwhelming dread, forced surrender",
+          "temporary_appearance": "KNEELING, TEAR-TRACKS"
+        }
+      ],
+      "lettering": {
+        "dialogue": [
+          "Aldric (inner monologue): \"My soul chooses silence.\""
+        ],
+        "captions": [
+          "\"Choose between broken wings and endless night.\""
+        ],
+        "sound_effects": [
+          "Whisper (off-panel): \"Did you hear that?\"",
+          "FX-09: DUST & COLLAPSE (masonry fragments)"
+        ]
+      },
+      "negative_prompt": "no extra fingers, no deformed hands, no duplicate characters, no inconsistent character design; No pure #000000 in panel art; No glossy 3D, cel shading, anime line reduction, flat vector, photoreal pores; No helm/cape/long clean hair/glowing veins/horns/bare chest/two-handed sword grip on Aldric; No youthful/hood/crown/bare arms/black eyes/glowing eyes/right-hand staff on Elowen; No legs/feet/jawbone/teeth/eyeballs/weapon/wings/tail/extra arms on Wraith; No visible faces/individual marks/weapons/levitation on Choir; No eyes/open mouth/colour/specular/outside mirror/sword on Hollow; No CH-06 figure ever; No more than 4 cantors ever; No architecture <40% panel area; No caption >2 lines; No round balloons; No letterspaced body copy; No justified/hyphenated text; no speech bubbles, no captions, no lettering, no text, no watermarks, no panel borders",
+      "provider": "generic",
+      "reference_images": []
+    }
+  ],
+  "story": {
+    "premise": "The dead remember when they are unremembered. In a crumbling Gothic crypt, Lady Elowen leads a desperate ritual to bind an ancient wraith, but the pact corrupts the hero Aldric, leading to catastrophic collapse and a choice between broken wings and endless night.",
+    "narrative_direction": "Gothic European horror with themes of desperate pacts, corruption, and the price of salvation. Tone is dread, desperation, and inevitable doom. The narrative moves from ritual anticipation through violent confrontation to hollow revelation and final collapse.",
+    "structure": "5 panels across a single page (1600x2400px, 2:3). Panel 1: full-width establishing ritual. Panel 2: full-width wraith emergence. Panel 3: full-width heroic strike. Panel 4: split tier mirror/altar confrontation. Panel 5: full-bleed collapse and blackout.",
+    "beats": [
+      {
+        "label": "Ritual Begins",
+        "description": "Lady Elowen raises silver staff and begins chant over iron coffin; four cantors circle; Aldric watches from threshold; coffin lid ajar with finger visible; candle sputters.",
+        "panel_number": 1
+      },
+      {
+        "label": "Wraith Rises",
+        "description": "Ancient wraith emerges from mist at altar clawing stone; Aldric freezes in doorway; altar floor cracks revealing dark blood vein oozing.",
+        "panel_number": 2
+      },
+      {
+        "label": "Corrupted Strike",
+        "description": "Aldric swings sword launching energy volley; lightning arcs; eyes flare with inner fire; Elowen warns him to run; radiant runes contract into dark sigil racing toward his chest.",
+        "panel_number": 3
+      },
+      {
+        "label": "Mirror Confrontation",
+        "description": "Aldric sees hollow reflection in cracked mirror; Elowen shatters silver chalice releasing golden runes forming dark sigil that devours his life force.",
+        "panel_number": 4
+      },
+      {
+        "label": "Collapse and Blackout",
+        "description": "Hall implodes swallowing survivors; Aldric kneels in rubble tears streaming; inner monologue chooses silence; distant wraith laughter; blackout with whisper.",
+        "panel_number": 5
+      }
+    ],
+    "character_relationships": [
+      "Aldric and Lady Elowen: ritual partners turned antagonists",
+      "Aldric and Wraith: ancient enemy summoned by ritual",
+      "Aldric and Hollow: mirror double revealing inner corruption",
+      "Lady Elowen and Choir: ritual participants",
+      "Aldric and She Who Binds: off-page entity invoked for binding"
+    ],
+    "notes": "Key continuity fixes applied: LIGHT-01 sputter resolved as temporary; PRP-02 coffin state progression AJAR+FINGER→BREACHED→EMPTY; CH-04 present in P1, off-panel P2, scattered P3, swallowed P5; CH-02 veil states locked per panel; PRP-06 sigil sequence RADIANT-FORMING→CONTRACTING→RACING→DEVOURING; PRP-03 chalice PRESENTED→FRACTURED→SHATTERED→RELEASED; LIGHT-05 active P3-4 only, OFF in P5; FX-01 shadow-lag faces wrong way in P4 unexplained; ENV-01.E sealed door remains sealed, ENV-04 accessed through narrative implication only."
+  },
+  "art_bible": {
+    "style_id": "STYLE-GOTHIC-EU-01",
+    "global_style": "Gothic European horror. Painterly-ink hybrid: fully resolved drawing under a soft oil glaze. Everything rendered as if lit by one dying flame in a stone room. Depth from value collapse, not detail. Background falls to CRYPTINK within 4 metres. No glossy 3D, no cel shading, no anime line reduction, no flat vector, no photoreal skin pore detail.",
+    "visual_references": [
+      "Burgundian illuminated Hours (Rohan Master, Très Riches Heures night scenes) for candle logic",
+      "Dürer Knight, Death and the Devil for silhouette weight",
+      "Caspar David Friedrich Abbey in the Oakwood for architectural dread",
+      "Piranesi Carceri for depth stacking",
+      "Odilon Redon charcoal for mist",
+      "Zdzisław Beksiński only for the void in ENV-04, never for figures"
+    ],
+    "linework": "Brush-nib ink, variable weight 0.6pt→3.2pt at 1600px page width. Heaviest line always contact shadow (form meets ground or overlap); lightest lines interior texture. All lines broken, never closed uniformly. Gaps 20-30% perimeter on cloth and stone. Rock/stone edges: chisel-flat with chipped micro-notches. Cloth edges: dry-brush fray. Metal edges: single clean highlight line plus one broken shadow line. Crosshatching only in darkest 15% value range; spacing irregular, direction follows form. No pure black outline. Outline colour CRYPTINK or SLATE.",
+    "palette": [
+      "P01 VOID #06060A",
+      "P02 CRYPTINK #101019",
+      "P03 SLATE #1B2030",
+      "P04 BRUISE #2E2440",
+      "P05 COLDSTONE #39404F",
+      "P06 GRAVEMOSS #3B4436",
+      "P07 ASH #8A8C90",
+      "P08 WRAITHPALLOR #B7BEC9",
+      "P09 BONE #C8C1AF",
+      "P10 VELLUM #E7DFCC",
+      "P11 FLAMECORE #FFF4D6",
+      "P12 CANDLEGOLD #E2A94F",
+      "P13 CORRUPTGOLD #B27A1F",
+      "P14 OXBLOOD #4A1119",
+      "P15 ARTERIAL #7E1622",
+      "P16 RUST #6B3A22",
+      "P17 VERDIGRIS #2F5D52",
+      "P18 COBALT #1C3A6B",
+      "P19 SILVER #A7AEBB",
+      "P20 SILVERSPEC #E9EEF4"
+    ],
+    "lighting_rules": [
+      "Chiaroscuro only. One dominant key per panel from locked sources. Ambient fill forbidden; bounce faked with single P04 glaze at 12%.",
+      "Shadow value floor is CRYPTINK, never #000000. Only P01 VOID is pure black, only outside panel art (vignette/blackout).",
+      "Cast shadows hard-edged within 1.5m of source, soft beyond. Edge softness is distance cue, never decorative.",
+      "Every figure carries contact shadow ellipse at ground plane, 40% opacity, P02.",
+      "Undercostume occlusion: no white gaps in armpits, under jaw, under plate. Fill with P02.",
+      "Wraith (CH-03) and Hollow (CH-05) cast NO cast shadow. Only Aldric's shadow misbehaves (FX-01).",
+      "Locked light sources only: LIGHT-01 corona, LIGHT-02 votives, LIGHT-03 candelabra, LIGHT-04 moon shaft, LIGHT-05 sigil underlight (P3-4), LIGHT-06 arrow-loop (ENV-02), LIGHT-07 mirror bounce (ENV-03)."
+    ],
+    "shadow_rules": [
+      "Chiaroscuro only with single dominant key per panel",
+      "Shadow floor CRYPTINK (P02), never pure black",
+      "Contact shadow ellipses 40% opacity P02 under all figures",
+      "Cast shadows hard within 1.5m, soft beyond",
+      "No ambient fill; P04 glaze at 12% for bounce",
+      "Wraith and Hollow cast no shadows",
+      "Aldric's shadow lags 0.4s and faces wrong way in P4 (FX-01)"
+    ],
+    "atmosphere": "Palest mist, ground-hugging, 0.2-0.6m depth, never waist-high (FX-02). Air particulate: 40-80 dust motes per panel, single-pixel, P10 at 60%. Stone always damp - 5% specular sheen on all upward-facing stone. No dry environments. WRAITH-TRAIL variant: 55cm tall, 5-7 tendrils from CH-03 truncation.",
+    "camera_conventions": [
+      "CAM-01 WIDE SYMMETRICAL: 24mm, camera 1.5m, centred on coffin axis. Panels 1,2.",
+      "CAM-02 LOW HEROIC: 35mm, camera 0.6m, up-angle ≤20°. Panel 3.",
+      "CAM-03 EYE-LEVEL TWO-SHOT: 50mm, camera 1.65m. Panel 4.",
+      "CAM-04 HIGH COLLAPSE: 28mm, camera 3.2m, down 45°. Panel 5.",
+      "CAM-05 THRESHOLD POV: 40mm, from Aldric's eyeline 1.78m, arch framing 30%. Panel 2.",
+      "Framing law: never crop head at eyeline; never place horizon above top third except CAM-04. Vanishing point always inside frame."
+    ],
+    "composition_conventions": [
+      "Symmetry for ritual, asymmetry for hero. Aldric only element off-axis in ritual shots.",
+      "Figures occupy 55-70% panel height. Architecture ≥40% panel area every panel.",
+      "Coffin/altar on vertical centre line in CAM-01/02; doorway on left third line.",
+      "12% dead negative space in darkest corner every panel reserved for captions.",
+      "Reading path: light → face → hands → weapon. Hands drawn at second-largest scale after faces.",
+      "Panels bleed off three sides maximum; only Panel 5 bleeds fully."
+    ],
+    "typography": "Display/SFX: Angular blackletter-adjacent (Cinzel Decorative/UnifrakturCook class). All caps, 1.18 line height, hand-inked edge with 0.5px OXBLOOD inner shadow. Caption: Italic old-style serif (IM Fell English Italic/EB Garamond Italic). VELLUM #E7DFCC on 70% VOID→transparent gradient plate. 2 lines max, upper-left, 26% page width, first line 1pt larger. No caption box border. Dialogue: Same serif, roman, BONE letters. 3 lines max, 14-20 words max per bubble. Bubble shape: Angular six-sided shard, corners clipped 30%, hairline 0.75pt SILVER border, CRYPTINK fill 92%, tail straight taper never curve. Warning speech: double border. Inner monologue: Same shard, dashed hairline, italic, WRAITHPALLOR letters. Whisper/off-panel: Letters 70% opacity, no bubble, CANDLEGOLD. Panel 5 whisper: dead negative space bottom-right, 44pt, letterspaced +40. Rules: Never letterspace body copy. Never justify. Never hyphenate. Punctuation outside quote.",
+    "negative_rules": [
+      "No pure #000000 in panel art",
+      "No glossy 3D, cel shading, anime line reduction, flat vector, photoreal pores",
+      "No helm/cape/long clean hair/glowing veins/horns/bare chest/two-handed sword grip on Aldric",
+      "No youthful/hood/crown/bare arms/black eyes/glowing eyes/right-hand staff on Elowen",
+      "No legs/feet/jawbone/teeth/eyeballs/weapon/wings/tail/extra arms on Wraith",
+      "No visible faces/individual marks/weapons/levitation on Choir",
+      "No eyes/open mouth/colour/specular/outside mirror/sword on Hollow",
+      "No CH-06 figure ever",
+      "No more than 4 cantors ever",
+      "No architecture <40% panel area",
+      "No caption >2 lines",
+      "No round balloons",
+      "No letterspaced body copy",
+      "No justified/hyphenated text"
+    ],
+    "lettering_rules": [
+      "Shard bubbles only (angular six-sided, clipped corners)",
+      "Captions ≤2 lines, VELLUM on VOID gradient, upper-left",
+      "Dialogue: BONE letters, roman, 3 lines max",
+      "Warning speech: double border shard",
+      "Inner monologue: dashed border, italic, WRAITHPALLOR",
+      "Whisper: 70% opacity, no bubble, CANDLEGOLD",
+      "SFX: Angular blackletter, OXBLOOD inner shadow",
+      "Punctuation outside quotes",
+      "No letterspacing body copy, no justification, no hyphenation"
+    ]
+  },
+  "environments": [
+    {
+      "id": "ENV-01",
+      "name": "Crypt of the Church of Saint-Cendre",
+      "visual_tokens": "Late Gothic c.1450 Low Countries/Burgundian. Pointed arches, chipped voussoirs, hand-blown crown glass, iron ecclesiastical hardware. Full plate harness 1440s, no Maximilian fluting. Polished silvered bronze mirrors, no glass mirrors. Stone always damp, vault lost to CRYPTINK.",
+      "layout": "North up, grid 1m=1 square. ENV-01.A Threshold: pointed arch 3.2x2.4m at y=-6, chipped voussoirs, worn concave threshold. ENV-01.B Coffin Ring: centre 0,0, iron coffin 2.1x0.75x0.6m lid offset 3cm west, 8-point compass rose COLDSTONE/SLATE 4.2m diameter, four cantors at N/E/S/W radius 1.6m. ENV-01.C Altar Apse: north y=+5..+8 raised 0.54m on three steps, altar block 2.0x0.9x1.0m COLDSTONE chipped SE corner, triptych reredos paint lost to GRAVEMOSS. ENV-01.D Mirror Niche: west wall y=0, pointed recess 0.9m wide 2.4m tall 0.3m deep, holds PRP-04. ENV-01.E Sealed Door: NW x=-4,y=+6, low round-headed 1.8m bricked up crossed by two iron bands, behind it ENV-04. ENV-01.F Stair: south of threshold descending 7 visible steps off-panel.",
+      "light_sources": [
+        "LIGHT-01: Iron corona 12 candles suspended 2.6m above coffin, P12 CANDLEGOLD, key for crypt, falloff 3m, sputters P1",
+        "LIGHT-02: Six votives on altar steps, P12 weaker, fill zone C 30% LIGHT-01",
+        "LIGHT-03: Two floor candelabra flanking threshold, P12, rim on Aldric from behind camera-left",
+        "LIGHT-04: Moon shaft through west rose window PRP-11, P18 COBALT, hard parallelogram 1.2x3.5m floor x=-2,y=-1, never moves",
+        "LIGHT-05: PRP-06 sigil underlight, P15 ARTERIAL, Panels 3-4 only, from floor upward 25° tilt",
+        "LIGHT-06: Arrow-loop at step 4 ENV-02, P18 COBALT, 5% area",
+        "LIGHT-07: Cold WRAITHPALLOR bounce from within mirror PRP-04, 8% area, source inside glass"
+      ],
+      "key_objects": [
+        "Compass rose floor inlay COLDSTONE/SLATE",
+        "Chipped SE altar corner",
+        "Bricked NW door with iron bands",
+        "Reredos with lost paint",
+        "Puddle at x=+2,y=-3 (permanent, reflective, must not reflect CH-05)",
+        "9 wall sconces cold unlit (never lit)"
+      ],
+      "notes": "Mist 0.2-0.6m densest at zone B. Water drip from vault at x=+1,y=-4. Ceiling lost to CRYPTINK - vault never drawn. Hairline floor crack from mirror niche west to compass rose becomes PRP-07."
+    },
+    {
+      "id": "ENV-02",
+      "name": "The Threshold & Stair",
+      "visual_tokens": "Extension of ENV-01.A/F. 7 steps descending south, each 28cm tread/17cm rise. Side walls 0.5m thick with two blind arcades. Single arrow-loop at step 4 admitting LIGHT-04 at 15%.",
+      "layout": "Threshold stone worn 4cm concave. Iron door hinges lying flat inside on floor. Aldric's dropped PRP-09 badge if state DROPPED.",
+      "light_sources": [
+        "LIGHT-03 spill from above",
+        "LIGHT-06 arrow-loop sliver P18 5% area"
+      ],
+      "key_objects": [
+        "Worn threshold stone",
+        "Iron door hinges on floor",
+        "Aldric's dropped PRP-09 badge (if DROPPED)"
+      ],
+      "notes": "Transition space between crypt and exterior."
+    },
+    {
+      "id": "ENV-03",
+      "name": "The Mirror Niche",
+      "visual_tokens": "Close view of ENV-01.D. Pointed recess 0.9m wide. PRP-04 hangs on two iron hooks at 1.4m centre height. 4 candle stubs in sill, all unlit. 3cm salt line along sill (never broken until Panel 4).",
+      "layout": "Hairline floor crack running west from niche to compass rose (becomes PRP-07).",
+      "light_sources": [
+        "LIGHT-01 raking from camera-right at 70°",
+        "LIGHT-07 cold WRAITHPALLOR bounce from within mirror, 8% area, source inside glass"
+      ],
+      "key_objects": [
+        "Salt line along sill",
+        "Two iron hooks",
+        "Hairline floor crack to compass rose"
+      ],
+      "notes": "Only in-world light with no source object is LIGHT-07 from within mirror."
+    },
+    {
+      "id": "ENV-04",
+      "name": "The Beyond",
+      "visual_tokens": "No geometry. Flat field P01 VOID with single faint P03 horizon line at 60% frame height tilted 4° clockwise. No floor, walls, figures. CH-06 never depicted.",
+      "layout": "Behind ENV-01.E sealed door. Accessed only through narrative implication.",
+      "light_sources": [],
+      "key_objects": [],
+      "notes": "Allowed content: CH-03 laughter rendered typographically only (TYPE-GOTHIC-01 whisper), at most 5 dust motes in P07 at 20%."
+    },
+    {
+      "id": "ENV-00",
+      "name": "Exterior / Nave (Reserved)",
+      "visual_tokens": "West front with two unequal towers (north 41m, south 37m). No rose window on exterior west face (exists only on crypt inner west wall). Lead roof. No flying buttresses on south flank.",
+      "layout": "Establishing shot only if needed.",
+      "light_sources": [
+        "Overcast P07 sky only, no sun disc ever"
+      ],
+      "key_objects": [
+        "Unequal towers",
+        "Lead roof"
+      ],
+      "notes": "Optional establishing shot, reserved."
+    }
+  ],
+  "props": [
+    {
+      "id": "PRP-01",
+      "name": "Silver Staff (Elowen)",
+      "visual_tokens": "1.95m shaft, 2.2cm diameter, SILVER #A7AEBB with 15% VERDIGRIS tarnish lower third. Head: open quatrefoil claw 14cm wide cradling dull unlit glass bead 3cm P18. Three knop rings at 0.4/1.0/1.6m. Leather grip wrap 1.0-1.2m #2A1D16.",
+      "states": {
+        "GROUNDED": "bead dark",
+        "RAISED": "bead 1px P12",
+        "CHANNELING": "bead P11 core, P12 halo 4% area; LIGHT-01 dims 20%",
+        "DIMMED": "P03, bead cracked"
+      },
+      "notes": "Always held in Elowen's left hand."
+    },
+    {
+      "id": "PRP-02",
+      "name": "Iron Coffin",
+      "visual_tokens": "2.1x0.75x0.6m hammered iron P02/P03, six strap hinges. Lid bears worn effigy of knight with face chiselled away - blank oval, never a face. Interior lined with rotted VERDIGRIS velvet. Water pool 1cm in base.",
+      "states": {
+        "SEALED": "lid fully seated",
+        "AJAR": "lid offset 3cm west - Panel 1 default",
+        "FINGER": "single Aldric-identical human finger P09/P10 7cm visible from lid gap",
+        "BREACHED": "lid on floor, interior visible, empty",
+        "EMPTY": "interior empty"
+      },
+      "notes": "PRP-02-A Greatsword within: 1.4m blade rusted P16, cross-guard snapped right quillon, grip rotted cord, pommel plain disc. States: SHEATHED-IN-COFFIN, EXPOSED."
+    },
+    {
+      "id": "PRP-03",
+      "name": "Silver Chalice",
+      "visual_tokens": "18cm tall, 11cm bowl diameter, SILVER with VERDIGRIS in engraving; six lobes; band of empty cartouches around bowl (never lettered); stem knop black glass; foot 9cm.",
+      "states": {
+        "EMPTY": "",
+        "PRESENTED": "held in Elowen's left hand at chest height",
+        "FILLED": "P15 to 8mm below rim, surface perfectly still",
+        "FRACTURED": "three hairline cracks",
+        "SHATTERED": "nine named shards SH-01...SH-09 on altar top, arrangement locked: bowl rim in three arcs facing camera, stem in two pieces pointing north",
+        "RELEASED": "shards present, CORRUPTGOLD light rising from them, FX-08"
+      },
+      "notes": "Central to binding rite in Panel 4."
+    },
+    {
+      "id": "PRP-04",
+      "name": "Cracked Mirror",
+      "visual_tokens": "Polished silvered bronze 0.7x1.4m in plain oak frame 6cm wide no carving. Surface tarnish GRAVEMOSS at edges. Spider crack radiating from point 18cm above centre with seven radial fractures and two concentric rings. Reflection never physically accurate.",
+      "states": {
+        "DORMANT": "reflects crypt correctly, no figure",
+        "HOLLOW-SHOWING": "CH-05 present, crypt behind him unreflected replaced by P01",
+        "SPIDERED": "new fracture added (8th radial); salt line broken"
+      },
+      "notes": "Holds CH-05 only. Salt line along sill in ENV-03."
+    },
+    {
+      "id": "PRP-05",
+      "name": "Longsword (Aldric)",
+      "visual_tokens": "Blade 92cm double-edged, fuller 60cm, P03 with P19 edge line; cross-guard straight 20cm SLATE with P19 spec; grip 22cm oxblood leather over cord; scent-stopper pommel P19 engraved with crossed-out pilgrim shell. Scabbard: oxblood tooled leather, chape P19, two suspension bands.",
+      "states": {
+        "SHEATHED": "Panels 1,2 locked",
+        "DRAWN": "",
+        "SWING-ARC": "Panel 3",
+        "DROPPED": "Panel 5, lying point-north across compass rose",
+        "SHATTERED": "reserved unused"
+      },
+      "notes": "Right hand only on hilt per anatomy lock. Baldric left hip."
+    },
+    {
+      "id": "PRP-06",
+      "name": "The Dark Sigil",
+      "visual_tokens": "Nine-fold geometry: circle 1.4m diameter struck by nine chords, 4cm hollow centre. Renders as RADIANT (P10/P11 line 2% area) or DARK (P15 core with P02 line, edges eating light).",
+      "states": {
+        "RADIANT-FORMING": "P2→P3 transition on floor",
+        "CONTRACTING": "diameter to 0.3m",
+        "RACING": "0.2m diameter 15cm above floor, motion smear 3 frames",
+        "CHEST-BOUND": "flattened against Aldric's breastplate at sternum 12cm",
+        "DEVOURING": "no longer shape; P01 void 20cm across in Aldric's chest with P15 rim",
+        "DORMANT": "scratched faintly into altar SE corner visible Panel 1 background 15% opacity"
+      },
+      "notes": "Central supernatural element. LIGHT-05 active when sigil active."
+    },
+    {
+      "id": "PRP-07",
+      "name": "Dark Blood Vein",
+      "visual_tokens": "Fissure following floor crack from ENV-03 to compass rose, 4cm wide, walls P02, interior P15 with slow 3s pulse; edges crusted P14.",
+      "states": {
+        "HAIRLINE": "",
+        "OOZING": "Panel 2, 1.2m of ooze toward camera",
+        "SURGING": "crosses compass rose, LIGHT-05 active",
+        "DRAINED": "dry, P14 crust only"
+      },
+      "notes": "Follows hairline crack from mirror niche."
+    },
+    {
+      "id": "PRP-08",
+      "name": "Chaplet of Thirteen Keys (Elowen)",
+      "visual_tokens": "Silver chain 60cm, thirteen keys graduated length 3-9cm, bit patterns all different, P19 with VERDIGRIS.",
+      "states": {
+        "WORN": "",
+        "USED": "one key (longest) blackened to P02 and smoking 1px"
+      },
+      "notes": "At Elowen's throat on silver reliquary chain."
+    },
+    {
+      "id": "PRP-09",
+      "name": "Lead Pilgrim Badge (Aldric)",
+      "visual_tokens": "4cm lead disc P07 with P02 oxidation, embossed pilgrim shell, one hole at top threaded with boot lace.",
+      "states": {
+        "WORN": "right ankle",
+        "CRACKED": "single fracture through shell Panel 3",
+        "DROPPED": ""
+      },
+      "notes": "On right ankle boot lace."
+    },
+    {
+      "id": "PRP-10",
+      "name": "Iron Corona & Candles",
+      "visual_tokens": "Iron ring 1.1m diameter, twelve sockets, three suspension chains lost to dark above, tallow candles uneven height, wax runs 8-14cm.",
+      "states": {
+        "FULL": "12 lit",
+        "SPUTTERING": "11 lit, one guttering, smoke thread",
+        "GUTTERED": "3 lit",
+        "COLD": "0 lit Panel 5"
+      },
+      "notes": "Suspended 2.6m above coffin. LIGHT-01 source."
+    },
+    {
+      "id": "PRP-11",
+      "name": "Rose Window \"The Unremembered\"",
+      "visual_tokens": "3.4m diameter, nine petals hand-blown crown glass: P18 COBALT, P14, P17 VERDIGRIS, P12 centre boss; lead cames 8mm; two petals cracked and sagging.",
+      "states": {
+        "INTACT": "",
+        "FRACTURED": "two cracked petals Panel 5",
+        "COLLAPSED": "reserved"
+      },
+      "notes": "Source of LIGHT-04 moon shaft. Only on crypt inner west wall."
+    }
+  ],
+  "character_references": [
+    {
+      "character_id": "CH-01",
+      "full_body": {
+        "asset_id": "REF-CH-01-FB",
+        "asset_type": "character_full_body",
+        "source_id": "CH-01",
+        "label": "Aldric full body reference",
+        "prompt": "[STYLE-GOTHIC-EU-01] [CH-01:BASE] full body turnaround, blackened half-plate, oxblood surcoat torn left knee, mail coif pushed back, black hair soaked, grey-green eyes, scar left eyebrow, lead pilgrim badge right ankle, longsword sheathed left hip, CRYPTINK background",
+        "negative_prompt": "helm, cape, long clean hair, glowing veins, horns, bare chest, two-handed grip, pure black background",
+        "file_name": "ref_ch01_fullbody.png",
+        "notes": "Base state reference for all panels",
+        "state": "BASE"
+      },
+      "face_expression": {
+        "asset_id": "REF-CH-01-FACE",
+        "asset_type": "character_face",
+        "source_id": "CH-01",
+        "label": "Aldric face expressions",
+        "prompt": "[STYLE-GOTHIC-EU-01] [CH-01] face closeup set: BASE neutral dread, EYE-FLARE P12 pinpoints no pupil, BLOODSPATTER right side, TEAR-TRACKS P10 spec, SWINGING rage, KNEELING resignation",
+        "negative_prompt": "helmet, glowing veins, horns, pure black eyes, youthful appearance",
+        "file_name": "ref_ch01_face.png",
+        "notes": "All allowed facial variations",
+        "state": "ALL"
+      }
+    },
+    {
+      "character_id": "CH-02",
+      "full_body": {
+        "asset_id": "REF-CH-02-FB",
+        "asset_type": "character_full_body",
+        "source_id": "CH-02",
+        "label": "Lady Elowen full body reference",
+        "prompt": "[STYLE-GOTHIC-EU-01] [CH-02:VEIL-UP,STAFF-GROUNDED] full body turnaround, charcoal wool gown 128 gores, bell sleeves, widow's veil up, silver reliquary chain, four silver rings left hand, silver staff in left hand, CRYPTINK background",
+        "negative_prompt": "youthful appearance, hood, crown, bare arms, black eyes, glowing eyes, staff in right hand, shoes visible",
+        "file_name": "ref_ch02_fullbody.png",
+        "notes": "Base state with veil up",
+        "state": "VEIL-UP,STAFF-GROUNDED"
+      },
+      "face_expression": {
+        "asset_id": "REF-CH-02-FACE",
+        "asset_type": "character_face",
+        "source_id": "CH-02",
+        "label": "Lady Elowen face expressions",
+        "prompt": "[STYLE-GOTHIC-EU-01] [CH-02] face closeup set: VEIL-UP chanting, VEIL-DOWN warning, PRESENTING-CHALICE grim resolve, STAFF-RAISED intense, never blinks, clouded pearl irises",
+        "negative_prompt": "youthful, blinking, glowing eyes, bare face without veil",
+        "file_name": "ref_ch02_face.png",
+        "notes": "All allowed facial variations including veil states",
+        "state": "ALL"
+      }
+    },
+    {
+      "character_id": "CH-03",
+      "full_body": {
+        "asset_id": "REF-CH-03-FB",
+        "asset_type": "character_full_body",
+        "source_id": "CH-03",
+        "label": "Wraith full body reference",
+        "prompt": "[STYLE-GOTHIC-EU-01] [CH-03:RISING] full body turnaround, non-corporeal revenant, no legs mist plume 55cm 5-7 tendrils, rusted breastplate split 9 ribs visible, steel jaw plate hinged, empty sockets P12 pinpricks, broken circlet, tabard VERDIGRIS sigil erased, right hand skeletal left hand rusted plate, CRYPTINK background, hovers 0.10m",
+        "negative_prompt": "legs, feet, walking, jawbone, teeth, eyeballs, weapon, wings, tail, extra arms, second face, fire, cast shadow, ground contact",
+        "file_name": "ref_ch03_fullbody.png",
+        "notes": "Hard locks: no legs, no mandible, no eyes, 5 digits, hovers",
+        "state": "RISING"
+      },
+      "face_expression": {
+        "asset_id": "REF-CH-03-FACE",
+        "asset_type": "character_face",
+        "source_id": "CH-03",
+        "label": "Wraith face expressions",
+        "prompt": "[STYLE-GOTHIC-EU-01] [CH-03] face closeup set: RISING empty sockets P12 pinpricks, CLAWING-ALTAR, LAUGHING jaw plate drops 2cm sockets flare, DISSIPATING",
+        "negative_prompt": "eyeballs, jawbone, teeth, tongue, human skin, blinking",
+        "file_name": "ref_ch03_face.png",
+        "notes": "No eyes, steel jaw plate, empty sockets only",
+        "state": "ALL"
+      }
+    },
+    {
+      "character_id": "CH-04",
+      "full_body": {
+        "asset_id": "REF-CH-04-FB",
+        "asset_type": "character_full_body",
+        "source_id": "CH-04",
+        "label": "Choir of Four full body reference",
+        "prompt": "[STYLE-GOTHIC-EU-01] [CH-04:CIRCLING] four figures turnaround, identical CRYPTINK wool hooded robes, hood peak 6cm, bone cords three knots, grey kid gloves, bare feet P09, hood interior VOID with 2mm P12 pinprick at 1.55m, heights 1.55/1.62/1.70/1.78m",
+        "negative_prompt": "visible faces, individual marks, weapons, levitation, three or five figures",
+        "file_name": "ref_ch04_fullbody.png",
+        "notes": "Exactly four, identical, faces never visible",
+        "state": "CIRCLING"
+      },
+      "face_expression": {
+        "asset_id": "REF-CH-04-FACE",
+        "asset_type": "character_face",
+        "source_id": "CH-04",
+        "label": "Choir hood interior reference",
+        "prompt": "[STYLE-GOTHIC-EU-01] [CH-04] hood interior closeup: VOID flat P01, single 2mm P12 pinprick, CANTOR-MOUTHS-OPEN widens 2cm pinprick brightens",
+        "negative_prompt": "facial features, eyes, mouth, nose, individuality",
+        "file_name": "ref_ch04_face.png",
+        "notes": "Hood interior only - never face",
+        "state": "ALL"
+      }
+    },
+    {
+      "character_id": "CH-05",
+      "full_body": {
+        "asset_id": "REF-CH-05-FB",
+        "asset_type": "character_full_body",
+        "source_id": "CH-05",
+        "label": "Hollow full body reference",
+        "prompt": "[STYLE-GOTHIC-EU-01] [CH-05:HOLLOW-SHOWING] full body turnaround, mirror double of Aldric but gaunt 48kg, ribs 7-10 countable, skin VELLUM with P04 vascular tracery, no eyes smooth skin over sockets, mouth sewn shut 7 black stitches X-pattern, hair dry lank #3A342E, armour P03 zero specular, surcoat desaturated #3A1418, empty baldric, P01 VOID background",
+        "negative_prompt": "eyes, open mouth, colour, specular, sword, crypt reflection, normal weight, healthy skin",
+        "file_name": "ref_ch05_fullbody.png",
+        "notes": "Exists only inside PRP-04. Zero specular. Mirrors Aldric inverted 0.4s lag.",
+        "state": "HOLLOW-SHOWING"
+      },
+      "face_expression": {
+        "asset_id": "REF-CH-05-FACE",
+        "asset_type": "character_face",
+        "source_id": "CH-05",
+        "label": "Hollow face reference",
+        "prompt": "[STYLE-GOTHIC-EU-01] [CH-05] face closeup: no eyes smooth skin, 7 black stitches mouth, P04 vascular tracery temples throat, VELLUM skin, HOLLOW-GESTURING one hand raised palm out",
+        "negative_prompt": "eyes, eyelids, open mouth, teeth, tongue, colour, specular, expression",
+        "file_name": "ref_ch05_face.png",
+        "notes": "No eyes, mouth sewn shut, vascular tracery always visible",
+        "state": "ALL"
+      }
+    },
+    {
+      "character_id": "CH-06",
+      "full_body": {
+        "asset_id": "REF-CH-06-FB",
+        "asset_type": "character_full_body",
+        "source_id": "CH-06",
+        "label": "She Who Binds - NOT DEPICTED",
+        "prompt": "NO IMAGE - CH-06 never depicted. Represented only by PRP-06 sigil geometry and CORRUPTGOLD rim light 25° camera-left off-panel.",
+        "negative_prompt": "any figure, silhouette, face, hand, shape",
+        "file_name": "none",
+        "notes": "Off-page entity only. No visual reference needed.",
+        "state": "NEVER"
+      },
+      "face_expression": {
+        "asset_id": "REF-CH-06-FACE",
+        "asset_type": "character_face",
+        "source_id": "CH-06",
+        "label": "She Who Binds - NOT DEPICTED",
+        "prompt": "NO IMAGE - CH-06 never depicted.",
+        "negative_prompt": "any face, eyes, features",
+        "file_name": "none",
+        "notes": "Off-page entity only.",
+        "state": "NEVER"
+      }
+    }
+  ],
+  "environment_references": [
+    {
+      "asset_id": "REF-ENV-01",
+      "asset_type": "environment",
+      "source_id": "ENV-01",
+      "label": "Crypt of Saint-Cendre master reference",
+      "prompt": "[STYLE-GOTHIC-EU-01] [ENV-01] master establishing shot, Late Gothic crypt c.1450 Burgundian, pointed arches, chipped voussoirs, iron coffin centre compass rose, altar apse three steps chipped corner, mirror niche west, sealed door NW, stair south, vault lost to CRYPTINK, LIGHT-01 corona, LIGHT-02 votives, LIGHT-03 candelabra, LIGHT-04 moon shaft, mist 0.2-0.6m",
+      "negative_prompt": "vault drawn, dry stone, modern materials, electric light, more than 5 light sources, bright colours",
+      "file_name": "ref_env01_crypt.png",
+      "notes": "Master environment reference for all crypt panels",
+      "state": "MASTER"
+    },
+    {
+      "asset_id": "REF-ENV-03",
+      "asset_type": "environment",
+      "source_id": "ENV-03",
+      "label": "Mirror Niche close reference",
+      "prompt": "[STYLE-GOTHIC-EU-01] [ENV-03] mirror niche close, pointed recess 0.9m wide, PRP-04 on two iron hooks, 4 unlit candle stubs, salt line sill, hairline floor crack west, LIGHT-01 raking 70°, LIGHT-07 bounce from mirror",
+      "negative_prompt": "lit candles, broken salt line (except P4), modern mirror, glass mirror",
+      "file_name": "ref_env03_mirror.png",
+      "notes": "Panel 4 left zone reference",
+      "state": "MASTER"
+    },
+    {
+      "asset_id": "REF-ENV-04",
+      "asset_type": "environment",
+      "source_id": "ENV-04",
+      "label": "The Beyond reference",
+      "prompt": "[STYLE-GOTHIC-EU-01] [ENV-04] flat P01 VOID field, faint P03 horizon 60% height tilted 4° clockwise, no geometry, no figures, at most 5 P07 dust motes 20%",
+      "negative_prompt": "any geometry, floor, walls, figures, light sources, colour",
+      "file_name": "ref_env04_beyond.png",
+      "notes": "Panel 5 background through sealed door",
+      "state": "MASTER"
+    }
+  ],
+  "prop_references": [
+    {
+      "asset_id": "REF-PRP-01",
+      "asset_type": "prop",
+      "source_id": "PRP-01",
+      "label": "Silver Staff reference",
+      "prompt": "[STYLE-GOTHIC-EU-01] [PRP-01] silver staff 1.95m, quatrefoil claw head, dull glass bead P18, three knop rings, leather grip, states: GROUNDED, RAISED 1px P12, CHANNELING P11 core P12 halo, DIMMED cracked",
+      "negative_prompt": "glowing bead (except CHANNELING), right hand hold, wooden shaft",
+      "file_name": "ref_prp01_staff.png",
+      "notes": "Always left hand. Bead states critical.",
+      "state": "ALL"
+    },
+    {
+      "asset_id": "REF-PRP-02",
+      "asset_type": "prop",
+      "source_id": "PRP-02",
+      "label": "Iron Coffin reference",
+      "prompt": "[STYLE-GOTHIC-EU-01] [PRP-02] iron coffin 2.1x0.75x0.6m hammered P02/P03, six strap hinges, effigy face chiselled blank oval, VERDIGRIS velvet interior, water pool 1cm, states: SEALED, AJAR 3cm west, FINGER 7cm visible, BREACHED lid floor, EMPTY",
+      "negative_prompt": "face on effigy, clean interior, dry, gold decoration",
+      "file_name": "ref_prp02_coffin.png",
+      "notes": "Lid offset direction critical (west). Finger state specific.",
+      "state": "ALL"
+    },
+    {
+      "asset_id": "REF-PRP-03",
+      "asset_type": "prop",
+      "source_id": "PRP-03",
+      "label": "Silver Chalice reference",
+      "prompt": "[STYLE-GOTHIC-EU-01] [PRP-03] silver chalice 18cm, 11cm bowl, six lobes, empty cartouches, black glass knop, 9cm foot, VERDIGRIS engraving, states: EMPTY, PRESENTED left hand chest, FILLED P15 still, FRACTURED 3 cracks, SHATTERED 9 shards locked arrangement, RELEASED CORRUPTGOLD light",
+      "negative_prompt": "lettered cartouches, gold, gemstones, stem not black glass",
+      "file_name": "ref_prp03_chalice.png",
+      "notes": "Shard arrangement locked: bowl rim 3 arcs facing camera, stem 2 pieces north.",
+      "state": "ALL"
+    },
+    {
+      "asset_id": "REF-PRP-04",
+      "asset_type": "prop",
+      "source_id": "PRP-04",
+      "label": "Cracked Mirror reference",
+      "prompt": "[STYLE-GOTHIC-EU-01] [PRP-04] polished silvered bronze 0.7x1.4m oak frame 6cm, GRAVEMOSS tarnish edges, spider crack 7 radials 2 concentric rings from 18cm above centre, states: DORMANT crypt reflection, HOLLOW-SHOWING CH-05 P01 background, SPIDERED 8th radial salt broken",
+      "negative_prompt": "glass mirror, accurate reflection, frame carving, more/less than 7 radials",
+      "file_name": "ref_prp04_mirror.png",
+      "notes": "Silvered bronze not glass. Crack pattern locked. Reflection never accurate.",
+      "state": "ALL"
+    },
+    {
+      "asset_id": "REF-PRP-05",
+      "asset_type": "prop",
+      "source_id": "PRP-05",
+      "label": "Longsword reference",
+      "prompt": "[STYLE-GOTHIC-EU-01] [PRP-05] longsword 92cm blade P03 P19 edge, cross-guard 20cm SLATE P19 spec, grip 22cm oxblood leather, scent-stopper pommel P19 crossed-out shell, scabbard oxblood chape P19, states: SHEATHED, DRAWN, SWING-ARC, DROPPED point-north compass rose, SHATTERED reserved",
+      "negative_prompt": "two-handed grip, curved blade, gold decoration, different pommel",
+      "file_name": "ref_prp05_sword.png",
+      "notes": "Right hand only on hilt. Crossed-out shell on pommel. DROPPED orientation locked.",
+      "state": "ALL"
+    },
+    {
+      "asset_id": "REF-PRP-06",
+      "asset_type": "prop",
+      "source_id": "PRP-06",
+      "label": "Dark Sigil reference",
+      "prompt": "[STYLE-GOTHIC-EU-01] [PRP-06] nine-fold sigil 1.4m circle nine chords 4cm hollow centre, states: RADIANT-FORMING P10/P11 line, CONTRACTING to 0.3m, RACING 0.2m 15cm up motion smear, CHEST-BOUND 12cm sternum, DEVOURING P01 void 20cm P15 rim, DORMANT altar 15% opacity",
+      "negative_prompt": "readable letters, different geometry, more/less than 9 chords, colour other than P10/P11/P15/P02",
+      "file_name": "ref_prp06_sigil.png",
+      "notes": "Geometry locked: 9 chords, 4cm centre. State progression critical.",
+      "state": "ALL"
+    },
+    {
+      "asset_id": "REF-PRP-07",
+      "asset_type": "prop",
+      "source_id": "PRP-07",
+      "label": "Dark Blood Vein reference",
+      "prompt": "[STYLE-GOTHIC-EU-01] [PRP-07] fissure 4cm wide following floor crack mirror to compass rose, walls P02 interior P15 3s pulse edges P14 crust, states: HAIRLINE, OOZING 1.2m, SURGING crosses rose LIGHT-05, DRAINED P14 crust",
+      "negative_prompt": "bright red blood, flowing liquid, more than 4cm wide, glowing",
+      "file_name": "ref_prp07_vein.png",
+      "notes": "Follows ENV-03 hairline crack. Pulse 3s. P15 interior.",
+      "state": "ALL"
+    },
+    {
+      "asset_id": "REF-PRP-08",
+      "asset_type": "prop",
+      "source_id": "PRP-08",
+      "label": "Chaplet of Thirteen Keys reference",
+      "prompt": "[STYLE-GOTHIC-EU-01] [PRP-08] silver chain 60cm 13 keys graduated 3-9cm different bits P19 VERDIGRIS, states: WORN throat, USED longest key blackened P02 smoking 1px",
+      "negative_prompt": "gold, identical keys, more/less than 13",
+      "file_name": "ref_prp08_chaplet.png",
+      "notes": "At Elowen's throat. Key patterns all different.",
+      "state": "ALL"
+    },
+    {
+      "asset_id": "REF-PRP-09",
+      "asset_type": "prop",
+      "source_id": "PRP-09",
+      "label": "Lead Pilgrim Badge reference",
+      "prompt": "[STYLE-GOTHIC-EU-01] [PRP-09] lead disc 4cm P07 P02 oxidation embossed shell one hole boot lace, states: WORN right ankle, CRACKED single fracture shell P3, DROPPED",
+      "negative_prompt": "gold, silver, clean, no oxidation, different symbol",
+      "file_name": "ref_prp09_badge.png",
+      "notes": "Right ankle boot lace. Crack through shell Panel 3.",
+      "state": "ALL"
+    },
+    {
+      "asset_id": "REF-PRP-10",
+      "asset_type": "prop",
+      "source_id": "PRP-10",
+      "label": "Iron Corona & Candles reference",
+      "prompt": "[STYLE-GOTHIC-EU-01] [PRP-10] iron ring 1.1m 12 sockets 3 chains lost, tallow candles uneven wax runs 8-14cm, states: FULL 12 lit, SPUTTERING 11 lit 1 guttering smoke, GUTTERED 3 lit, COLD 0 lit",
+      "negative_prompt": "electric, uniform candles, more/less than 12, bright white light",
+      "file_name": "ref_prp10_corona.png",
+      "notes": "LIGHT-01 source. Sputtering Panel 1 final beat.",
+      "state": "ALL"
+    },
+    {
+      "asset_id": "REF-PRP-11",
+      "asset_type": "prop",
+      "source_id": "PRP-11",
+      "label": "Rose Window reference",
+      "prompt": "[STYLE-GOTHIC-EU-01] [PRP-11] 3.4m diameter 9 petals crown glass P18 P14 P17 P12 centre, lead cames 8mm, 2 cracked sagging, states: INTACT, FRACTURED 2 cracked P5, COLLAPSED reserved",
+      "negative_prompt": "modern glass, electric light, more/less than 9 petals, intact in P5",
+      "file_name": "ref_prp11_rose.png",
+      "notes": "Only on crypt inner west wall. Source of LIGHT-04. Fractured Panel 5.",
+      "state": "ALL"
+    }
+  ],
+  "reference_manifest": {
+    "assets": [
+      {
+        "asset_id": "REF-CH-01-FB",
+        "asset_type": "character_full_body",
+        "source_id": "CH-01",
+        "label": "Aldric full body reference",
+        "prompt": "[STYLE-GOTHIC-EU-01] [CH-01:BASE] full body turnaround, blackened half-plate, oxblood surcoat torn left knee, mail coif pushed back, black hair soaked, grey-green eyes, scar left eyebrow, lead pilgrim badge right ankle, longsword sheathed left hip, CRYPTINK background",
+        "negative_prompt": "helm, cape, long clean hair, glowing veins, horns, bare chest, two-handed grip, pure black background",
+        "file_name": "ref_ch01_fullbody.png",
+        "notes": "Base state reference for all panels",
+        "state": "BASE"
+      },
+      {
+        "asset_id": "REF-CH-01-FACE",
+        "asset_type": "character_face",
+        "source_id": "CH-01",
+        "label": "Aldric face expressions",
+        "prompt": "[STYLE-GOTHIC-EU-01] [CH-01] face closeup set: BASE neutral dread, EYE-FLARE P12 pinpoints no pupil, BLOODSPATTER right side, TEAR-TRACKS P10 spec, SWINGING rage, KNEELING resignation",
+        "negative_prompt": "helmet, glowing veins, horns, pure black eyes, youthful appearance",
+        "file_name": "ref_ch01_face.png",
+        "notes": "All allowed facial variations",
+        "state": "ALL"
+      },
+      {
+        "asset_id": "REF-CH-02-FB",
+        "asset_type": "character_full_body",
+        "source_id": "CH-02",
+        "label": "Lady Elowen full body reference",
+        "prompt": "[STYLE-GOTHIC-EU-01] [CH-02:VEIL-UP,STAFF-GROUNDED] full body turnaround, charcoal wool gown 128 gores, bell sleeves, widow's veil up, silver reliquary chain, four silver rings left hand, silver staff in left hand, CRYPTINK background",
+        "negative_prompt": "youthful appearance, hood, crown, bare arms, black eyes, glowing eyes, staff in right hand, shoes visible",
+        "file_name": "ref_ch02_fullbody.png",
+        "notes": "Base state with veil up",
+        "state": "VEIL-UP,STAFF-GROUNDED"
+      },
+      {
+        "asset_id": "REF-CH-02-FACE",
+        "asset_type": "character_face",
+        "source_id": "CH-02",
+        "label": "Lady Elowen face expressions",
+        "prompt": "[STYLE-GOTHIC-EU-01] [CH-02] face closeup set: VEIL-UP chanting, VEIL-DOWN warning, PRESENTING-CHALICE grim resolve, STAFF-RAISED intense, never blinks, clouded pearl irises",
+        "negative_prompt": "youthful, blinking, glowing eyes, bare face without veil",
+        "file_name": "ref_ch02_face.png",
+        "notes": "All allowed facial variations including veil states",
+        "state": "ALL"
+      },
+      {
+        "asset_id": "REF-CH-03-FB",
+        "asset_type": "character_full_body",
+        "source_id": "CH-03",
+        "label": "Wraith full body reference",
+        "prompt": "[STYLE-GOTHIC-EU-01] [CH-03:RISING] full body turnaround, non-corporeal revenant, no legs mist plume 55cm 5-7 tendrils, rusted breastplate split 9 ribs visible, steel jaw plate hinged, empty sockets P12 pinpricks, broken circlet, tabard VERDIGRIS sigil erased, right hand skeletal left hand rusted plate, CRYPTINK background, hovers 0.10m",
+        "negative_prompt": "legs, feet, walking, jawbone, teeth, eyeballs, weapon, wings, tail, extra arms, second face, fire, cast shadow, ground contact",
+        "file_name": "ref_ch03_fullbody.png",
+        "notes": "Hard locks: no legs, no mandible, no eyes, 5 digits, hovers",
+        "state": "RISING"
+      },
+      {
+        "asset_id": "REF-CH-03-FACE",
+        "asset_type": "character_face",
+        "source_id": "CH-03",
+        "label": "Wraith face expressions",
+        "prompt": "[STYLE-GOTHIC-EU-01] [CH-03] face closeup set: RISING empty sockets P12 pinpricks, CLAWING-ALTAR, LAUGHING jaw plate drops 2cm sockets flare, DISSIPATING",
+        "negative_prompt": "eyeballs, jawbone, teeth, tongue, human skin, blinking",
+        "file_name": "ref_ch03_face.png",
+        "notes": "No eyes, steel jaw plate, empty sockets only",
+        "state": "ALL"
+      },
+      {
+        "asset_id": "REF-CH-04-FB",
+        "asset_type": "character_full_body",
+        "source_id": "CH-04",
+        "label": "Choir of Four full body reference",
+        "prompt": "[STYLE-GOTHIC-EU-01] [CH-04:CIRCLING] four figures turnaround, identical CRYPTINK wool hooded robes, hood peak 6cm, bone cords three knots, grey kid gloves, bare feet P09, hood interior VOID with 2mm P12 pinprick at 1.55m, heights 1.55/1.62/1.70/1.78m",
+        "negative_prompt": "visible faces, individual marks, weapons, levitation, three or five figures",
+        "file_name": "ref_ch04_fullbody.png",
+        "notes": "Exactly four, identical, faces never visible",
+        "state": "CIRCLING"
+      },
+      {
+        "asset_id": "REF-CH-04-FACE",
+        "asset_type": "character_face",
+        "source_id": "CH-04",
+        "label": "Choir hood interior reference",
+        "prompt": "[STYLE-GOTHIC-EU-01] [CH-04] hood interior closeup: VOID flat P01, single 2mm P12 pinprick, CANTOR-MOUTHS-OPEN widens 2cm pinprick brightens",
+        "negative_prompt": "facial features, eyes, mouth, nose, individuality",
+        "file_name": "ref_ch04_face.png",
+        "notes": "Hood interior only - never face",
+        "state": "ALL"
+      },
+      {
+        "asset_id": "REF-CH-05-FB",
+        "asset_type": "character_full_body",
+        "source_id": "CH-05",
+        "label": "Hollow full body reference",
+        "prompt": "[STYLE-GOTHIC-EU-01] [CH-05:HOLLOW-SHOWING] full body turnaround, mirror double of Aldric but gaunt 48kg, ribs 7-10 countable, skin VELLUM with P04 vascular tracery, no eyes smooth skin over sockets, mouth sewn shut 7 black stitches X-pattern, hair dry lank #3A342E, armour P03 zero specular, surcoat desaturated #3A1418, empty baldric, P01 VOID background",
+        "negative_prompt": "eyes, open mouth, colour, specular, sword, crypt reflection, normal weight, healthy skin",
+        "file_name": "ref_ch05_fullbody.png",
+        "notes": "Exists only inside PRP-04. Zero specular. Mirrors Aldric inverted 0.4s lag.",
+        "state": "HOLLOW-SHOWING"
+      },
+      {
+        "asset_id": "REF-CH-05-FACE",
+        "asset_type": "character_face",
+        "source_id": "CH-05",
+        "label": "Hollow face reference",
+        "prompt": "[STYLE-GOTHIC-EU-01] [CH-05] face closeup: no eyes smooth skin, 7 black stitches mouth, P04 vascular tracery temples throat, VELLUM skin, HOLLOW-GESTURING one hand raised palm out",
+        "negative_prompt": "eyes, eyelids, open mouth, teeth, tongue, colour, specular, expression",
+        "file_name": "ref_ch05_face.png",
+        "notes": "No eyes, mouth sewn shut, vascular tracery always visible",
+        "state": "ALL"
+      },
+      {
+        "asset_id": "REF-ENV-01",
+        "asset_type": "environment",
+        "source_id": "ENV-01",
+        "label": "Crypt of Saint-Cendre master reference",
+        "prompt": "[STYLE-GOTHIC-EU-01] [ENV-01] master establishing shot, Late Gothic crypt c.1450 Burgundian, pointed arches, chipped voussoirs, iron coffin centre compass rose, altar apse three steps chipped corner, mirror niche west, sealed door NW, stair south, vault lost to CRYPTINK, LIGHT-01 corona, LIGHT-02 votives, LIGHT-03 candelabra, LIGHT-04 moon shaft, mist 0.2-0.6m",
+        "negative_prompt": "vault drawn, dry stone, modern materials, electric light, more than 5 light sources, bright colours",
+        "file_name": "ref_env01_crypt.png",
+        "notes": "Master environment reference for all crypt panels",
+        "state": "MASTER"
+      },
+      {
+        "asset_id": "REF-ENV-03",
+        "asset_type": "environment",
+        "source_id": "ENV-03",
+        "label": "Mirror Niche close reference",
+        "prompt": "[STYLE-GOTHIC-EU-01] [ENV-03] mirror niche close, pointed recess 0.9m wide, PRP-04 on two iron hooks, 4 unlit candle stubs, salt line sill, hairline floor crack west, LIGHT-01 raking 70°, LIGHT-07 bounce from mirror",
+        "negative_prompt": "lit candles, broken salt line (except P4), modern mirror, glass mirror",
+        "file_name": "ref_env03_mirror.png",
+        "notes": "Panel 4 left zone reference",
+        "state": "MASTER"
+      },
+      {
+        "asset_id": "REF-ENV-04",
+        "asset_type": "environment",
+        "source_id": "ENV-04",
+        "label": "The Beyond reference",
+        "prompt": "[STYLE-GOTHIC-EU-01] [ENV-04] flat P01 VOID field, faint P03 horizon 60% height tilted 4° clockwise, no geometry, no figures, at most 5 P07 dust motes 20%",
+        "negative_prompt": "any geometry, floor, walls, figures, light sources, colour",
+        "file_name": "ref_env04_beyond.png",
+        "notes": "Panel 5 background through sealed door",
+        "state": "MASTER"
+      },
+      {
+        "asset_id": "REF-PRP-01",
+        "asset_type": "prop",
+        "source_id": "PRP-01",
+        "label": "Silver Staff reference",
+        "prompt": "[STYLE-GOTHIC-EU-01] [PRP-01] silver staff 1.95m, quatrefoil claw head, dull glass bead P18, three knop rings, leather grip, states: GROUNDED, RAISED 1px P12, CHANNELING P11 core P12 halo, DIMMED cracked",
+        "negative_prompt": "glowing bead (except CHANNELING), right hand hold, wooden shaft",
+        "file_name": "ref_prp01_staff.png",
+        "notes": "Always left hand. Bead states critical.",
+        "state": "ALL"
+      },
+      {
+        "asset_id": "REF-PRP-02",
+        "asset_type": "prop",
+        "source_id": "PRP-02",
+        "label": "Iron Coffin reference",
+        "prompt": "[STYLE-GOTHIC-EU-01] [PRP-02] iron coffin 2.1x0.75x0.6m hammered P02/P03, six strap hinges, effigy face chiselled blank oval, VERDIGRIS velvet interior, water pool 1cm, states: SEALED, AJAR 3cm west, FINGER 7cm visible, BREACHED lid floor, EMPTY",
+        "negative_prompt": "face on effigy, clean interior, dry, gold decoration",
+        "file_name": "ref_prp02_coffin.png",
+        "notes": "Lid offset direction critical (west). Finger state specific.",
+        "state": "ALL"
+      },
+      {
+        "asset_id": "REF-PRP-03",
+        "asset_type": "prop",
+        "source_id": "PRP-03",
+        "label": "Silver Chalice reference",
+        "prompt": "[STYLE-GOTHIC-EU-01] [PRP-03] silver chalice 18cm, 11cm bowl, six lobes, empty cartouches, black glass knop, 9cm foot, VERDIGRIS engraving, states: EMPTY, PRESENTED left hand chest, FILLED P15 still, FRACTURED 3 cracks, SHATTERED 9 shards locked arrangement, RELEASED CORRUPTGOLD light",
+        "negative_prompt": "lettered cartouches, gold, gemstones, stem not black glass",
+        "file_name": "ref_prp03_chalice.png",
+        "notes": "Shard arrangement locked: bowl rim 3 arcs facing camera, stem 2 pieces north.",
+        "state": "ALL"
+      },
+      {
+        "asset_id": "REF-PRP-04",
+        "asset_type": "prop",
+        "source_id": "PRP-04",
+        "label": "Cracked Mirror reference",
+        "prompt": "[STYLE-GOTHIC-EU-01] [PRP-04] polished silvered bronze 0.7x1.4m oak frame 6cm, GRAVEMOSS tarnish edges, spider crack 7 radials 2 concentric rings from 18cm above centre, states: DORMANT crypt reflection, HOLLOW-SHOWING CH-05 P01 background, SPIDERED 8th radial salt broken",
+        "negative_prompt": "glass mirror, accurate reflection, frame carving, more/less than 7 radials",
+        "file_name": "ref_prp04_mirror.png",
+        "notes": "Silvered bronze not glass. Crack pattern locked. Reflection never accurate.",
+        "state": "ALL"
+      },
+      {
+        "asset_id": "REF-PRP-05",
+        "asset_type": "prop",
+        "source_id": "PRP-05",
+        "label": "Longsword reference",
+        "prompt": "[STYLE-GOTHIC-EU-01] [PRP-05] longsword 92cm blade P03 P19 edge, cross-guard 20cm SLATE P19 spec, grip 22cm oxblood leather, scent-stopper pommel P19 crossed-out shell, scabbard oxblood chape P19, states: SHEATHED, DRAWN, SWING-ARC, DROPPED point-north compass rose, SHATTERED reserved",
+        "negative_prompt": "two-handed grip, curved blade, gold decoration, different pommel",
+        "file_name": "ref_prp05_sword.png",
+        "notes": "Right hand only on hilt. Crossed-out shell on pommel. DROPPED orientation locked.",
+        "state": "ALL"
+      },
+      {
+        "asset_id": "REF-PRP-06",
+        "asset_type": "prop",
+        "source_id": "PRP-06",
+        "label": "Dark Sigil reference",
+        "prompt": "[STYLE-GOTHIC-EU-01] [PRP-06] nine-fold sigil 1.4m circle nine chords 4cm hollow centre, states: RADIANT-FORMING P10/P11 line, CONTRACTING to 0.3m, RACING 0.2m 15cm up motion smear, CHEST-BOUND 12cm sternum, DEVOURING P01 void 20cm P15 rim, DORMANT altar 15% opacity",
+        "negative_prompt": "readable letters, different geometry, more/less than 9 chords, colour other than P10/P11/P15/P02",
+        "file_name": "ref_prp06_sigil.png",
+        "notes": "Geometry locked: 9 chords, 4cm centre. State progression critical.",
+        "state": "ALL"
+      },
+      {
+        "asset_id": "REF-PRP-07",
+        "asset_type": "prop",
+        "source_id": "PRP-07",
+        "label": "Dark Blood Vein reference",
+        "prompt": "[STYLE-GOTHIC-EU-01] [PRP-07] fissure 4cm wide following floor crack mirror to compass rose, walls P02 interior P15 3s pulse edges P14 crust, states: HAIRLINE, OOZING 1.2m, SURGING crosses rose LIGHT-05, DRAINED P14 crust",
+        "negative_prompt": "bright red blood, flowing liquid, more than 4cm wide, glowing",
+        "file_name": "ref_prp07_vein.png",
+        "notes": "Follows ENV-03 hairline crack. Pulse 3s. P15 interior.",
+        "state": "ALL"
+      },
+      {
+        "asset_id": "REF-PRP-08",
+        "asset_type": "prop",
+        "source_id": "PRP-08",
+        "label": "Chaplet of Thirteen Keys reference",
+        "prompt": "[STYLE-GOTHIC-EU-01] [PRP-08] silver chain 60cm 13 keys graduated 3-9cm different bits P19 VERDIGRIS, states: WORN throat, USED longest key blackened P02 smoking 1px",
+        "negative_prompt": "gold, identical keys, more/less than 13",
+        "file_name": "ref_prp08_chaplet.png",
+        "notes": "At Elowen's throat. Key patterns all different.",
+        "state": "ALL"
+      },
+      {
+        "asset_id": "REF-PRP-09",
+        "asset_type": "prop",
+        "source_id": "PRP-09",
+        "label": "Lead Pilgrim Badge reference",
+        "prompt": "[STYLE-GOTHIC-EU-01] [PRP-09] lead disc 4cm P07 P02 oxidation embossed shell one hole boot lace, states: WORN right ankle, CRACKED single fracture shell P3, DROPPED",
+        "negative_prompt": "gold, silver, clean, no oxidation, different symbol",
+        "file_name": "ref_prp09_badge.png",
+        "notes": "Right ankle boot lace. Crack through shell Panel 3.",
+        "state": "ALL"
+      },
+      {
+        "asset_id": "REF-PRP-10",
+        "asset_type": "prop",
+        "source_id": "PRP-10",
+        "label": "Iron Corona & Candles reference",
+        "prompt": "[STYLE-GOTHIC-EU-01] [PRP-10] iron ring 1.1m 12 sockets 3 chains lost, tallow candles uneven wax runs 8-14cm, states: FULL 12 lit, SPUTTERING 11 lit 1 guttering smoke, GUTTERED 3 lit, COLD 0 lit",
+        "negative_prompt": "electric, uniform candles, more/less than 12, bright white light",
+        "file_name": "ref_prp10_corona.png",
+        "notes": "LIGHT-01 source. Sputtering Panel 1 final beat.",
+        "state": "ALL"
+      },
+      {
+        "asset_id": "REF-PRP-11",
+        "asset_type": "prop",
+        "source_id": "PRP-11",
+        "label": "Rose Window reference",
+        "prompt": "[STYLE-GOTHIC-EU-01] [PRP-11] 3.4m diameter 9 petals crown glass P18 P14 P17 P12 centre, lead cames 8mm, 2 cracked sagging, states: INTACT, FRACTURED 2 cracked P5, COLLAPSED reserved",
+        "negative_prompt": "modern glass, electric light, more/less than 9 petals, intact in P5",
+        "file_name": "ref_prp11_rose.png",
+        "notes": "Only on crypt inner west wall. Source of LIGHT-04. Fractured Panel 5.",
+        "state": "ALL"
+      }
+    ],
+    "panel_requirements": {},
+    "notes": "All character, environment, and prop references must be generated before panel production. Character references include full body and face expression sheets. Environment references cover master crypt, mirror niche, and beyond. Prop references cover all 11 props with state variations. Total 6 characters × 2 + 3 environments + 11 props = 26 reference assets."
+  },
+  "qa_report": {
+    "findings": [
+      {
+        "issue_id": "QA-001",
+        "category": "palette_drift",
+        "severity": "suggestion",
+        "panel_number": null,
+        "description": "Character 'Aldric, the Oathbound' uses colors outside the locked Art Bible palette: P02 CRYPTINK, P03 SLATE, P19 SILVER 15%, P14 OXBLOOD, #2A1D16 umber leather, P04 BRUISE, P09 BONE.",
+        "why_it_matters": "Additional character colors can break the global palette unless they are explicitly approved as identity accents.",
+        "recommended_correction": "Approve these as intentional character accents or map them to Art Bible swatches.",
+        "human_approval_required": true,
+        "auto_fixed": false
+      },
+      {
+        "issue_id": "QA-002",
+        "category": "palette_drift",
+        "severity": "suggestion",
+        "panel_number": null,
+        "description": "Character 'Lady Elowen, the Unrememberer' uses colors outside the locked Art Bible palette: #1A1A1F wool, P19 SILVER, P20 SILVERSPEC 1%, P02 CRYPTINK, P09/P10 face light, P04 BRUISE, P17 VERDIGRIS 4%.",
+        "why_it_matters": "Additional character colors can break the global palette unless they are explicitly approved as identity accents.",
+        "recommended_correction": "Approve these as intentional character accents or map them to Art Bible swatches.",
+        "human_approval_required": true,
+        "auto_fixed": false
+      },
+      {
+        "issue_id": "QA-003",
+        "category": "palette_drift",
+        "severity": "suggestion",
+        "panel_number": null,
+        "description": "Character 'The Wraith of the Unremembered Knight' uses colors outside the locked Art Bible palette: P16 RUST 45%, P08 WRAITHPALLOR 20%, P09 BONE 10%, P17 VERDIGRIS 12%, P07 ASH (mist), P12 CANDLEGOLD (eye pinpricks ≤0.5%), P02 CRYPTINK (core shadow).",
+        "why_it_matters": "Additional character colors can break the global palette unless they are explicitly approved as identity accents.",
+        "recommended_correction": "Approve these as intentional character accents or map them to Art Bible swatches.",
+        "human_approval_required": true,
+        "auto_fixed": false
+      },
+      {
+        "issue_id": "QA-004",
+        "category": "palette_drift",
+        "severity": "suggestion",
+        "panel_number": null,
+        "description": "Character 'The Choir of Four' uses colors outside the locked Art Bible palette: P02 70%, P01 (hood interior) 12%, P09 (cord, feet) 10%, P12 0.2%.",
+        "why_it_matters": "Additional character colors can break the global palette unless they are explicitly approved as identity accents.",
+        "recommended_correction": "Approve these as intentional character accents or map them to Art Bible swatches.",
+        "human_approval_required": true,
+        "auto_fixed": false
+      },
+      {
+        "issue_id": "QA-005",
+        "category": "palette_drift",
+        "severity": "suggestion",
+        "panel_number": null,
+        "description": "Character 'The Hollow (Mirror Double of Aldric)' uses colors outside the locked Art Bible palette: P10 30%, P09 25%, P04 20%, P03 20%, P01 5%.",
+        "why_it_matters": "Additional character colors can break the global palette unless they are explicitly approved as identity accents.",
+        "recommended_correction": "Approve these as intentional character accents or map them to Art Bible swatches.",
+        "human_approval_required": true,
+        "auto_fixed": false
+      },
+      {
+        "issue_id": "QA-006",
+        "category": "palette_drift",
+        "severity": "suggestion",
+        "panel_number": null,
+        "description": "Character 'She Who Binds (Off-Page Entity)' uses colors outside the locked Art Bible palette: P13 CORRUPTGOLD (rim light only).",
+        "why_it_matters": "Additional character colors can break the global palette unless they are explicitly approved as identity accents.",
+        "recommended_correction": "Approve these as intentional character accents or map them to Art Bible swatches.",
+        "human_approval_required": true,
+        "auto_fixed": false
+      },
+      {
+        "issue_id": "QA-007",
+        "category": "unused_character",
+        "severity": "info",
+        "panel_number": null,
+        "description": "Character 'She Who Binds (Off-Page Entity)' (CH-06) is defined but never appears visually in any panel.",
+        "why_it_matters": "This may be intentional foreshadowing; confirm it is not a missing visual reference.",
+        "recommended_correction": "Keep as intentional foreshadowing, or add a panel reference if the character must be seen.",
+        "human_approval_required": true,
+        "auto_fixed": false
+      },
+      {
+        "issue_id": "QA-008",
+        "category": "prompt_lettering",
+        "severity": "critical",
+        "panel_number": 1,
+        "description": "Panel 1 prompt contains lettering or dialogue instructions.",
+        "why_it_matters": "Image models render distorted text and conflict with the separate lettering stage.",
+        "recommended_correction": "Remove bubbles, captions, SFX, and text; keep lettering in the canonical script only.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-009",
+        "category": "prompt_missing_character",
+        "severity": "major",
+        "panel_number": 1,
+        "description": "Panel 1 prompt omits locked visual tokens for 'Aldric, the Oathbound'.",
+        "why_it_matters": "Unlocked characters drift between panels.",
+        "recommended_correction": "Include the canonical visual_tokens for every visible character.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-010",
+        "category": "prompt_missing_character",
+        "severity": "major",
+        "panel_number": 1,
+        "description": "Panel 1 prompt omits locked visual tokens for 'Lady Elowen, the Unrememberer'.",
+        "why_it_matters": "Unlocked characters drift between panels.",
+        "recommended_correction": "Include the canonical visual_tokens for every visible character.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-011",
+        "category": "prompt_missing_character",
+        "severity": "major",
+        "panel_number": 1,
+        "description": "Panel 1 prompt omits locked visual tokens for 'The Choir of Four'.",
+        "why_it_matters": "Unlocked characters drift between panels.",
+        "recommended_correction": "Include the canonical visual_tokens for every visible character.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-012",
+        "category": "prompt_palette",
+        "severity": "minor",
+        "panel_number": 1,
+        "description": "Panel 1 prompt contains none of the locked Art Bible palette values.",
+        "why_it_matters": "Color drifts from the art bible between panels.",
+        "recommended_correction": "Include at least the key palette anchors.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-013",
+        "category": "prompt_lettering",
+        "severity": "critical",
+        "panel_number": 2,
+        "description": "Panel 2 prompt contains lettering or dialogue instructions.",
+        "why_it_matters": "Image models render distorted text and conflict with the separate lettering stage.",
+        "recommended_correction": "Remove bubbles, captions, SFX, and text; keep lettering in the canonical script only.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-014",
+        "category": "prompt_missing_character",
+        "severity": "major",
+        "panel_number": 2,
+        "description": "Panel 2 prompt omits locked visual tokens for 'Aldric, the Oathbound'.",
+        "why_it_matters": "Unlocked characters drift between panels.",
+        "recommended_correction": "Include the canonical visual_tokens for every visible character.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-015",
+        "category": "prompt_missing_character",
+        "severity": "major",
+        "panel_number": 2,
+        "description": "Panel 2 prompt omits locked visual tokens for 'Lady Elowen, the Unrememberer'.",
+        "why_it_matters": "Unlocked characters drift between panels.",
+        "recommended_correction": "Include the canonical visual_tokens for every visible character.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-016",
+        "category": "prompt_missing_character",
+        "severity": "major",
+        "panel_number": 2,
+        "description": "Panel 2 prompt omits locked visual tokens for 'The Wraith of the Unremembered Knight'.",
+        "why_it_matters": "Unlocked characters drift between panels.",
+        "recommended_correction": "Include the canonical visual_tokens for every visible character.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-017",
+        "category": "prompt_palette",
+        "severity": "minor",
+        "panel_number": 2,
+        "description": "Panel 2 prompt contains none of the locked Art Bible palette values.",
+        "why_it_matters": "Color drifts from the art bible between panels.",
+        "recommended_correction": "Include at least the key palette anchors.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-018",
+        "category": "prompt_lettering",
+        "severity": "critical",
+        "panel_number": 3,
+        "description": "Panel 3 prompt contains lettering or dialogue instructions.",
+        "why_it_matters": "Image models render distorted text and conflict with the separate lettering stage.",
+        "recommended_correction": "Remove bubbles, captions, SFX, and text; keep lettering in the canonical script only.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-019",
+        "category": "prompt_missing_character",
+        "severity": "major",
+        "panel_number": 3,
+        "description": "Panel 3 prompt omits locked visual tokens for 'Aldric, the Oathbound'.",
+        "why_it_matters": "Unlocked characters drift between panels.",
+        "recommended_correction": "Include the canonical visual_tokens for every visible character.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-020",
+        "category": "prompt_missing_character",
+        "severity": "major",
+        "panel_number": 3,
+        "description": "Panel 3 prompt omits locked visual tokens for 'Lady Elowen, the Unrememberer'.",
+        "why_it_matters": "Unlocked characters drift between panels.",
+        "recommended_correction": "Include the canonical visual_tokens for every visible character.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-021",
+        "category": "prompt_missing_character",
+        "severity": "major",
+        "panel_number": 3,
+        "description": "Panel 3 prompt omits locked visual tokens for 'The Choir of Four'.",
+        "why_it_matters": "Unlocked characters drift between panels.",
+        "recommended_correction": "Include the canonical visual_tokens for every visible character.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-022",
+        "category": "prompt_palette",
+        "severity": "minor",
+        "panel_number": 3,
+        "description": "Panel 3 prompt contains none of the locked Art Bible palette values.",
+        "why_it_matters": "Color drifts from the art bible between panels.",
+        "recommended_correction": "Include at least the key palette anchors.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-023",
+        "category": "prompt_lettering",
+        "severity": "critical",
+        "panel_number": 4,
+        "description": "Panel 4 prompt contains lettering or dialogue instructions.",
+        "why_it_matters": "Image models render distorted text and conflict with the separate lettering stage.",
+        "recommended_correction": "Remove bubbles, captions, SFX, and text; keep lettering in the canonical script only.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-024",
+        "category": "prompt_missing_character",
+        "severity": "major",
+        "panel_number": 4,
+        "description": "Panel 4 prompt omits locked visual tokens for 'Aldric, the Oathbound'.",
+        "why_it_matters": "Unlocked characters drift between panels.",
+        "recommended_correction": "Include the canonical visual_tokens for every visible character.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-025",
+        "category": "prompt_missing_character",
+        "severity": "major",
+        "panel_number": 4,
+        "description": "Panel 4 prompt omits locked visual tokens for 'Lady Elowen, the Unrememberer'.",
+        "why_it_matters": "Unlocked characters drift between panels.",
+        "recommended_correction": "Include the canonical visual_tokens for every visible character.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-026",
+        "category": "prompt_missing_character",
+        "severity": "major",
+        "panel_number": 4,
+        "description": "Panel 4 prompt omits locked visual tokens for 'The Hollow (Mirror Double of Aldric)'.",
+        "why_it_matters": "Unlocked characters drift between panels.",
+        "recommended_correction": "Include the canonical visual_tokens for every visible character.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-027",
+        "category": "prompt_palette",
+        "severity": "minor",
+        "panel_number": 4,
+        "description": "Panel 4 prompt contains none of the locked Art Bible palette values.",
+        "why_it_matters": "Color drifts from the art bible between panels.",
+        "recommended_correction": "Include at least the key palette anchors.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-028",
+        "category": "prompt_missing_character",
+        "severity": "major",
+        "panel_number": 5,
+        "description": "Panel 5 prompt omits locked visual tokens for 'Aldric, the Oathbound'.",
+        "why_it_matters": "Unlocked characters drift between panels.",
+        "recommended_correction": "Include the canonical visual_tokens for every visible character.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-029",
+        "category": "prompt_palette",
+        "severity": "minor",
+        "panel_number": 5,
+        "description": "Panel 5 prompt contains none of the locked Art Bible palette values.",
+        "why_it_matters": "Color drifts from the art bible between panels.",
+        "recommended_correction": "Include at least the key palette anchors.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-030",
+        "category": "Continuity",
+        "severity": "critical",
+        "panel_number": 1,
+        "description": "LIGHT-01 ends Panel 1 SPUTTERING but Panel 2 lists as key without recovery beat",
+        "why_it_matters": "Lighting state inconsistency breaks visual continuity",
+        "recommended_correction": "Add LIGHT-01 recovery beat between P1-P2 or keep SPUTTERING into P2 opening",
+        "human_approval_required": true,
+        "auto_fixed": false
+      },
+      {
+        "issue_id": "QA-031",
+        "category": "Continuity",
+        "severity": "critical",
+        "panel_number": 2,
+        "description": "PRP-02 state jump: AJAR+FINGER (P1) → BREACHED (P2) without cause",
+        "why_it_matters": "Prop state progression unexplained",
+        "recommended_correction": "Define breach sequence or keep AJAR/FINGER through P2",
+        "human_approval_required": true,
+        "auto_fixed": false
+      },
+      {
+        "issue_id": "QA-032",
+        "category": "Continuity",
+        "severity": "major",
+        "panel_number": 2,
+        "description": "CH-04 visible circling P1, off-panel P2, scattered P3 - unexplained transitions",
+        "why_it_matters": "Character presence inconsistency",
+        "recommended_correction": "Stage clear exit between P1-P2 or keep in P2",
+        "human_approval_required": true,
+        "auto_fixed": false
+      },
+      {
+        "issue_id": "QA-033",
+        "category": "Continuity",
+        "severity": "major",
+        "panel_number": 2,
+        "description": "CH-02 veil state for Panel 2 not locked in assembly",
+        "why_it_matters": "Character appearance inconsistency",
+        "recommended_correction": "Lock P2 veil state (likely VEIL-UP per beat sheet)",
+        "human_approval_required": true,
+        "auto_fixed": false
+      },
+      {
+        "issue_id": "QA-034",
+        "category": "Continuity",
+        "severity": "critical",
+        "panel_number": 3,
+        "description": "PRP-06 sequence: P3 RADIANT-FORMING→CONTRACTING, P4 CONTRACTING→RACING, P5 DEVOURING but P4 transition says devouring",
+        "why_it_matters": "Sigil state progression conflict",
+        "recommended_correction": "Align sequence: P3 ends CONTRACTING, P4 moves to RACING or DEVOURING based on chalice shatter",
+        "human_approval_required": true,
+        "auto_fixed": false
+      },
+      {
+        "issue_id": "QA-035",
+        "category": "Continuity",
+        "severity": "critical",
+        "panel_number": 4,
+        "description": "PRP-03 chalice state sequence inconsistent: assembly PRESENTED→FRACTURED→RELEASED vs beat 'chalice shatters' vs prop states FRACTURED/SHATTERED/RELEASED",
+        "why_it_matters": "Prop state machine broken",
+        "recommended_correction": "Use PRESENTED→FRACTURED→SHATTERED→RELEASED or direct SHATTERED/RELEASED with clear cause",
+        "human_approval_required": true,
+        "auto_fixed": false
+      },
+      {
+        "issue_id": "QA-036",
+        "category": "Continuity",
+        "severity": "critical",
+        "panel_number": 5,
+        "description": "LIGHT-05 conflict: bible says Panels 3-5, Panel 5 shot list says LIGHT-04 only",
+        "why_it_matters": "Lighting rule violation",
+        "recommended_correction": "Keep LIGHT-05 active in P5 if PRP-06 DEVOURING active, or change sigil state",
+        "human_approval_required": true,
+        "auto_fixed": false
+      },
+      {
+        "issue_id": "QA-037",
+        "category": "Continuity",
+        "severity": "major",
+        "panel_number": 5,
+        "description": "ENV-01.E sealed door 'never opened on-page' but Panel 5 goes through to ENV-04",
+        "why_it_matters": "Environment logic violation",
+        "recommended_correction": "Keep door sealed or stage opening with cause; ENV-04 accessed narratively only",
+        "human_approval_required": true,
+        "auto_fixed": false
+      },
+      {
+        "issue_id": "QA-038",
+        "category": "Art Bible Compliance",
+        "severity": "critical",
+        "panel_number": 4,
+        "description": "FX-01 shadow-lag faces wrong way in Panel 4; never explained/fixed per bible",
+        "why_it_matters": "Supernatural element unexplained",
+        "recommended_correction": "Either remove wrong-way direction or add supernatural cause/explanation",
+        "human_approval_required": true,
+        "auto_fixed": false
+      },
+      {
+        "issue_id": "QA-039",
+        "category": "Art Bible Compliance",
+        "severity": "major",
+        "panel_number": 3,
+        "description": "Panel 3 overloaded per visual storytelling review: too many competing actions (lightning, shards, warning bubble)",
+        "why_it_matters": "Composition clarity compromised",
+        "recommended_correction": "Focus on Aldric's swing and energy shards; tone down lightning and/or warning bubble",
+        "human_approval_required": true,
+        "auto_fixed": false
+      }
+    ],
+    "page_level_summary": "39 finding(s): 10 critical, 17 major, 5 minor, 1 info, 6 suggestion; 22 auto-fixed.",
+    "checks_run": 39
+  },
+  "page_assembly": {
+    "page_count": 1,
+    "panel_order": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "pages": {
+      "1": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "panel_borders": "1.5 pt black panel borders",
+    "gutters": "consistent 6 mm gutters",
+    "lettering_instructions": [
+      "Shard bubbles only (angular six-sided, clipped corners)",
+      "Captions ≤2 lines, VELLUM on VOID gradient, upper-left",
+      "Dialogue: BONE letters, roman, 3 lines max",
+      "Warning speech: double border shard",
+      "Inner monologue: dashed border, italic, WRAITHPALLOR",
+      "Whisper: 70% opacity, no bubble, CANDLEGOLD",
+      "SFX: Angular blackletter, OXBLOOD inner shadow",
+      "Punctuation outside quotes",
+      "No letterspacing body copy, no justification, no hyphenation",
+      "Page 1, panel 1 (overall panel 1) (Full-width horizontal tier; page 1600x2400 (2:3); panel approx 1600x533 (3:1)): place 1 dialogue balloon(s), 1 caption(s), 1 SFX.",
+      "Page 1, panel 2 (overall panel 2) (Full-width horizontal tier; 3:1): place 1 dialogue balloon(s), 1 caption(s).",
+      "Page 1, panel 3 (overall panel 3) (Full-width horizontal tier; 3:1): place 2 dialogue balloon(s), 1 caption(s), 2 SFX.",
+      "Page 1, panel 4 (overall panel 4) (Split tier; full page width 1600x533 (3:1), internally split 55% mirror (left) / 45% altar (right)): place 1 dialogue balloon(s), 1 caption(s), 1 SFX.",
+      "Page 1, panel 5 (overall panel 5) (Full-bleed; page 1600x2400 (2:3); panel bleeds all four sides): place 1 dialogue balloon(s), 1 caption(s), 2 SFX."
+    ],
+    "provider_lettering_supported": false
+  }
+}

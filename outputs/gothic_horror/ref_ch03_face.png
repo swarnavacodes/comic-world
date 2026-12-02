@@ -1,0 +1,18 @@
+# Wraith face expressions
+
+- **Asset ID:** `REF-CH-03-FACE`
+- **Type:** `character_face`
+- **Source ID:** `CH-03`
+- **Suggested file:** `ref_ch03_face.png`
+
+## Prompt
+
+[STYLE-GOTHIC-EU-01] [CH-03] face closeup set: RISING empty sockets P12 pinpricks, CLAWING-ALTAR, LAUGHING jaw plate drops 2cm sockets flare, DISSIPATING
+
+## Negative Prompt
+
+eyeballs, jawbone, teeth, tongue, human skin, blinking
+
+## Notes
+
+No eyes, steel jaw plate, empty sockets only

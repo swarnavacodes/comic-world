@@ -1,0 +1,18 @@
+# Lady Elowen face expressions
+
+- **Asset ID:** `REF-CH-02-FACE`
+- **Type:** `character_face`
+- **Source ID:** `CH-02`
+- **Suggested file:** `ref_ch02_face.png`
+
+## Prompt
+
+[STYLE-GOTHIC-EU-01] [CH-02] face closeup set: VEIL-UP chanting, VEIL-DOWN warning, PRESENTING-CHALICE grim resolve, STAFF-RAISED intense, never blinks, clouded pearl irises
+
+## Negative Prompt
+
+youthful, blinking, glowing eyes, bare face without veil
+
+## Notes
+
+All allowed facial variations including veil states

@@ -1,0 +1,18 @@
+# Silver Staff reference
+
+- **Asset ID:** `REF-PRP-01`
+- **Type:** `prop`
+- **Source ID:** `PRP-01`
+- **Suggested file:** `ref_prp01_staff.png`
+
+## Prompt
+
+[STYLE-GOTHIC-EU-01] [PRP-01] silver staff 1.95m, quatrefoil claw head, dull glass bead P18, three knop rings, leather grip, states: GROUNDED, RAISED 1px P12, CHANNELING P11 core P12 halo, DIMMED cracked
+
+## Negative Prompt
+
+glowing bead (except CHANNELING), right hand hold, wooden shaft
+
+## Notes
+
+Always left hand. Bead states critical.

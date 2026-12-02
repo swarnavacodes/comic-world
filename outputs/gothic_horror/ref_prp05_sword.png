@@ -1,0 +1,18 @@
+# Longsword reference
+
+- **Asset ID:** `REF-PRP-05`
+- **Type:** `prop`
+- **Source ID:** `PRP-05`
+- **Suggested file:** `ref_prp05_sword.png`
+
+## Prompt
+
+[STYLE-GOTHIC-EU-01] [PRP-05] longsword 92cm blade P03 P19 edge, cross-guard 20cm SLATE P19 spec, grip 22cm oxblood leather, scent-stopper pommel P19 crossed-out shell, scabbard oxblood chape P19, states: SHEATHED, DRAWN, SWING-ARC, DROPPED point-north compass rose, SHATTERED reserved
+
+## Negative Prompt
+
+two-handed grip, curved blade, gold decoration, different pommel
+
+## Notes
+
+Right hand only on hilt. Crossed-out shell on pommel. DROPPED orientation locked.

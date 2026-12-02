@@ -29,8 +29,8 @@ dist/
 htmlcov/
 coverage.xml
 
-# Generated production artifacts
-outputs/
+# Generated production artifacts (commented to allow commit)
+# outputs/
 
 # Editors and OS files
 .idea/

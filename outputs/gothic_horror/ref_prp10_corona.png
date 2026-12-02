@@ -1,0 +1,18 @@
+# Iron Corona & Candles reference
+
+- **Asset ID:** `REF-PRP-10`
+- **Type:** `prop`
+- **Source ID:** `PRP-10`
+- **Suggested file:** `ref_prp10_corona.png`
+
+## Prompt
+
+[STYLE-GOTHIC-EU-01] [PRP-10] iron ring 1.1m 12 sockets 3 chains lost, tallow candles uneven wax runs 8-14cm, states: FULL 12 lit, SPUTTERING 11 lit 1 guttering smoke, GUTTERED 3 lit, COLD 0 lit
+
+## Negative Prompt
+
+electric, uniform candles, more/less than 12, bright white light
+
+## Notes
+
+LIGHT-01 source. Sputtering Panel 1 final beat.

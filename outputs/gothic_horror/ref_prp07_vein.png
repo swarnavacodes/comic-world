@@ -1,0 +1,18 @@
+# Dark Blood Vein reference
+
+- **Asset ID:** `REF-PRP-07`
+- **Type:** `prop`
+- **Source ID:** `PRP-07`
+- **Suggested file:** `ref_prp07_vein.png`
+
+## Prompt
+
+[STYLE-GOTHIC-EU-01] [PRP-07] fissure 4cm wide following floor crack mirror to compass rose, walls P02 interior P15 3s pulse edges P14 crust, states: HAIRLINE, OOZING 1.2m, SURGING crosses rose LIGHT-05, DRAINED P14 crust
+
+## Negative Prompt
+
+bright red blood, flowing liquid, more than 4cm wide, glowing
+
+## Notes
+
+Follows ENV-03 hairline crack. Pulse 3s. P15 interior.

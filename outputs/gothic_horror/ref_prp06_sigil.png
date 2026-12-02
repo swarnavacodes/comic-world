@@ -1,0 +1,18 @@
+# Dark Sigil reference
+
+- **Asset ID:** `REF-PRP-06`
+- **Type:** `prop`
+- **Source ID:** `PRP-06`
+- **Suggested file:** `ref_prp06_sigil.png`
+
+## Prompt
+
+[STYLE-GOTHIC-EU-01] [PRP-06] nine-fold sigil 1.4m circle nine chords 4cm hollow centre, states: RADIANT-FORMING P10/P11 line, CONTRACTING to 0.3m, RACING 0.2m 15cm up motion smear, CHEST-BOUND 12cm sternum, DEVOURING P01 void 20cm P15 rim, DORMANT altar 15% opacity
+
+## Negative Prompt
+
+readable letters, different geometry, more/less than 9 chords, colour other than P10/P11/P15/P02
+
+## Notes
+
+Geometry locked: 9 chords, 4cm centre. State progression critical.

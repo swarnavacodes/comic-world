@@ -1,0 +1,18 @@
+# Mirror Niche close reference
+
+- **Asset ID:** `REF-ENV-03`
+- **Type:** `environment`
+- **Source ID:** `ENV-03`
+- **Suggested file:** `ref_env03_mirror.png`
+
+## Prompt
+
+[STYLE-GOTHIC-EU-01] [ENV-03] mirror niche close, pointed recess 0.9m wide, PRP-04 on two iron hooks, 4 unlit candle stubs, salt line sill, hairline floor crack west, LIGHT-01 raking 70°, LIGHT-07 bounce from mirror
+
+## Negative Prompt
+
+lit candles, broken salt line (except P4), modern mirror, glass mirror
+
+## Notes
+
+Panel 4 left zone reference

@@ -1,0 +1,1236 @@
+{
+  "title": "The Dark That Listens",
+  "art_style_guide": "Ink-wash gothic horror graphic novel, dense cross-hatching, desaturated indigo night palette cut by a single lamp-amber source, 1980s Indian horror comic influence, candlelit chiaroscuro, rice-paper grain. Brush-ink variable weight, heavy blacks in corners, fine hatching on skin and wood, broken contours on cloth.",
+  "characters": [
+    {
+      "id": "devika",
+      "name": "Devika",
+      "visual_tokens": "32-year-old Indian woman, 165 cm, slim, long black hair tied in a low braid, oval face, tired dark eyes, small burn scar on the left wrist, wearing a faded indigo cotton sari with a rust-red border, a grey wool shawl, no jewellery except a moon-phase pendant.",
+      "anatomy": "human woman, 165 cm, realistic proportions, two arms and two legs",
+      "palette": [
+        "#1B2430",
+        "#3A2E24",
+        "#B76E2E",
+        "#D8C9A3"
+      ],
+      "distinctive_features": [
+        "small burn scar on the left wrist",
+        "moon-phase pendant",
+        "low black braid"
+      ],
+      "allowed_variations": [
+        "shawl can fall from one shoulder",
+        "braid can loosen"
+      ],
+      "default_visual_style": "ink-wash hatching on skin, warm lamp rim light"
+    },
+    {
+      "id": "the_one",
+      "name": "The One",
+      "visual_tokens": "gaunt, unnaturally tall figure wrapped in a black shroud, face hidden under a wide hood, long pale fingers, bare feet that leave no prints, a thin silver chain at the throat.",
+      "anatomy": "humanoid, 2.1 m tall, thin limbs, never shown fully",
+      "palette": [
+        "#0B0E14",
+        "#5E6B73",
+        "#D8C9A3"
+      ],
+      "distinctive_features": [
+        "hooded face",
+        "silver chain at the throat"
+      ],
+      "allowed_variations": [
+        "only a silhouette or shadow may be shown"
+      ],
+      "default_visual_style": "silhouette and negative space, never fully lit"
+    },
+    {
+      "id": "the_tiger",
+      "name": "The Tiger",
+      "visual_tokens": "massive Bengal tiger, burnt-orange coat with black stripes, white muzzle and chest, a notched right ear and a white patch over the left eye, long tail held low while stalking.",
+      "anatomy": "quadrupedal Bengal tiger, 2.4 m nose-to-tail, 1.1 m at the shoulder, four legs; not humanoid; does not transform",
+      "palette": [
+        "#C96A1E",
+        "#12100F",
+        "#E8D9B5"
+      ],
+      "distinctive_features": [
+        "notched right ear",
+        "white patch over left eye"
+      ],
+      "allowed_variations": [
+        "tail low when stalking",
+        "ears flat when roaring"
+      ],
+      "default_visual_style": "heavy ink stripes, amber eye-shine"
+    }
+  ],
+  "panels": [
+    {
+      "panel_number": 1,
+      "panel_layout": "Wide 16:9 establishing banner",
+      "camera_shot_and_angle": "Wide establishing shot, eye-level, 24mm",
+      "lighting_and_mood": "Warm amber lamp light from the north edge of the table; cold moonlight rim through the north window at frame left; deep shadow.",
+      "visual_action": "Devika sits on the stool west of the wooden table, reading the open manuscript by the lit oil lamp. The shuttered window is on the north wall behind the table; the south door is in shadow at frame right.",
+      "dialogue_and_sfx": [
+        "DEVIKA: The last page is still wet.",
+        "CAPTION: The village slept. Devika did not.",
+        "SFX: drip... drip..."
+      ],
+      "image_generation_prompt": "Ink-wash gothic horror graphic novel, dense cross-hatching, desaturated indigo night palette cut by a single lamp-amber source, 1980s Indian horror comic influence, candlelit chiaroscuro, rice-paper grain; linework: Brush-ink variable weight, heavy blacks in corners, fine hatching on skin and wood, broken contours on cloth; locked palette: #0B0E14, #1B2430, #3A2E24, #B76E2E, #E3A857, #D8C9A3; Devika (devika): 32-year-old Indian woman, 165 cm, slim, long black hair tied in a low braid, oval face, tired dark eyes, small burn scar on the left wrist, wearing a faded indigo cotton sari with a rust-red border, a grey wool shawl, no jewellery except a moon-phase pendant. | anatomy: human woman, 165 cm, realistic proportions, two arms and two legs | palette: #1B2430, #3A2E24, #B76E2E, #D8C9A3 | distinctive features: small burn scar on the left wrist, moon-phase pendant, low black braid | ink-wash hatching on skin, warm lamp rim light; location Devika's Room (devika_room) | single-room wooden house at night, mud-plaster walls, low beam ceiling, warped floorboards, sparse furniture, deep ink shadows. | layout: North wall: shuttered window with cold moonlight behind it. Center: scarred wooden table. Oil lamp on the north edge of the table. Manuscript open at the center of the table. Low stool west of the table. Door on the south wall. Floorboards run north to south. | fixed light sources: brass oil lamp on the north edge of the table (warm, only practical), cold moonlight through the north window when shutters open; prop Oil Lamp (oil_lamp) | brass oil lamp with a soot-darkened glass chimney | state: lit - wick burning steadily, warm amber pool on the table; prop Manuscript (manuscript) | handwritten manuscript on yellowed paper, cramped Devika's script, loose ribbon marker | state: open - open flat on the table; dominant visual idea: Devika alone with the manuscript inside a small island of lamp light; focal point: the open manuscript and Devika's lit face; secondary details: oil lamp, moonlit window, south door in shadow; emotional read: isolation; framing: Wide 16:9 establishing banner; camera: Wide establishing shot, eye-level, 24mm; lighting: Warm amber lamp light from the north edge of the table; cold moonlight rim through the north window at frame left; deep shadow; action: Devika sits on the stool west of the wooden table, reading the open manuscript by the lit oil lamp. The shuttered window is on the north wall behind the table; the south door is in shadow at frame right; character positions: devika: seated on the stool west of the table | character orientation: devika: facing east toward the manuscript | lighting state: lamp lit, moonlight steady behind shutters | weather: still night, no wind; no speech bubbles, no captions, no lettering, no text, no watermarks, no panel borders\n\nREFERENCE IMAGES TO PROVIDE\n- Devika full-body character reference: characters/devika_full_body_prompt.md\n- Devika face and expression reference: characters/devika_face_expression_prompt.md\n- Devika's Room environment reference: environments/devika_room_reference_prompt.md\n- Oil Lamp prop reference: props/oil_lamp_reference_prompt.md\n- Manuscript prop reference: props/manuscript_reference_prompt.md\nPreserve the supplied character identity, costume, palette, proportions, and distinctive features exactly. Do not assume the image model remembers previous generations; provide these reference images with every panel.",
+      "character_ids": [
+        "devika"
+      ],
+      "environment_id": "devika_room",
+      "prop_ids": [
+        "oil_lamp",
+        "manuscript"
+      ],
+      "composition": {
+        "dominant_visual_idea": "Devika alone with the manuscript inside a small island of lamp light",
+        "focal_point": "the open manuscript and Devika's lit face",
+        "secondary_details": [
+          "oil lamp",
+          "moonlit window",
+          "south door in shadow"
+        ],
+        "emotion": "isolation",
+        "visual_message": "She is absorbed and believes she is unwatched."
+      },
+      "continuity": {
+        "environment_id": "devika_room",
+        "character_positions": {
+          "devika": "seated on the stool west of the table"
+        },
+        "character_orientations": {
+          "devika": "facing east toward the manuscript"
+        },
+        "prop_states": {
+          "oil_lamp": "lit",
+          "manuscript": "open"
+        },
+        "lighting_state": "lamp lit, moonlight steady behind shutters",
+        "weather": "still night, no wind",
+        "transition_from_previous": "opening establishing panel"
+      },
+      "character_states": [],
+      "lettering": {
+        "dialogue": [
+          "DEVIKA: The last page is still wet."
+        ],
+        "captions": [
+          "CAPTION: The village slept. Devika did not."
+        ],
+        "sound_effects": [
+          "SFX: drip... drip..."
+        ]
+      },
+      "negative_prompt": "no extra fingers, no deformed hands, no duplicate characters, no inconsistent character design; no electric light; no daylight; no modern objects; no neon; no speech bubbles, no captions, no lettering, no text, no watermarks, no panel borders",
+      "provider": "generic",
+      "reference_images": [
+        "characters/devika_full_body_prompt.md",
+        "characters/devika_face_expression_prompt.md",
+        "environments/devika_room_reference_prompt.md",
+        "props/oil_lamp_reference_prompt.md",
+        "props/manuscript_reference_prompt.md"
+      ]
+    },
+    {
+      "panel_number": 2,
+      "panel_layout": "Tall vertical 2:3",
+      "camera_shot_and_angle": "Overhead close-up, 50mm",
+      "lighting_and_mood": "Single warm lamp pool on the manuscript; the flame leans toward the north window although the shutters are closed.",
+      "visual_action": "Devika's hands spread the manuscript flat on the table. The oil lamp flame bends toward the north window even though the shutters are shut.",
+      "dialogue_and_sfx": [
+        "DEVIKA: There is no wind.",
+        "SFX: flutter"
+      ],
+      "image_generation_prompt": "Ink-wash gothic horror graphic novel, dense cross-hatching, desaturated indigo night palette cut by a single lamp-amber source, 1980s Indian horror comic influence, candlelit chiaroscuro, rice-paper grain; linework: Brush-ink variable weight, heavy blacks in corners, fine hatching on skin and wood, broken contours on cloth; locked palette: #0B0E14, #1B2430, #3A2E24, #B76E2E, #E3A857, #D8C9A3; Devika (devika): 32-year-old Indian woman, 165 cm, slim, long black hair tied in a low braid, oval face, tired dark eyes, small burn scar on the left wrist, wearing a faded indigo cotton sari with a rust-red border, a grey wool shawl, no jewellery except a moon-phase pendant. | anatomy: human woman, 165 cm, realistic proportions, two arms and two legs | palette: #1B2430, #3A2E24, #B76E2E, #D8C9A3 | distinctive features: small burn scar on the left wrist, moon-phase pendant, low black braid | ink-wash hatching on skin, warm lamp rim light; location Devika's Room (devika_room) | single-room wooden house at night, mud-plaster walls, low beam ceiling, warped floorboards, sparse furniture, deep ink shadows. | layout: North wall: shuttered window with cold moonlight behind it. Center: scarred wooden table. Oil lamp on the north edge of the table. Manuscript open at the center of the table. Low stool west of the table. Door on the south wall. Floorboards run north to south. | fixed light sources: brass oil lamp on the north edge of the table (warm, only practical), cold moonlight through the north window when shutters open; prop Manuscript (manuscript) | handwritten manuscript on yellowed paper, cramped Devika's script, loose ribbon marker | state: open - open flat on the table; prop Oil Lamp (oil_lamp) | brass oil lamp with a soot-darkened glass chimney | state: lit - wick burning steadily, warm amber pool on the table; dominant visual idea: The manuscript page and the impossibly leaning flame; focal point: the lamp flame bending toward the window; secondary details: ink-stained fingers, ribbon marker; emotional read: unease; framing: Tall vertical 2:3; camera: Overhead close-up, 50mm; lighting: Single warm lamp pool on the manuscript; the flame leans toward the north window although the shutters are closed; action: Devika's hands spread the manuscript flat on the table. The oil lamp flame bends toward the north window even though the shutters are shut; character positions: devika: seated at the table, leaning over it | character orientation: devika: facing down at the manuscript | lighting state: lamp flame bending north, no wind in the room | weather: still night outside; no speech bubbles, no captions, no lettering, no text, no watermarks, no panel borders\n\nREFERENCE IMAGES TO PROVIDE\n- Devika full-body character reference: characters/devika_full_body_prompt.md\n- Devika face and expression reference: characters/devika_face_expression_prompt.md\n- Manuscript prop reference: props/manuscript_reference_prompt.md\n- Oil Lamp prop reference: props/oil_lamp_reference_prompt.md\nPreserve the supplied character identity, costume, palette, proportions, and distinctive features exactly. Do not assume the image model remembers previous generations; provide these reference images with every panel.",
+      "character_ids": [
+        "devika"
+      ],
+      "environment_id": "devika_room",
+      "prop_ids": [
+        "manuscript",
+        "oil_lamp"
+      ],
+      "composition": {
+        "dominant_visual_idea": "The manuscript page and the impossibly leaning flame",
+        "focal_point": "the lamp flame bending toward the window",
+        "secondary_details": [
+          "ink-stained fingers",
+          "ribbon marker"
+        ],
+        "emotion": "unease",
+        "visual_message": "Something is disturbing the room from outside."
+      },
+      "continuity": {
+        "environment_id": "devika_room",
+        "character_positions": {
+          "devika": "seated at the table, leaning over it"
+        },
+        "character_orientations": {
+          "devika": "facing down at the manuscript"
+        },
+        "prop_states": {
+          "oil_lamp": "lit",
+          "manuscript": "open"
+        },
+        "lighting_state": "lamp flame bending north, no wind in the room",
+        "weather": "still night outside",
+        "transition_from_previous": "push in from the wide establishing shot"
+      },
+      "character_states": [],
+      "lettering": {
+        "dialogue": [
+          "DEVIKA: There is no wind."
+        ],
+        "captions": [],
+        "sound_effects": [
+          "SFX: flutter"
+        ]
+      },
+      "negative_prompt": "no extra fingers, no deformed hands, no duplicate characters, no inconsistent character design; no electric light; no daylight; no modern objects; no neon; no speech bubbles, no captions, no lettering, no text, no watermarks, no panel borders",
+      "provider": "generic",
+      "reference_images": [
+        "characters/devika_full_body_prompt.md",
+        "characters/devika_face_expression_prompt.md",
+        "props/manuscript_reference_prompt.md",
+        "props/oil_lamp_reference_prompt.md"
+      ]
+    },
+    {
+      "panel_number": 3,
+      "panel_layout": "Wide 3:2",
+      "camera_shot_and_angle": "Medium shot, low angle, 35mm",
+      "lighting_and_mood": "Lamp amber from the table at frame right; cold moonlight through the window at frame left; lamp guttering.",
+      "visual_action": "Devika turns from the table toward the south door, still holding the manuscript. The oil lamp gutters. The stool is pushed back.",
+      "dialogue_and_sfx": [
+        "DEVIKA: Who is there?",
+        "SFX: creak"
+      ],
+      "image_generation_prompt": "Ink-wash gothic horror graphic novel, dense cross-hatching, desaturated indigo night palette cut by a single lamp-amber source, 1980s Indian horror comic influence, candlelit chiaroscuro, rice-paper grain; linework: Brush-ink variable weight, heavy blacks in corners, fine hatching on skin and wood, broken contours on cloth; locked palette: #0B0E14, #1B2430, #3A2E24, #B76E2E, #E3A857, #D8C9A3; Devika (devika): 32-year-old Indian woman, 165 cm, slim, long black hair tied in a low braid, oval face, tired dark eyes, small burn scar on the left wrist, wearing a faded indigo cotton sari with a rust-red border, a grey wool shawl, no jewellery except a moon-phase pendant. | anatomy: human woman, 165 cm, realistic proportions, two arms and two legs | palette: #1B2430, #3A2E24, #B76E2E, #D8C9A3 | distinctive features: small burn scar on the left wrist, moon-phase pendant, low black braid | ink-wash hatching on skin, warm lamp rim light; location Devika's Room (devika_room) | single-room wooden house at night, mud-plaster walls, low beam ceiling, warped floorboards, sparse furniture, deep ink shadows. | layout: North wall: shuttered window with cold moonlight behind it. Center: scarred wooden table. Oil lamp on the north edge of the table. Manuscript open at the center of the table. Low stool west of the table. Door on the south wall. Floorboards run north to south. | fixed light sources: brass oil lamp on the north edge of the table (warm, only practical), cold moonlight through the north window when shutters open; prop Manuscript (manuscript) | handwritten manuscript on yellowed paper, cramped Devika's script, loose ribbon marker | state: clutched - pressed to Devika's chest; prop Oil Lamp (oil_lamp) | brass oil lamp with a soot-darkened glass chimney | state: guttering - flame low and leaning, shadows swaying; dominant visual idea: Devika turning toward the south door; focal point: Devika's face in profile as she looks south; secondary details: guttering lamp, door in shadow; emotional read: dread; framing: Wide 3:2; camera: Medium shot, low angle, 35mm; lighting: Lamp amber from the table at frame right; cold moonlight through the window at frame left; lamp guttering; action: Devika turns from the table toward the south door, still holding the manuscript. The oil lamp gutters. The stool is pushed back; character positions: devika: standing between the table and the south door | character orientation: devika: facing south toward the door | lighting state: lamp guttering, moonlight steady | weather: still night; no speech bubbles, no captions, no lettering, no text, no watermarks, no panel borders\n\nREFERENCE IMAGES TO PROVIDE\n- Devika full-body character reference: characters/devika_full_body_prompt.md\n- Devika face and expression reference: characters/devika_face_expression_prompt.md\n- Devika's Room environment reference: environments/devika_room_reference_prompt.md\n- Manuscript prop reference: props/manuscript_reference_prompt.md\n- Oil Lamp prop reference: props/oil_lamp_reference_prompt.md\nPreserve the supplied character identity, costume, palette, proportions, and distinctive features exactly. Do not assume the image model remembers previous generations; provide these reference images with every panel.",
+      "character_ids": [
+        "devika"
+      ],
+      "environment_id": "devika_room",
+      "prop_ids": [
+        "manuscript",
+        "oil_lamp"
+      ],
+      "composition": {
+        "dominant_visual_idea": "Devika turning toward the south door",
+        "focal_point": "Devika's face in profile as she looks south",
+        "secondary_details": [
+          "guttering lamp",
+          "door in shadow"
+        ],
+        "emotion": "dread",
+        "visual_message": "She has heard something at the door."
+      },
+      "continuity": {
+        "environment_id": "devika_room",
+        "character_positions": {
+          "devika": "standing between the table and the south door"
+        },
+        "character_orientations": {
+          "devika": "facing south toward the door"
+        },
+        "prop_states": {
+          "oil_lamp": "guttering",
+          "manuscript": "clutched"
+        },
+        "lighting_state": "lamp guttering, moonlight steady",
+        "weather": "still night",
+        "transition_from_previous": ""
+      },
+      "character_states": [],
+      "lettering": {
+        "dialogue": [
+          "DEVIKA: Who is there?"
+        ],
+        "captions": [],
+        "sound_effects": [
+          "SFX: creak"
+        ]
+      },
+      "negative_prompt": "no extra fingers, no deformed hands, no duplicate characters, no inconsistent character design; no electric light; no daylight; no modern objects; no neon; no speech bubbles, no captions, no lettering, no text, no watermarks, no panel borders",
+      "provider": "generic",
+      "reference_images": [
+        "characters/devika_full_body_prompt.md",
+        "characters/devika_face_expression_prompt.md",
+        "environments/devika_room_reference_prompt.md",
+        "props/manuscript_reference_prompt.md",
+        "props/oil_lamp_reference_prompt.md"
+      ]
+    },
+    {
+      "panel_number": 4,
+      "panel_layout": "Tall vertical 2:3",
+      "camera_shot_and_angle": "Low-angle medium wide, 35mm",
+      "lighting_and_mood": "Lamp amber from the table behind Devika; cold moonlight silhouettes the Tiger in the south doorway.",
+      "visual_action": "The Tiger stands in the south doorway, quadrupedal, eyes catching the lamp light. Devika is at frame left between the table and the door, one hand raised.",
+      "dialogue_and_sfx": [
+        "DEVIKA: No...",
+        "SFX: growl"
+      ],
+      "image_generation_prompt": "Ink-wash gothic horror graphic novel, dense cross-hatching, desaturated indigo night palette cut by a single lamp-amber source, 1980s Indian horror comic influence, candlelit chiaroscuro, rice-paper grain; linework: Brush-ink variable weight, heavy blacks in corners, fine hatching on skin and wood, broken contours on cloth; locked palette: #0B0E14, #1B2430, #3A2E24, #B76E2E, #E3A857, #D8C9A3; Devika (devika): 32-year-old Indian woman, 165 cm, slim, long black hair tied in a low braid, oval face, tired dark eyes, small burn scar on the left wrist, wearing a faded indigo cotton sari with a rust-red border, a grey wool shawl, no jewellery except a moon-phase pendant. | anatomy: human woman, 165 cm, realistic proportions, two arms and two legs | palette: #1B2430, #3A2E24, #B76E2E, #D8C9A3 | distinctive features: small burn scar on the left wrist, moon-phase pendant, low black braid | ink-wash hatching on skin, warm lamp rim light; The Tiger (the_tiger): massive Bengal tiger, burnt-orange coat with black stripes, white muzzle and chest, a notched right ear and a white patch over the left eye, long tail held low while stalking. | anatomy: quadrupedal Bengal tiger, 2.4 m nose-to-tail, 1.1 m at the shoulder, four legs; not humanoid; does not transform | palette: #C96A1E, #12100F, #E8D9B5 | distinctive features: notched right ear, white patch over left eye | heavy ink stripes, amber eye-shine; location Devika's Room (devika_room) | single-room wooden house at night, mud-plaster walls, low beam ceiling, warped floorboards, sparse furniture, deep ink shadows. | layout: North wall: shuttered window with cold moonlight behind it. Center: scarred wooden table. Oil lamp on the north edge of the table. Manuscript open at the center of the table. Low stool west of the table. Door on the south wall. Floorboards run north to south. | fixed light sources: brass oil lamp on the north edge of the table (warm, only practical), cold moonlight through the north window when shutters open; prop Oil Lamp (oil_lamp) | brass oil lamp with a soot-darkened glass chimney | state: guttering - flame low and leaning, shadows swaying; dominant visual idea: The Tiger framed in the south doorway; focal point: the Tiger's amber eyes; secondary details: Devika's raised hand, lamp glow; emotional read: terror; framing: Tall vertical 2:3; camera: Low-angle medium wide, 35mm; lighting: Lamp amber from the table behind Devika; cold moonlight silhouettes the Tiger in the south doorway; action: The Tiger stands in the south doorway, quadrupedal, eyes catching the lamp light. Devika is at frame left between the table and the door, one hand raised; character positions: devika: between the table and the door, frame left, the_tiger: in the south doorway | character orientation: devika: facing south toward the Tiger, the_tiger: facing north into the room | lighting state: lamp low, moonlight behind the Tiger | weather: still night; no speech bubbles, no captions, no lettering, no text, no watermarks, no panel borders\n\nREFERENCE IMAGES TO PROVIDE\n- Devika full-body character reference: characters/devika_full_body_prompt.md\n- The Tiger full-body character reference: characters/the_tiger_full_body_prompt.md\n- Devika face and expression reference: characters/devika_face_expression_prompt.md\n- The Tiger face and expression reference: characters/the_tiger_face_expression_prompt.md\n- Devika's Room environment reference: environments/devika_room_reference_prompt.md\n- Oil Lamp prop reference: props/oil_lamp_reference_prompt.md\nPreserve the supplied character identity, costume, palette, proportions, and distinctive features exactly. Do not assume the image model remembers previous generations; provide these reference images with every panel.",
+      "character_ids": [
+        "devika",
+        "the_tiger"
+      ],
+      "environment_id": "devika_room",
+      "prop_ids": [
+        "oil_lamp"
+      ],
+      "composition": {
+        "dominant_visual_idea": "The Tiger framed in the south doorway",
+        "focal_point": "the Tiger's amber eyes",
+        "secondary_details": [
+          "Devika's raised hand",
+          "lamp glow"
+        ],
+        "emotion": "terror",
+        "visual_message": "The threat has entered the locked room."
+      },
+      "continuity": {
+        "environment_id": "devika_room",
+        "character_positions": {
+          "devika": "between the table and the door, frame left",
+          "the_tiger": "in the south doorway"
+        },
+        "character_orientations": {
+          "devika": "facing south toward the Tiger",
+          "the_tiger": "facing north into the room"
+        },
+        "prop_states": {
+          "oil_lamp": "guttering"
+        },
+        "lighting_state": "lamp low, moonlight behind the Tiger",
+        "weather": "still night",
+        "transition_from_previous": "camera swings to the door with Devika's turn"
+      },
+      "character_states": [],
+      "lettering": {
+        "dialogue": [
+          "DEVIKA: No..."
+        ],
+        "captions": [],
+        "sound_effects": [
+          "SFX: growl"
+        ]
+      },
+      "negative_prompt": "no extra fingers, no deformed hands, no duplicate characters, no inconsistent character design; no electric light; no daylight; no modern objects; no neon; no speech bubbles, no captions, no lettering, no text, no watermarks, no panel borders",
+      "provider": "generic",
+      "reference_images": [
+        "characters/devika_full_body_prompt.md",
+        "characters/the_tiger_full_body_prompt.md",
+        "characters/devika_face_expression_prompt.md",
+        "characters/the_tiger_face_expression_prompt.md",
+        "environments/devika_room_reference_prompt.md",
+        "props/oil_lamp_reference_prompt.md"
+      ]
+    },
+    {
+      "panel_number": 5,
+      "panel_layout": "Full-page 21:9 cinematic banner",
+      "camera_shot_and_angle": "Wide, slight low angle, 28mm",
+      "lighting_and_mood": "Lamp amber sputters at frame right; moonlit shutters bang open at frame left; long shadows across the floorboards.",
+      "visual_action": "Devika presses the manuscript to her chest beside the table while the Tiger advances from the south door. The oil lamp sputters, the north shutters bang open, and loose papers swirl across the floorboards.",
+      "dialogue_and_sfx": [
+        "DEVIKA: The One warned me.",
+        "CAPTION: The dark listens.",
+        "SFX: BANG",
+        "SFX: roar"
+      ],
+      "image_generation_prompt": "Ink-wash gothic horror graphic novel, dense cross-hatching, desaturated indigo night palette cut by a single lamp-amber source, 1980s Indian horror comic influence, candlelit chiaroscuro, rice-paper grain; linework: Brush-ink variable weight, heavy blacks in corners, fine hatching on skin and wood, broken contours on cloth; locked palette: #0B0E14, #1B2430, #3A2E24, #B76E2E, #E3A857, #D8C9A3; Devika (devika): 32-year-old Indian woman, 165 cm, slim, long black hair tied in a low braid, oval face, tired dark eyes, small burn scar on the left wrist, wearing a faded indigo cotton sari with a rust-red border, a grey wool shawl, no jewellery except a moon-phase pendant. | anatomy: human woman, 165 cm, realistic proportions, two arms and two legs | palette: #1B2430, #3A2E24, #B76E2E, #D8C9A3 | distinctive features: small burn scar on the left wrist, moon-phase pendant, low black braid | ink-wash hatching on skin, warm lamp rim light; The Tiger (the_tiger): massive Bengal tiger, burnt-orange coat with black stripes, white muzzle and chest, a notched right ear and a white patch over the left eye, long tail held low while stalking. | anatomy: quadrupedal Bengal tiger, 2.4 m nose-to-tail, 1.1 m at the shoulder, four legs; not humanoid; does not transform | palette: #C96A1E, #12100F, #E8D9B5 | distinctive features: notched right ear, white patch over left eye | heavy ink stripes, amber eye-shine; location Devika's Room (devika_room) | single-room wooden house at night, mud-plaster walls, low beam ceiling, warped floorboards, sparse furniture, deep ink shadows. | layout: North wall: shuttered window with cold moonlight behind it. Center: scarred wooden table. Oil lamp on the north edge of the table. Manuscript open at the center of the table. Low stool west of the table. Door on the south wall. Floorboards run north to south. | fixed light sources: brass oil lamp on the north edge of the table (warm, only practical), cold moonlight through the north window when shutters open; prop Manuscript (manuscript) | handwritten manuscript on yellowed paper, cramped Devika's script, loose ribbon marker | state: clutched - pressed to Devika's chest; prop Oil Lamp (oil_lamp) | brass oil lamp with a soot-darkened glass chimney | state: guttering - flame low and leaning, shadows swaying; dominant visual idea: Devika trapped between the Tiger and the table; focal point: Devika's face and the Tiger's approach; secondary details: manuscript pressed to chest, guttering oil lamp, shutters banging open, swirling loose papers, moonlight slicing across the floor; emotional read: panic; framing: Full-page 21:9 cinematic banner; camera: Wide, slight low angle, 28mm; lighting: Lamp amber sputters at frame right; moonlit shutters bang open at frame left; long shadows across the floorboards; action: Devika presses the manuscript to her chest beside the table while the Tiger advances from the south door. The oil lamp sputters, the north shutters bang open, and loose papers swirl across the floorboards; character positions: devika: backed against the table, frame right, the_tiger: advancing from the south doorway | character orientation: devika: facing south toward the Tiger, the_tiger: facing north toward Devika | lighting state: lamp sputtering, moonlight slicing through open shutters | weather: wind rising through the window; no speech bubbles, no captions, no lettering, no text, no watermarks, no panel borders\n\nREFERENCE IMAGES TO PROVIDE\n- Devika full-body character reference: characters/devika_full_body_prompt.md\n- The Tiger full-body character reference: characters/the_tiger_full_body_prompt.md\n- Devika face and expression reference: characters/devika_face_expression_prompt.md\n- The Tiger face and expression reference: characters/the_tiger_face_expression_prompt.md\n- Devika's Room environment reference: environments/devika_room_reference_prompt.md\n- Manuscript prop reference: props/manuscript_reference_prompt.md\n- Oil Lamp prop reference: props/oil_lamp_reference_prompt.md\nPreserve the supplied character identity, costume, palette, proportions, and distinctive features exactly. Do not assume the image model remembers previous generations; provide these reference images with every panel.",
+      "character_ids": [
+        "devika",
+        "the_tiger"
+      ],
+      "environment_id": "devika_room",
+      "prop_ids": [
+        "manuscript",
+        "oil_lamp"
+      ],
+      "composition": {
+        "dominant_visual_idea": "Devika trapped between the Tiger and the table",
+        "focal_point": "Devika's face and the Tiger's approach",
+        "secondary_details": [
+          "manuscript pressed to chest",
+          "guttering oil lamp",
+          "shutters banging open",
+          "swirling loose papers",
+          "moonlight slicing across the floor"
+        ],
+        "emotion": "panic",
+        "visual_message": "She is cornered and the room itself has turned against her."
+      },
+      "continuity": {
+        "environment_id": "devika_room",
+        "character_positions": {
+          "devika": "backed against the table, frame right",
+          "the_tiger": "advancing from the south doorway"
+        },
+        "character_orientations": {
+          "devika": "facing south toward the Tiger",
+          "the_tiger": "facing north toward Devika"
+        },
+        "prop_states": {
+          "oil_lamp": "guttering",
+          "manuscript": "clutched"
+        },
+        "lighting_state": "lamp sputtering, moonlight slicing through open shutters",
+        "weather": "wind rising through the window",
+        "transition_from_previous": "match cut from the Tiger's eyes to its paws"
+      },
+      "character_states": [],
+      "lettering": {
+        "dialogue": [
+          "DEVIKA: The One warned me."
+        ],
+        "captions": [
+          "CAPTION: The dark listens."
+        ],
+        "sound_effects": [
+          "SFX: BANG",
+          "SFX: roar"
+        ]
+      },
+      "negative_prompt": "no extra fingers, no deformed hands, no duplicate characters, no inconsistent character design; no electric light; no daylight; no modern objects; no neon; no speech bubbles, no captions, no lettering, no text, no watermarks, no panel borders",
+      "provider": "generic",
+      "reference_images": [
+        "characters/devika_full_body_prompt.md",
+        "characters/the_tiger_full_body_prompt.md",
+        "characters/devika_face_expression_prompt.md",
+        "characters/the_tiger_face_expression_prompt.md",
+        "environments/devika_room_reference_prompt.md",
+        "props/manuscript_reference_prompt.md",
+        "props/oil_lamp_reference_prompt.md"
+      ]
+    }
+  ],
+  "story": {
+    "premise": "Devika reads a manuscript in her isolated room while something in the dark listens.",
+    "narrative_direction": "Indian Gothic monsoon horror; ink-wash night, lamp amber against moonlit indigo, mounting dread.",
+    "structure": "Five-panel escalation: establish Devika and the manuscript, reveal the impossible flame, turn toward the door, reveal the Tiger, then trap Devika between the Tiger and the table.",
+    "beats": [
+      {
+        "label": "Isolation",
+        "description": "Devika reads alone inside an island of lamp light.",
+        "panel_number": 1
+      },
+      {
+        "label": "Wrongness",
+        "description": "The lamp flame leans toward a shuttered window.",
+        "panel_number": 2
+      },
+      {
+        "label": "The door",
+        "description": "Devika turns as the lamp gutters and something creaks.",
+        "panel_number": 3
+      },
+      {
+        "label": "The Tiger",
+        "description": "The Tiger appears in the south doorway.",
+        "panel_number": 4
+      },
+      {
+        "label": "Cornered",
+        "description": "The Tiger advances while the room turns hostile.",
+        "panel_number": 5
+      }
+    ],
+    "character_relationships": [
+      "Devika is alone with the manuscript until the Tiger enters.",
+      "The One is intentional off-panel foreshadowing, not a missing visual."
+    ],
+    "notes": "No story or dialogue was rewritten for the regression fixture."
+  },
+  "art_bible": {
+    "style_id": "DARKLISTEN_v1",
+    "global_style": "Ink-wash gothic horror graphic novel, dense cross-hatching, desaturated indigo night palette cut by a single lamp-amber source, 1980s Indian horror comic influence, candlelit chiaroscuro, rice-paper grain.",
+    "visual_references": [
+      "1980s Indian horror comics",
+      "ink-wash gothic illustration",
+      "rice-paper texture"
+    ],
+    "linework": "Brush-ink variable weight, heavy blacks in corners, fine hatching on skin and wood, broken contours on cloth.",
+    "palette": [
+      "#0B0E14",
+      "#1B2430",
+      "#3A2E24",
+      "#B76E2E",
+      "#E3A857",
+      "#D8C9A3"
+    ],
+    "lighting_rules": [
+      "The brass oil lamp on the north edge of the table is the only warm source.",
+      "Cold moonlight enters through the north window when the shutters open.",
+      "Lamp flicker must be motivated by air movement or the Tiger's arrival."
+    ],
+    "shadow_rules": [
+      "Keep the lower third of every panel in dense ink shadow.",
+      "Faces are lit from the lamp side; never add an unmotivated fill light."
+    ],
+    "atmosphere": "Monsoon-night isolation in a single locked room.",
+    "camera_conventions": [
+      "Stay inside the room; never swap the north window and south door.",
+      "Use low angles when the Tiger dominates the doorway."
+    ],
+    "composition_conventions": [
+      "One dominant visual idea per panel.",
+      "At most three secondary details."
+    ],
+    "typography": "Hand-lettered serif dialogue, parchment caption cartouches, and brush-drawn SFX.",
+    "negative_rules": [
+      "no electric light",
+      "no daylight",
+      "no modern objects",
+      "no neon"
+    ],
+    "lettering_rules": [
+      "Dialogue: hand-lettered serif, black ink, white balloons.",
+      "Captions: rectangular parchment cartouche, top-left.",
+      "SFX: brush-drawn onomatopoeia integrated into the ink wash."
+    ]
+  },
+  "environments": [
+    {
+      "id": "devika_room",
+      "name": "Devika's Room",
+      "visual_tokens": "single-room wooden house at night, mud-plaster walls, low beam ceiling, warped floorboards, sparse furniture, deep ink shadows.",
+      "layout": "North wall: shuttered window with cold moonlight behind it. Center: scarred wooden table. Oil lamp on the north edge of the table. Manuscript open at the center of the table. Low stool west of the table. Door on the south wall. Floorboards run north to south.",
+      "light_sources": [
+        "brass oil lamp on the north edge of the table (warm, only practical)",
+        "cold moonlight through the north window when shutters open"
+      ],
+      "key_objects": [
+        "north window",
+        "wooden table",
+        "oil lamp",
+        "manuscript",
+        "stool",
+        "south door",
+        "floorboards"
+      ],
+      "notes": "Camera stays inside the room; the door and window never swap walls."
+    }
+  ],
+  "props": [
+    {
+      "id": "oil_lamp",
+      "name": "Oil Lamp",
+      "visual_tokens": "brass oil lamp with a soot-darkened glass chimney",
+      "states": {
+        "lit": "wick burning steadily, warm amber pool on the table",
+        "guttering": "flame low and leaning, shadows swaying",
+        "out": "smoking wick, no flame"
+      },
+      "notes": ""
+    },
+    {
+      "id": "manuscript",
+      "name": "Manuscript",
+      "visual_tokens": "handwritten manuscript on yellowed paper, cramped Devika's script, loose ribbon marker",
+      "states": {
+        "open": "open flat on the table",
+        "clutched": "pressed to Devika's chest",
+        "closed": "closed with the ribbon tied"
+      },
+      "notes": ""
+    }
+  ],
+  "character_references": [
+    {
+      "character_id": "devika",
+      "full_body": {
+        "asset_id": "char_devika_full_body",
+        "asset_type": "character_full_body",
+        "source_id": "devika",
+        "label": "Devika full-body character reference",
+        "prompt": "DARKLISTEN_v1: Ink-wash gothic horror graphic novel, dense cross-hatching, desaturated indigo night palette cut by a single lamp-amber source, 1980s Indian horror comic influence, candlelit chiaroscuro, rice-paper grain.; linework: Brush-ink variable weight, heavy blacks in corners, fine hatching on skin and wood, broken contours on cloth.; locked palette: #0B0E14, #1B2430, #3A2E24, #B76E2E, #E3A857, #D8C9A3; visual references: 1980s Indian horror comics, ink-wash gothic illustration, rice-paper texture; character reference sheet for Devika (devika); full-body turnaround with front view, side view, three-quarter view, and back view; head-to-toe framing, no cropping, consistent proportions in every view; neutral mid-grey seamless reference-sheet background; even diffuse studio light with a subtle neutral rim; no scene lighting; canonical identity: 32-year-old Indian woman, 165 cm, slim, long black hair tied in a low braid, oval face, tired dark eyes, small burn scar on the left wrist, wearing a faded indigo cotton sari with a rust-red border, a grey wool shawl, no jewellery except a moon-phase pendant.; anatomy: human woman, 165 cm, realistic proportions, two arms and two legs; character palette: #1B2430, #3A2E24, #B76E2E, #D8C9A3; distinctive features: small burn scar on the left wrist, moon-phase pendant, low black braid; rendering note: ink-wash hatching on skin, warm lamp rim light; wardrobe, accessories, hair, and footwear fully visible and identical in every view; standalone visual reference, not a story panel",
+        "negative_prompt": "no text, no lettering, no speech bubbles, no captions, no sound effects, no watermark, no logo, no signature, no panel borders, no cropped head, no cropped feet, no extra limbs, no inconsistent costume; no electric light; no daylight; no modern objects; no neon",
+        "file_name": "characters/devika_full_body_prompt.md",
+        "notes": "Create before panel production. Provider hint: generic. Use the face/expression sheet as a companion reference.",
+        "state": ""
+      },
+      "face_expression": {
+        "asset_id": "char_devika_face",
+        "asset_type": "character_face",
+        "source_id": "devika",
+        "label": "Devika face and expression reference",
+        "prompt": "DARKLISTEN_v1: Ink-wash gothic horror graphic novel, dense cross-hatching, desaturated indigo night palette cut by a single lamp-amber source, 1980s Indian horror comic influence, candlelit chiaroscuro, rice-paper grain.; linework: Brush-ink variable weight, heavy blacks in corners, fine hatching on skin and wood, broken contours on cloth.; locked palette: #0B0E14, #1B2430, #3A2E24, #B76E2E, #E3A857, #D8C9A3; visual references: 1980s Indian horror comics, ink-wash gothic illustration, rice-paper texture; face and expression reference sheet for Devika (devika); front and three-quarter head views, close-up, neutral mid-grey background; six expressions: neutral, attentive, worried, angry, afraid, relieved, with consistent facial structure; same hairstyle, hair color, eye color, skin tone, and identifying marks in every expression; canonical identity: 32-year-old Indian woman, 165 cm, slim, long black hair tied in a low braid, oval face, tired dark eyes, small burn scar on the left wrist, wearing a faded indigo cotton sari with a rust-red border, a grey wool shawl, no jewellery except a moon-phase pendant.; anatomy: human woman, 165 cm, realistic proportions, two arms and two legs; character palette: #1B2430, #3A2E24, #B76E2E, #D8C9A3; distinctive features: small burn scar on the left wrist, moon-phase pendant, low black braid; rendering note: ink-wash hatching on skin, warm lamp rim light; no costume changes beyond a visible collar or shoulder; consistent with the full-body reference sheet; standalone visual reference, not a story panel",
+        "negative_prompt": "no text, no lettering, no speech bubbles, no captions, no sound effects, no watermark, no logo, no signature, no panel borders, no cropped head, no cropped feet, no extra limbs, no inconsistent costume; no electric light; no daylight; no modern objects; no neon",
+        "file_name": "characters/devika_face_expression_prompt.md",
+        "notes": "Create before panel production. Provider hint: generic. Keep the same identity as the full-body reference.",
+        "state": ""
+      }
+    },
+    {
+      "character_id": "the_one",
+      "full_body": {
+        "asset_id": "char_the_one_full_body",
+        "asset_type": "character_full_body",
+        "source_id": "the_one",
+        "label": "The One full-body character reference",
+        "prompt": "DARKLISTEN_v1: Ink-wash gothic horror graphic novel, dense cross-hatching, desaturated indigo night palette cut by a single lamp-amber source, 1980s Indian horror comic influence, candlelit chiaroscuro, rice-paper grain.; linework: Brush-ink variable weight, heavy blacks in corners, fine hatching on skin and wood, broken contours on cloth.; locked palette: #0B0E14, #1B2430, #3A2E24, #B76E2E, #E3A857, #D8C9A3; visual references: 1980s Indian horror comics, ink-wash gothic illustration, rice-paper texture; character reference sheet for The One (the_one); full-body turnaround with front view, side view, three-quarter view, and back view; head-to-toe framing, no cropping, consistent proportions in every view; neutral mid-grey seamless reference-sheet background; even diffuse studio light with a subtle neutral rim; no scene lighting; canonical identity: gaunt, unnaturally tall figure wrapped in a black shroud, face hidden under a wide hood, long pale fingers, bare feet that leave no prints, a thin silver chain at the throat.; anatomy: humanoid, 2.1 m tall, thin limbs, never shown fully; character palette: #0B0E14, #5E6B73, #D8C9A3; distinctive features: hooded face, silver chain at the throat; rendering note: silhouette and negative space, never fully lit; wardrobe, accessories, hair, and footwear fully visible and identical in every view; standalone visual reference, not a story panel",
+        "negative_prompt": "no text, no lettering, no speech bubbles, no captions, no sound effects, no watermark, no logo, no signature, no panel borders, no cropped head, no cropped feet, no extra limbs, no inconsistent costume; no electric light; no daylight; no modern objects; no neon",
+        "file_name": "characters/the_one_full_body_prompt.md",
+        "notes": "Create before panel production. Provider hint: generic. Use the face/expression sheet as a companion reference.",
+        "state": ""
+      },
+      "face_expression": {
+        "asset_id": "char_the_one_face",
+        "asset_type": "character_face",
+        "source_id": "the_one",
+        "label": "The One face and expression reference",
+        "prompt": "DARKLISTEN_v1: Ink-wash gothic horror graphic novel, dense cross-hatching, desaturated indigo night palette cut by a single lamp-amber source, 1980s Indian horror comic influence, candlelit chiaroscuro, rice-paper grain.; linework: Brush-ink variable weight, heavy blacks in corners, fine hatching on skin and wood, broken contours on cloth.; locked palette: #0B0E14, #1B2430, #3A2E24, #B76E2E, #E3A857, #D8C9A3; visual references: 1980s Indian horror comics, ink-wash gothic illustration, rice-paper texture; face and expression reference sheet for The One (the_one); front and three-quarter head views, close-up, neutral mid-grey background; six expressions: neutral, attentive, worried, angry, afraid, relieved, with consistent facial structure; same hairstyle, hair color, eye color, skin tone, and identifying marks in every expression; canonical identity: gaunt, unnaturally tall figure wrapped in a black shroud, face hidden under a wide hood, long pale fingers, bare feet that leave no prints, a thin silver chain at the throat.; anatomy: humanoid, 2.1 m tall, thin limbs, never shown fully; character palette: #0B0E14, #5E6B73, #D8C9A3; distinctive features: hooded face, silver chain at the throat; rendering note: silhouette and negative space, never fully lit; no costume changes beyond a visible collar or shoulder; consistent with the full-body reference sheet; standalone visual reference, not a story panel",
+        "negative_prompt": "no text, no lettering, no speech bubbles, no captions, no sound effects, no watermark, no logo, no signature, no panel borders, no cropped head, no cropped feet, no extra limbs, no inconsistent costume; no electric light; no daylight; no modern objects; no neon",
+        "file_name": "characters/the_one_face_expression_prompt.md",
+        "notes": "Create before panel production. Provider hint: generic. Keep the same identity as the full-body reference.",
+        "state": ""
+      }
+    },
+    {
+      "character_id": "the_tiger",
+      "full_body": {
+        "asset_id": "char_the_tiger_full_body",
+        "asset_type": "character_full_body",
+        "source_id": "the_tiger",
+        "label": "The Tiger full-body character reference",
+        "prompt": "DARKLISTEN_v1: Ink-wash gothic horror graphic novel, dense cross-hatching, desaturated indigo night palette cut by a single lamp-amber source, 1980s Indian horror comic influence, candlelit chiaroscuro, rice-paper grain.; linework: Brush-ink variable weight, heavy blacks in corners, fine hatching on skin and wood, broken contours on cloth.; locked palette: #0B0E14, #1B2430, #3A2E24, #B76E2E, #E3A857, #D8C9A3; visual references: 1980s Indian horror comics, ink-wash gothic illustration, rice-paper texture; character reference sheet for The Tiger (the_tiger); full-body turnaround with front view, side view, three-quarter view, and back view; head-to-toe framing, no cropping, consistent proportions in every view; neutral mid-grey seamless reference-sheet background; even diffuse studio light with a subtle neutral rim; no scene lighting; canonical identity: massive Bengal tiger, burnt-orange coat with black stripes, white muzzle and chest, a notched right ear and a white patch over the left eye, long tail held low while stalking.; anatomy: quadrupedal Bengal tiger, 2.4 m nose-to-tail, 1.1 m at the shoulder, four legs; not humanoid; does not transform; character palette: #C96A1E, #12100F, #E8D9B5; distinctive features: notched right ear, white patch over left eye; rendering note: heavy ink stripes, amber eye-shine; wardrobe, accessories, hair, and footwear fully visible and identical in every view; standalone visual reference, not a story panel",
+        "negative_prompt": "no text, no lettering, no speech bubbles, no captions, no sound effects, no watermark, no logo, no signature, no panel borders, no cropped head, no cropped feet, no extra limbs, no inconsistent costume; no electric light; no daylight; no modern objects; no neon",
+        "file_name": "characters/the_tiger_full_body_prompt.md",
+        "notes": "Create before panel production. Provider hint: generic. Use the face/expression sheet as a companion reference.",
+        "state": ""
+      },
+      "face_expression": {
+        "asset_id": "char_the_tiger_face",
+        "asset_type": "character_face",
+        "source_id": "the_tiger",
+        "label": "The Tiger face and expression reference",
+        "prompt": "DARKLISTEN_v1: Ink-wash gothic horror graphic novel, dense cross-hatching, desaturated indigo night palette cut by a single lamp-amber source, 1980s Indian horror comic influence, candlelit chiaroscuro, rice-paper grain.; linework: Brush-ink variable weight, heavy blacks in corners, fine hatching on skin and wood, broken contours on cloth.; locked palette: #0B0E14, #1B2430, #3A2E24, #B76E2E, #E3A857, #D8C9A3; visual references: 1980s Indian horror comics, ink-wash gothic illustration, rice-paper texture; face and expression reference sheet for The Tiger (the_tiger); front and three-quarter head views, close-up, neutral mid-grey background; six expressions: neutral, attentive, worried, angry, afraid, relieved, with consistent facial structure; same hairstyle, hair color, eye color, skin tone, and identifying marks in every expression; canonical identity: massive Bengal tiger, burnt-orange coat with black stripes, white muzzle and chest, a notched right ear and a white patch over the left eye, long tail held low while stalking.; anatomy: quadrupedal Bengal tiger, 2.4 m nose-to-tail, 1.1 m at the shoulder, four legs; not humanoid; does not transform; character palette: #C96A1E, #12100F, #E8D9B5; distinctive features: notched right ear, white patch over left eye; rendering note: heavy ink stripes, amber eye-shine; no costume changes beyond a visible collar or shoulder; consistent with the full-body reference sheet; standalone visual reference, not a story panel",
+        "negative_prompt": "no text, no lettering, no speech bubbles, no captions, no sound effects, no watermark, no logo, no signature, no panel borders, no cropped head, no cropped feet, no extra limbs, no inconsistent costume; no electric light; no daylight; no modern objects; no neon",
+        "file_name": "characters/the_tiger_face_expression_prompt.md",
+        "notes": "Create before panel production. Provider hint: generic. Keep the same identity as the full-body reference.",
+        "state": ""
+      }
+    }
+  ],
+  "environment_references": [
+    {
+      "asset_id": "env_devika_room",
+      "asset_type": "environment",
+      "source_id": "devika_room",
+      "label": "Devika's Room environment reference",
+      "prompt": "DARKLISTEN_v1: Ink-wash gothic horror graphic novel, dense cross-hatching, desaturated indigo night palette cut by a single lamp-amber source, 1980s Indian horror comic influence, candlelit chiaroscuro, rice-paper grain.; linework: Brush-ink variable weight, heavy blacks in corners, fine hatching on skin and wood, broken contours on cloth.; locked palette: #0B0E14, #1B2430, #3A2E24, #B76E2E, #E3A857, #D8C9A3; visual references: 1980s Indian horror comics, ink-wash gothic illustration, rice-paper texture; environment reference sheet for Devika's Room (devika_room); wide establishing view plus a small top-down floor-plan inset; empty of characters and story action; canonical environment: single-room wooden house at night, mud-plaster walls, low beam ceiling, warped floorboards, sparse furniture, deep ink shadows.; locked layout: North wall: shuttered window with cold moonlight behind it. Center: scarred wooden table. Oil lamp on the north edge of the table. Manuscript open at the center of the table. Low stool west of the table. Door on the south wall. Floorboards run north to south.; fixed light sources: brass oil lamp on the north edge of the table (warm, only practical); cold moonlight through the north window when shutters open; key objects: north window, wooden table, oil lamp, manuscript, stool, south door, floorboards; consistent architecture, materials, and object positions; neutral reference presentation, not a dramatic story panel",
+      "negative_prompt": "no text, no lettering, no speech bubbles, no captions, no sound effects, no watermark, no logo, no signature, no panel borders, no cropped head, no cropped feet, no extra limbs, no inconsistent costume; no electric light; no daylight; no modern objects; no neon",
+      "file_name": "environments/devika_room_reference_prompt.md",
+      "notes": "Create before panel production. Provider hint: generic. Use this to preserve room geometry across panels.",
+      "state": ""
+    }
+  ],
+  "prop_references": [
+    {
+      "asset_id": "prop_oil_lamp",
+      "asset_type": "prop",
+      "source_id": "oil_lamp",
+      "label": "Oil Lamp prop reference",
+      "prompt": "DARKLISTEN_v1: Ink-wash gothic horror graphic novel, dense cross-hatching, desaturated indigo night palette cut by a single lamp-amber source, 1980s Indian horror comic influence, candlelit chiaroscuro, rice-paper grain.; linework: Brush-ink variable weight, heavy blacks in corners, fine hatching on skin and wood, broken contours on cloth.; locked palette: #0B0E14, #1B2430, #3A2E24, #B76E2E, #E3A857, #D8C9A3; visual references: 1980s Indian horror comics, ink-wash gothic illustration, rice-paper texture; prop reference sheet for Oil Lamp (oil_lamp); orthographic front, side, and top views on a neutral mid-grey background; isolated object with no hand or character unless the prop is worn; canonical prop: brass oil lamp with a soot-darkened glass chimney; named states: lit: wick burning steadily, warm amber pool on the table; guttering: flame low and leaning, shadows swaying; out: smoking wick, no flame; consistent scale, materials, texture, colors, and orientation; standalone visual reference, not a story panel",
+      "negative_prompt": "no text, no lettering, no speech bubbles, no captions, no sound effects, no watermark, no logo, no signature, no panel borders, no cropped head, no cropped feet, no extra limbs, no inconsistent costume; no electric light; no daylight; no modern objects; no neon",
+      "file_name": "props/oil_lamp_reference_prompt.md",
+      "notes": "Create before panel production. Provider hint: generic. Use the relevant named state for each panel.",
+      "state": ""
+    },
+    {
+      "asset_id": "prop_manuscript",
+      "asset_type": "prop",
+      "source_id": "manuscript",
+      "label": "Manuscript prop reference",
+      "prompt": "DARKLISTEN_v1: Ink-wash gothic horror graphic novel, dense cross-hatching, desaturated indigo night palette cut by a single lamp-amber source, 1980s Indian horror comic influence, candlelit chiaroscuro, rice-paper grain.; linework: Brush-ink variable weight, heavy blacks in corners, fine hatching on skin and wood, broken contours on cloth.; locked palette: #0B0E14, #1B2430, #3A2E24, #B76E2E, #E3A857, #D8C9A3; visual references: 1980s Indian horror comics, ink-wash gothic illustration, rice-paper texture; prop reference sheet for Manuscript (manuscript); orthographic front, side, and top views on a neutral mid-grey background; isolated object with no hand or character unless the prop is worn; canonical prop: handwritten manuscript on yellowed paper, cramped Devika's script, loose ribbon marker; named states: open: open flat on the table; clutched: pressed to Devika's chest; closed: closed with the ribbon tied; consistent scale, materials, texture, colors, and orientation; standalone visual reference, not a story panel",
+      "negative_prompt": "no text, no lettering, no speech bubbles, no captions, no sound effects, no watermark, no logo, no signature, no panel borders, no cropped head, no cropped feet, no extra limbs, no inconsistent costume; no electric light; no daylight; no modern objects; no neon",
+      "file_name": "props/manuscript_reference_prompt.md",
+      "notes": "Create before panel production. Provider hint: generic. Use the relevant named state for each panel.",
+      "state": ""
+    }
+  ],
+  "reference_manifest": {
+    "assets": [
+      {
+        "asset_id": "char_devika_full_body",
+        "asset_type": "character_full_body",
+        "source_id": "devika",
+        "label": "Devika full-body character reference",
+        "prompt": "DARKLISTEN_v1: Ink-wash gothic horror graphic novel, dense cross-hatching, desaturated indigo night palette cut by a single lamp-amber source, 1980s Indian horror comic influence, candlelit chiaroscuro, rice-paper grain.; linework: Brush-ink variable weight, heavy blacks in corners, fine hatching on skin and wood, broken contours on cloth.; locked palette: #0B0E14, #1B2430, #3A2E24, #B76E2E, #E3A857, #D8C9A3; visual references: 1980s Indian horror comics, ink-wash gothic illustration, rice-paper texture; character reference sheet for Devika (devika); full-body turnaround with front view, side view, three-quarter view, and back view; head-to-toe framing, no cropping, consistent proportions in every view; neutral mid-grey seamless reference-sheet background; even diffuse studio light with a subtle neutral rim; no scene lighting; canonical identity: 32-year-old Indian woman, 165 cm, slim, long black hair tied in a low braid, oval face, tired dark eyes, small burn scar on the left wrist, wearing a faded indigo cotton sari with a rust-red border, a grey wool shawl, no jewellery except a moon-phase pendant.; anatomy: human woman, 165 cm, realistic proportions, two arms and two legs; character palette: #1B2430, #3A2E24, #B76E2E, #D8C9A3; distinctive features: small burn scar on the left wrist, moon-phase pendant, low black braid; rendering note: ink-wash hatching on skin, warm lamp rim light; wardrobe, accessories, hair, and footwear fully visible and identical in every view; standalone visual reference, not a story panel",
+        "negative_prompt": "no text, no lettering, no speech bubbles, no captions, no sound effects, no watermark, no logo, no signature, no panel borders, no cropped head, no cropped feet, no extra limbs, no inconsistent costume; no electric light; no daylight; no modern objects; no neon",
+        "file_name": "characters/devika_full_body_prompt.md",
+        "notes": "Create before panel production. Provider hint: generic. Use the face/expression sheet as a companion reference.",
+        "state": ""
+      },
+      {
+        "asset_id": "char_devika_face",
+        "asset_type": "character_face",
+        "source_id": "devika",
+        "label": "Devika face and expression reference",
+        "prompt": "DARKLISTEN_v1: Ink-wash gothic horror graphic novel, dense cross-hatching, desaturated indigo night palette cut by a single lamp-amber source, 1980s Indian horror comic influence, candlelit chiaroscuro, rice-paper grain.; linework: Brush-ink variable weight, heavy blacks in corners, fine hatching on skin and wood, broken contours on cloth.; locked palette: #0B0E14, #1B2430, #3A2E24, #B76E2E, #E3A857, #D8C9A3; visual references: 1980s Indian horror comics, ink-wash gothic illustration, rice-paper texture; face and expression reference sheet for Devika (devika); front and three-quarter head views, close-up, neutral mid-grey background; six expressions: neutral, attentive, worried, angry, afraid, relieved, with consistent facial structure; same hairstyle, hair color, eye color, skin tone, and identifying marks in every expression; canonical identity: 32-year-old Indian woman, 165 cm, slim, long black hair tied in a low braid, oval face, tired dark eyes, small burn scar on the left wrist, wearing a faded indigo cotton sari with a rust-red border, a grey wool shawl, no jewellery except a moon-phase pendant.; anatomy: human woman, 165 cm, realistic proportions, two arms and two legs; character palette: #1B2430, #3A2E24, #B76E2E, #D8C9A3; distinctive features: small burn scar on the left wrist, moon-phase pendant, low black braid; rendering note: ink-wash hatching on skin, warm lamp rim light; no costume changes beyond a visible collar or shoulder; consistent with the full-body reference sheet; standalone visual reference, not a story panel",
+        "negative_prompt": "no text, no lettering, no speech bubbles, no captions, no sound effects, no watermark, no logo, no signature, no panel borders, no cropped head, no cropped feet, no extra limbs, no inconsistent costume; no electric light; no daylight; no modern objects; no neon",
+        "file_name": "characters/devika_face_expression_prompt.md",
+        "notes": "Create before panel production. Provider hint: generic. Keep the same identity as the full-body reference.",
+        "state": ""
+      },
+      {
+        "asset_id": "char_the_one_full_body",
+        "asset_type": "character_full_body",
+        "source_id": "the_one",
+        "label": "The One full-body character reference",
+        "prompt": "DARKLISTEN_v1: Ink-wash gothic horror graphic novel, dense cross-hatching, desaturated indigo night palette cut by a single lamp-amber source, 1980s Indian horror comic influence, candlelit chiaroscuro, rice-paper grain.; linework: Brush-ink variable weight, heavy blacks in corners, fine hatching on skin and wood, broken contours on cloth.; locked palette: #0B0E14, #1B2430, #3A2E24, #B76E2E, #E3A857, #D8C9A3; visual references: 1980s Indian horror comics, ink-wash gothic illustration, rice-paper texture; character reference sheet for The One (the_one); full-body turnaround with front view, side view, three-quarter view, and back view; head-to-toe framing, no cropping, consistent proportions in every view; neutral mid-grey seamless reference-sheet background; even diffuse studio light with a subtle neutral rim; no scene lighting; canonical identity: gaunt, unnaturally tall figure wrapped in a black shroud, face hidden under a wide hood, long pale fingers, bare feet that leave no prints, a thin silver chain at the throat.; anatomy: humanoid, 2.1 m tall, thin limbs, never shown fully; character palette: #0B0E14, #5E6B73, #D8C9A3; distinctive features: hooded face, silver chain at the throat; rendering note: silhouette and negative space, never fully lit; wardrobe, accessories, hair, and footwear fully visible and identical in every view; standalone visual reference, not a story panel",
+        "negative_prompt": "no text, no lettering, no speech bubbles, no captions, no sound effects, no watermark, no logo, no signature, no panel borders, no cropped head, no cropped feet, no extra limbs, no inconsistent costume; no electric light; no daylight; no modern objects; no neon",
+        "file_name": "characters/the_one_full_body_prompt.md",
+        "notes": "Create before panel production. Provider hint: generic. Use the face/expression sheet as a companion reference.",
+        "state": ""
+      },
+      {
+        "asset_id": "char_the_one_face",
+        "asset_type": "character_face",
+        "source_id": "the_one",
+        "label": "The One face and expression reference",
+        "prompt": "DARKLISTEN_v1: Ink-wash gothic horror graphic novel, dense cross-hatching, desaturated indigo night palette cut by a single lamp-amber source, 1980s Indian horror comic influence, candlelit chiaroscuro, rice-paper grain.; linework: Brush-ink variable weight, heavy blacks in corners, fine hatching on skin and wood, broken contours on cloth.; locked palette: #0B0E14, #1B2430, #3A2E24, #B76E2E, #E3A857, #D8C9A3; visual references: 1980s Indian horror comics, ink-wash gothic illustration, rice-paper texture; face and expression reference sheet for The One (the_one); front and three-quarter head views, close-up, neutral mid-grey background; six expressions: neutral, attentive, worried, angry, afraid, relieved, with consistent facial structure; same hairstyle, hair color, eye color, skin tone, and identifying marks in every expression; canonical identity: gaunt, unnaturally tall figure wrapped in a black shroud, face hidden under a wide hood, long pale fingers, bare feet that leave no prints, a thin silver chain at the throat.; anatomy: humanoid, 2.1 m tall, thin limbs, never shown fully; character palette: #0B0E14, #5E6B73, #D8C9A3; distinctive features: hooded face, silver chain at the throat; rendering note: silhouette and negative space, never fully lit; no costume changes beyond a visible collar or shoulder; consistent with the full-body reference sheet; standalone visual reference, not a story panel",
+        "negative_prompt": "no text, no lettering, no speech bubbles, no captions, no sound effects, no watermark, no logo, no signature, no panel borders, no cropped head, no cropped feet, no extra limbs, no inconsistent costume; no electric light; no daylight; no modern objects; no neon",
+        "file_name": "characters/the_one_face_expression_prompt.md",
+        "notes": "Create before panel production. Provider hint: generic. Keep the same identity as the full-body reference.",
+        "state": ""
+      },
+      {
+        "asset_id": "char_the_tiger_full_body",
+        "asset_type": "character_full_body",
+        "source_id": "the_tiger",
+        "label": "The Tiger full-body character reference",
+        "prompt": "DARKLISTEN_v1: Ink-wash gothic horror graphic novel, dense cross-hatching, desaturated indigo night palette cut by a single lamp-amber source, 1980s Indian horror comic influence, candlelit chiaroscuro, rice-paper grain.; linework: Brush-ink variable weight, heavy blacks in corners, fine hatching on skin and wood, broken contours on cloth.; locked palette: #0B0E14, #1B2430, #3A2E24, #B76E2E, #E3A857, #D8C9A3; visual references: 1980s Indian horror comics, ink-wash gothic illustration, rice-paper texture; character reference sheet for The Tiger (the_tiger); full-body turnaround with front view, side view, three-quarter view, and back view; head-to-toe framing, no cropping, consistent proportions in every view; neutral mid-grey seamless reference-sheet background; even diffuse studio light with a subtle neutral rim; no scene lighting; canonical identity: massive Bengal tiger, burnt-orange coat with black stripes, white muzzle and chest, a notched right ear and a white patch over the left eye, long tail held low while stalking.; anatomy: quadrupedal Bengal tiger, 2.4 m nose-to-tail, 1.1 m at the shoulder, four legs; not humanoid; does not transform; character palette: #C96A1E, #12100F, #E8D9B5; distinctive features: notched right ear, white patch over left eye; rendering note: heavy ink stripes, amber eye-shine; wardrobe, accessories, hair, and footwear fully visible and identical in every view; standalone visual reference, not a story panel",
+        "negative_prompt": "no text, no lettering, no speech bubbles, no captions, no sound effects, no watermark, no logo, no signature, no panel borders, no cropped head, no cropped feet, no extra limbs, no inconsistent costume; no electric light; no daylight; no modern objects; no neon",
+        "file_name": "characters/the_tiger_full_body_prompt.md",
+        "notes": "Create before panel production. Provider hint: generic. Use the face/expression sheet as a companion reference.",
+        "state": ""
+      },
+      {
+        "asset_id": "char_the_tiger_face",
+        "asset_type": "character_face",
+        "source_id": "the_tiger",
+        "label": "The Tiger face and expression reference",
+        "prompt": "DARKLISTEN_v1: Ink-wash gothic horror graphic novel, dense cross-hatching, desaturated indigo night palette cut by a single lamp-amber source, 1980s Indian horror comic influence, candlelit chiaroscuro, rice-paper grain.; linework: Brush-ink variable weight, heavy blacks in corners, fine hatching on skin and wood, broken contours on cloth.; locked palette: #0B0E14, #1B2430, #3A2E24, #B76E2E, #E3A857, #D8C9A3; visual references: 1980s Indian horror comics, ink-wash gothic illustration, rice-paper texture; face and expression reference sheet for The Tiger (the_tiger); front and three-quarter head views, close-up, neutral mid-grey background; six expressions: neutral, attentive, worried, angry, afraid, relieved, with consistent facial structure; same hairstyle, hair color, eye color, skin tone, and identifying marks in every expression; canonical identity: massive Bengal tiger, burnt-orange coat with black stripes, white muzzle and chest, a notched right ear and a white patch over the left eye, long tail held low while stalking.; anatomy: quadrupedal Bengal tiger, 2.4 m nose-to-tail, 1.1 m at the shoulder, four legs; not humanoid; does not transform; character palette: #C96A1E, #12100F, #E8D9B5; distinctive features: notched right ear, white patch over left eye; rendering note: heavy ink stripes, amber eye-shine; no costume changes beyond a visible collar or shoulder; consistent with the full-body reference sheet; standalone visual reference, not a story panel",
+        "negative_prompt": "no text, no lettering, no speech bubbles, no captions, no sound effects, no watermark, no logo, no signature, no panel borders, no cropped head, no cropped feet, no extra limbs, no inconsistent costume; no electric light; no daylight; no modern objects; no neon",
+        "file_name": "characters/the_tiger_face_expression_prompt.md",
+        "notes": "Create before panel production. Provider hint: generic. Keep the same identity as the full-body reference.",
+        "state": ""
+      },
+      {
+        "asset_id": "env_devika_room",
+        "asset_type": "environment",
+        "source_id": "devika_room",
+        "label": "Devika's Room environment reference",
+        "prompt": "DARKLISTEN_v1: Ink-wash gothic horror graphic novel, dense cross-hatching, desaturated indigo night palette cut by a single lamp-amber source, 1980s Indian horror comic influence, candlelit chiaroscuro, rice-paper grain.; linework: Brush-ink variable weight, heavy blacks in corners, fine hatching on skin and wood, broken contours on cloth.; locked palette: #0B0E14, #1B2430, #3A2E24, #B76E2E, #E3A857, #D8C9A3; visual references: 1980s Indian horror comics, ink-wash gothic illustration, rice-paper texture; environment reference sheet for Devika's Room (devika_room); wide establishing view plus a small top-down floor-plan inset; empty of characters and story action; canonical environment: single-room wooden house at night, mud-plaster walls, low beam ceiling, warped floorboards, sparse furniture, deep ink shadows.; locked layout: North wall: shuttered window with cold moonlight behind it. Center: scarred wooden table. Oil lamp on the north edge of the table. Manuscript open at the center of the table. Low stool west of the table. Door on the south wall. Floorboards run north to south.; fixed light sources: brass oil lamp on the north edge of the table (warm, only practical); cold moonlight through the north window when shutters open; key objects: north window, wooden table, oil lamp, manuscript, stool, south door, floorboards; consistent architecture, materials, and object positions; neutral reference presentation, not a dramatic story panel",
+        "negative_prompt": "no text, no lettering, no speech bubbles, no captions, no sound effects, no watermark, no logo, no signature, no panel borders, no cropped head, no cropped feet, no extra limbs, no inconsistent costume; no electric light; no daylight; no modern objects; no neon",
+        "file_name": "environments/devika_room_reference_prompt.md",
+        "notes": "Create before panel production. Provider hint: generic. Use this to preserve room geometry across panels.",
+        "state": ""
+      },
+      {
+        "asset_id": "prop_oil_lamp",
+        "asset_type": "prop",
+        "source_id": "oil_lamp",
+        "label": "Oil Lamp prop reference",
+        "prompt": "DARKLISTEN_v1: Ink-wash gothic horror graphic novel, dense cross-hatching, desaturated indigo night palette cut by a single lamp-amber source, 1980s Indian horror comic influence, candlelit chiaroscuro, rice-paper grain.; linework: Brush-ink variable weight, heavy blacks in corners, fine hatching on skin and wood, broken contours on cloth.; locked palette: #0B0E14, #1B2430, #3A2E24, #B76E2E, #E3A857, #D8C9A3; visual references: 1980s Indian horror comics, ink-wash gothic illustration, rice-paper texture; prop reference sheet for Oil Lamp (oil_lamp); orthographic front, side, and top views on a neutral mid-grey background; isolated object with no hand or character unless the prop is worn; canonical prop: brass oil lamp with a soot-darkened glass chimney; named states: lit: wick burning steadily, warm amber pool on the table; guttering: flame low and leaning, shadows swaying; out: smoking wick, no flame; consistent scale, materials, texture, colors, and orientation; standalone visual reference, not a story panel",
+        "negative_prompt": "no text, no lettering, no speech bubbles, no captions, no sound effects, no watermark, no logo, no signature, no panel borders, no cropped head, no cropped feet, no extra limbs, no inconsistent costume; no electric light; no daylight; no modern objects; no neon",
+        "file_name": "props/oil_lamp_reference_prompt.md",
+        "notes": "Create before panel production. Provider hint: generic. Use the relevant named state for each panel.",
+        "state": ""
+      },
+      {
+        "asset_id": "prop_manuscript",
+        "asset_type": "prop",
+        "source_id": "manuscript",
+        "label": "Manuscript prop reference",
+        "prompt": "DARKLISTEN_v1: Ink-wash gothic horror graphic novel, dense cross-hatching, desaturated indigo night palette cut by a single lamp-amber source, 1980s Indian horror comic influence, candlelit chiaroscuro, rice-paper grain.; linework: Brush-ink variable weight, heavy blacks in corners, fine hatching on skin and wood, broken contours on cloth.; locked palette: #0B0E14, #1B2430, #3A2E24, #B76E2E, #E3A857, #D8C9A3; visual references: 1980s Indian horror comics, ink-wash gothic illustration, rice-paper texture; prop reference sheet for Manuscript (manuscript); orthographic front, side, and top views on a neutral mid-grey background; isolated object with no hand or character unless the prop is worn; canonical prop: handwritten manuscript on yellowed paper, cramped Devika's script, loose ribbon marker; named states: open: open flat on the table; clutched: pressed to Devika's chest; closed: closed with the ribbon tied; consistent scale, materials, texture, colors, and orientation; standalone visual reference, not a story panel",
+        "negative_prompt": "no text, no lettering, no speech bubbles, no captions, no sound effects, no watermark, no logo, no signature, no panel borders, no cropped head, no cropped feet, no extra limbs, no inconsistent costume; no electric light; no daylight; no modern objects; no neon",
+        "file_name": "props/manuscript_reference_prompt.md",
+        "notes": "Create before panel production. Provider hint: generic. Use the relevant named state for each panel.",
+        "state": ""
+      }
+    ],
+    "panel_requirements": {
+      "1": [
+        "char_devika_full_body",
+        "char_devika_face",
+        "env_devika_room",
+        "prop_oil_lamp",
+        "prop_manuscript"
+      ],
+      "2": [
+        "char_devika_full_body",
+        "char_devika_face",
+        "prop_manuscript",
+        "prop_oil_lamp"
+      ],
+      "3": [
+        "char_devika_full_body",
+        "char_devika_face",
+        "env_devika_room",
+        "prop_manuscript",
+        "prop_oil_lamp"
+      ],
+      "4": [
+        "char_devika_full_body",
+        "char_the_tiger_full_body",
+        "char_devika_face",
+        "char_the_tiger_face",
+        "env_devika_room",
+        "prop_oil_lamp"
+      ],
+      "5": [
+        "char_devika_full_body",
+        "char_the_tiger_full_body",
+        "char_devika_face",
+        "char_the_tiger_face",
+        "env_devika_room",
+        "prop_manuscript",
+        "prop_oil_lamp"
+      ]
+    },
+    "notes": "Create the character, environment, and prop references before generating panel artwork. Supply the listed references with each panel prompt."
+  },
+  "qa_report": {
+    "findings": [
+      {
+        "issue_id": "QA-001",
+        "category": "missing_environment",
+        "severity": "minor",
+        "panel_number": 2,
+        "description": "Panel 2 does not reference the only defined environment.",
+        "why_it_matters": "",
+        "recommended_correction": "Reference the canonical environment ID.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-002",
+        "category": "palette_drift",
+        "severity": "suggestion",
+        "panel_number": null,
+        "description": "Character 'The One' uses colors outside the locked Art Bible palette: #5E6B73.",
+        "why_it_matters": "Additional character colors can break the global palette unless they are explicitly approved as identity accents.",
+        "recommended_correction": "Approve these as intentional character accents or map them to Art Bible swatches.",
+        "human_approval_required": true,
+        "auto_fixed": false
+      },
+      {
+        "issue_id": "QA-003",
+        "category": "unused_character",
+        "severity": "info",
+        "panel_number": null,
+        "description": "Character 'The One' (the_one) is defined but never appears visually in any panel.",
+        "why_it_matters": "This may be intentional foreshadowing; confirm it is not a missing visual reference.",
+        "recommended_correction": "Keep as intentional foreshadowing, or add a panel reference if the character must be seen.",
+        "human_approval_required": true,
+        "auto_fixed": false
+      },
+      {
+        "issue_id": "QA-004",
+        "category": "palette_drift",
+        "severity": "suggestion",
+        "panel_number": null,
+        "description": "Character 'The Tiger' uses colors outside the locked Art Bible palette: #C96A1E, #12100F, #E8D9B5.",
+        "why_it_matters": "Additional character colors can break the global palette unless they are explicitly approved as identity accents.",
+        "recommended_correction": "Approve these as intentional character accents or map them to Art Bible swatches.",
+        "human_approval_required": true,
+        "auto_fixed": false
+      },
+      {
+        "issue_id": "QA-005",
+        "category": "offpanel_character_mention",
+        "severity": "info",
+        "panel_number": 5,
+        "description": "Panel 5 mentions 'The One' in lettering but does not depict them.",
+        "why_it_matters": "Off-panel voices and foreshadowing are valid, but should be confirmed by the writer.",
+        "recommended_correction": "Confirm the off-panel mention is intentional.",
+        "human_approval_required": false,
+        "auto_fixed": false
+      },
+      {
+        "issue_id": "QA-006",
+        "category": "competing_visual_elements",
+        "severity": "major",
+        "panel_number": 5,
+        "description": "Panel 5 has 5 secondary details (limit 3).",
+        "why_it_matters": "Too many competing actions split attention and obscure the story beat.",
+        "recommended_correction": "Pick one dominant visual idea and move the remaining details to other panels or background texture.",
+        "human_approval_required": true,
+        "auto_fixed": false
+      },
+      {
+        "issue_id": "QA-007",
+        "category": "missing_transition",
+        "severity": "minor",
+        "panel_number": 3,
+        "description": "Panel 3 has no transition from the previous panel.",
+        "why_it_matters": "Unexplained cuts make movement and time feel impossible.",
+        "recommended_correction": "Describe the camera, character, or time transition.",
+        "human_approval_required": false,
+        "auto_fixed": false
+      },
+      {
+        "issue_id": "QA-008",
+        "category": "unexplained_prop_state_change",
+        "severity": "minor",
+        "panel_number": 3,
+        "description": "Prop 'oil_lamp' changes from 'lit' to 'guttering' without a transition.",
+        "why_it_matters": "",
+        "recommended_correction": "Show or state the action that changes the prop.",
+        "human_approval_required": false,
+        "auto_fixed": false
+      },
+      {
+        "issue_id": "QA-009",
+        "category": "unexplained_prop_state_change",
+        "severity": "minor",
+        "panel_number": 3,
+        "description": "Prop 'manuscript' changes from 'open' to 'clutched' without a transition.",
+        "why_it_matters": "",
+        "recommended_correction": "Show or state the action that changes the prop.",
+        "human_approval_required": false,
+        "auto_fixed": false
+      },
+      {
+        "issue_id": "QA-010",
+        "category": "prompt_lettering",
+        "severity": "critical",
+        "panel_number": 1,
+        "description": "Panel 1 prompt contains lettering or dialogue instructions.",
+        "why_it_matters": "Image models render distorted text and conflict with the separate lettering stage.",
+        "recommended_correction": "Remove bubbles, captions, SFX, and text; keep lettering in the canonical script only.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-011",
+        "category": "prompt_duplication",
+        "severity": "minor",
+        "panel_number": 1,
+        "description": "Panel 1 prompt repeats clauses or the Art Bible.",
+        "why_it_matters": "Repetition wastes tokens and can amplify conflicting details.",
+        "recommended_correction": "Assemble the prompt from canonical references once per panel.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-012",
+        "category": "prompt_missing_character",
+        "severity": "major",
+        "panel_number": 1,
+        "description": "Panel 1 prompt omits locked visual tokens for 'Devika'.",
+        "why_it_matters": "Unlocked characters drift between panels.",
+        "recommended_correction": "Include the canonical visual_tokens for every visible character.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-013",
+        "category": "prompt_spatial_continuity",
+        "severity": "minor",
+        "panel_number": 1,
+        "description": "Panel 1 prompt does not identify the locked environment 'Devika's Room'.",
+        "why_it_matters": "Without a location anchor the model invents new geometry.",
+        "recommended_correction": "Include the environment visual tokens and layout.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-014",
+        "category": "prompt_palette",
+        "severity": "minor",
+        "panel_number": 1,
+        "description": "Panel 1 prompt contains none of the locked Art Bible palette values.",
+        "why_it_matters": "Color drifts from the art bible between panels.",
+        "recommended_correction": "Include at least the key palette anchors.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-015",
+        "category": "prompt_lettering",
+        "severity": "critical",
+        "panel_number": 2,
+        "description": "Panel 2 prompt contains lettering or dialogue instructions.",
+        "why_it_matters": "Image models render distorted text and conflict with the separate lettering stage.",
+        "recommended_correction": "Remove bubbles, captions, SFX, and text; keep lettering in the canonical script only.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-016",
+        "category": "prompt_duplication",
+        "severity": "minor",
+        "panel_number": 2,
+        "description": "Panel 2 prompt repeats clauses or the Art Bible.",
+        "why_it_matters": "Repetition wastes tokens and can amplify conflicting details.",
+        "recommended_correction": "Assemble the prompt from canonical references once per panel.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-017",
+        "category": "prompt_missing_character",
+        "severity": "major",
+        "panel_number": 2,
+        "description": "Panel 2 prompt omits locked visual tokens for 'Devika'.",
+        "why_it_matters": "Unlocked characters drift between panels.",
+        "recommended_correction": "Include the canonical visual_tokens for every visible character.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-018",
+        "category": "prompt_palette",
+        "severity": "minor",
+        "panel_number": 2,
+        "description": "Panel 2 prompt contains none of the locked Art Bible palette values.",
+        "why_it_matters": "Color drifts from the art bible between panels.",
+        "recommended_correction": "Include at least the key palette anchors.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-019",
+        "category": "prompt_lettering",
+        "severity": "critical",
+        "panel_number": 3,
+        "description": "Panel 3 prompt contains lettering or dialogue instructions.",
+        "why_it_matters": "Image models render distorted text and conflict with the separate lettering stage.",
+        "recommended_correction": "Remove bubbles, captions, SFX, and text; keep lettering in the canonical script only.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-020",
+        "category": "prompt_duplication",
+        "severity": "minor",
+        "panel_number": 3,
+        "description": "Panel 3 prompt repeats clauses or the Art Bible.",
+        "why_it_matters": "Repetition wastes tokens and can amplify conflicting details.",
+        "recommended_correction": "Assemble the prompt from canonical references once per panel.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-021",
+        "category": "prompt_missing_character",
+        "severity": "major",
+        "panel_number": 3,
+        "description": "Panel 3 prompt omits locked visual tokens for 'Devika'.",
+        "why_it_matters": "Unlocked characters drift between panels.",
+        "recommended_correction": "Include the canonical visual_tokens for every visible character.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-022",
+        "category": "prompt_spatial_continuity",
+        "severity": "minor",
+        "panel_number": 3,
+        "description": "Panel 3 prompt does not identify the locked environment 'Devika's Room'.",
+        "why_it_matters": "Without a location anchor the model invents new geometry.",
+        "recommended_correction": "Include the environment visual tokens and layout.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-023",
+        "category": "prompt_palette",
+        "severity": "minor",
+        "panel_number": 3,
+        "description": "Panel 3 prompt contains none of the locked Art Bible palette values.",
+        "why_it_matters": "Color drifts from the art bible between panels.",
+        "recommended_correction": "Include at least the key palette anchors.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-024",
+        "category": "contradictory_lighting",
+        "severity": "major",
+        "panel_number": 3,
+        "description": "Panel 3 prompt asks for contradictory lighting: 'daylight' vs 'night', 'noon' vs 'midnight'.",
+        "why_it_matters": "Contradictory lighting produces incoherent renders.",
+        "recommended_correction": "Keep one lighting state per panel.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-025",
+        "category": "prompt_lettering",
+        "severity": "critical",
+        "panel_number": 4,
+        "description": "Panel 4 prompt contains lettering or dialogue instructions.",
+        "why_it_matters": "Image models render distorted text and conflict with the separate lettering stage.",
+        "recommended_correction": "Remove bubbles, captions, SFX, and text; keep lettering in the canonical script only.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-026",
+        "category": "prompt_duplication",
+        "severity": "minor",
+        "panel_number": 4,
+        "description": "Panel 4 prompt repeats clauses or the Art Bible.",
+        "why_it_matters": "Repetition wastes tokens and can amplify conflicting details.",
+        "recommended_correction": "Assemble the prompt from canonical references once per panel.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-027",
+        "category": "prompt_missing_character",
+        "severity": "major",
+        "panel_number": 4,
+        "description": "Panel 4 prompt omits locked visual tokens for 'Devika'.",
+        "why_it_matters": "Unlocked characters drift between panels.",
+        "recommended_correction": "Include the canonical visual_tokens for every visible character.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-028",
+        "category": "prompt_missing_character",
+        "severity": "major",
+        "panel_number": 4,
+        "description": "Panel 4 prompt omits locked visual tokens for 'The Tiger'.",
+        "why_it_matters": "Unlocked characters drift between panels.",
+        "recommended_correction": "Include the canonical visual_tokens for every visible character.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-029",
+        "category": "prompt_spatial_continuity",
+        "severity": "minor",
+        "panel_number": 4,
+        "description": "Panel 4 prompt does not identify the locked environment 'Devika's Room'.",
+        "why_it_matters": "Without a location anchor the model invents new geometry.",
+        "recommended_correction": "Include the environment visual tokens and layout.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-030",
+        "category": "prompt_palette",
+        "severity": "minor",
+        "panel_number": 4,
+        "description": "Panel 4 prompt contains none of the locked Art Bible palette values.",
+        "why_it_matters": "Color drifts from the art bible between panels.",
+        "recommended_correction": "Include at least the key palette anchors.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-031",
+        "category": "prompt_lettering",
+        "severity": "critical",
+        "panel_number": 5,
+        "description": "Panel 5 prompt contains lettering or dialogue instructions.",
+        "why_it_matters": "Image models render distorted text and conflict with the separate lettering stage.",
+        "recommended_correction": "Remove bubbles, captions, SFX, and text; keep lettering in the canonical script only.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-032",
+        "category": "prompt_duplication",
+        "severity": "minor",
+        "panel_number": 5,
+        "description": "Panel 5 prompt repeats clauses or the Art Bible.",
+        "why_it_matters": "Repetition wastes tokens and can amplify conflicting details.",
+        "recommended_correction": "Assemble the prompt from canonical references once per panel.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-033",
+        "category": "prompt_missing_character",
+        "severity": "major",
+        "panel_number": 5,
+        "description": "Panel 5 prompt omits locked visual tokens for 'Devika'.",
+        "why_it_matters": "Unlocked characters drift between panels.",
+        "recommended_correction": "Include the canonical visual_tokens for every visible character.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-034",
+        "category": "prompt_missing_character",
+        "severity": "major",
+        "panel_number": 5,
+        "description": "Panel 5 prompt omits locked visual tokens for 'The Tiger'.",
+        "why_it_matters": "Unlocked characters drift between panels.",
+        "recommended_correction": "Include the canonical visual_tokens for every visible character.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-035",
+        "category": "prompt_spatial_continuity",
+        "severity": "minor",
+        "panel_number": 5,
+        "description": "Panel 5 prompt does not identify the locked environment 'Devika's Room'.",
+        "why_it_matters": "Without a location anchor the model invents new geometry.",
+        "recommended_correction": "Include the environment visual tokens and layout.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-036",
+        "category": "prompt_palette",
+        "severity": "minor",
+        "panel_number": 5,
+        "description": "Panel 5 prompt contains none of the locked Art Bible palette values.",
+        "why_it_matters": "Color drifts from the art bible between panels.",
+        "recommended_correction": "Include at least the key palette anchors.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      },
+      {
+        "issue_id": "QA-037",
+        "category": "prompt_spatial_continuity",
+        "severity": "minor",
+        "panel_number": 2,
+        "description": "Panel 2 prompt does not identify the locked environment 'Devika's Room'.",
+        "why_it_matters": "Without a location anchor the model invents new geometry.",
+        "recommended_correction": "Include the environment visual tokens and layout.",
+        "human_approval_required": false,
+        "auto_fixed": true
+      }
+    ],
+    "page_level_summary": "37 finding(s): 5 critical, 9 major, 19 minor, 2 info, 2 suggestion; 29 auto-fixed.",
+    "checks_run": 37
+  },
+  "page_assembly": {
+    "page_count": 1,
+    "panel_order": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "panel_borders": "1.5 pt black panel borders",
+    "gutters": "consistent 6 mm gutters",
+    "lettering_instructions": [
+      "Dialogue: hand-lettered serif, black ink, white balloons.",
+      "Captions: rectangular parchment cartouche, top-left.",
+      "SFX: brush-drawn onomatopoeia integrated into the ink wash.",
+      "Panel 1 (Wide 16:9 establishing banner): place 1 dialogue balloon(s), 1 caption(s), 1 SFX.",
+      "Panel 2 (Tall vertical 2:3): place 1 dialogue balloon(s), 1 SFX.",
+      "Panel 3 (Wide 3:2): place 1 dialogue balloon(s), 1 SFX.",
+      "Panel 4 (Tall vertical 2:3): place 1 dialogue balloon(s), 1 SFX.",
+      "Panel 5 (Full-page 21:9 cinematic banner): place 1 dialogue balloon(s), 1 caption(s), 2 SFX."
+    ],
+    "provider_lettering_supported": false
+  }
+}

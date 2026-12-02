@@ -1,0 +1,18 @@
+# Silver Chalice reference
+
+- **Asset ID:** `REF-PRP-03`
+- **Type:** `prop`
+- **Source ID:** `PRP-03`
+- **Suggested file:** `ref_prp03_chalice.png`
+
+## Prompt
+
+[STYLE-GOTHIC-EU-01] [PRP-03] silver chalice 18cm, 11cm bowl, six lobes, empty cartouches, black glass knop, 9cm foot, VERDIGRIS engraving, states: EMPTY, PRESENTED left hand chest, FILLED P15 still, FRACTURED 3 cracks, SHATTERED 9 shards locked arrangement, RELEASED CORRUPTGOLD light
+
+## Negative Prompt
+
+lettered cartouches, gold, gemstones, stem not black glass
+
+## Notes
+
+Shard arrangement locked: bowl rim 3 arcs facing camera, stem 2 pieces north.

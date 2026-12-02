@@ -1,0 +1,18 @@
+# Wraith full body reference
+
+- **Asset ID:** `REF-CH-03-FB`
+- **Type:** `character_full_body`
+- **Source ID:** `CH-03`
+- **Suggested file:** `ref_ch03_fullbody.png`
+
+## Prompt
+
+[STYLE-GOTHIC-EU-01] [CH-03:RISING] full body turnaround, non-corporeal revenant, no legs mist plume 55cm 5-7 tendrils, rusted breastplate split 9 ribs visible, steel jaw plate hinged, empty sockets P12 pinpricks, broken circlet, tabard VERDIGRIS sigil erased, right hand skeletal left hand rusted plate, CRYPTINK background, hovers 0.10m
+
+## Negative Prompt
+
+legs, feet, walking, jawbone, teeth, eyeballs, weapon, wings, tail, extra arms, second face, fire, cast shadow, ground contact
+
+## Notes
+
+Hard locks: no legs, no mandible, no eyes, 5 digits, hovers

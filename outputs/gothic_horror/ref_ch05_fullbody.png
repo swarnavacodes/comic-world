@@ -1,0 +1,18 @@
+# Hollow full body reference
+
+- **Asset ID:** `REF-CH-05-FB`
+- **Type:** `character_full_body`
+- **Source ID:** `CH-05`
+- **Suggested file:** `ref_ch05_fullbody.png`
+
+## Prompt
+
+[STYLE-GOTHIC-EU-01] [CH-05:HOLLOW-SHOWING] full body turnaround, mirror double of Aldric but gaunt 48kg, ribs 7-10 countable, skin VELLUM with P04 vascular tracery, no eyes smooth skin over sockets, mouth sewn shut 7 black stitches X-pattern, hair dry lank #3A342E, armour P03 zero specular, surcoat desaturated #3A1418, empty baldric, P01 VOID background
+
+## Negative Prompt
+
+eyes, open mouth, colour, specular, sword, crypt reflection, normal weight, healthy skin
+
+## Notes
+
+Exists only inside PRP-04. Zero specular. Mirrors Aldric inverted 0.4s lag.

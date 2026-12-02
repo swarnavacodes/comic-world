@@ -1,0 +1,18 @@
+# Crypt of Saint-Cendre master reference
+
+- **Asset ID:** `REF-ENV-01`
+- **Type:** `environment`
+- **Source ID:** `ENV-01`
+- **Suggested file:** `ref_env01_crypt.png`
+
+## Prompt
+
+[STYLE-GOTHIC-EU-01] [ENV-01] master establishing shot, Late Gothic crypt c.1450 Burgundian, pointed arches, chipped voussoirs, iron coffin centre compass rose, altar apse three steps chipped corner, mirror niche west, sealed door NW, stair south, vault lost to CRYPTINK, LIGHT-01 corona, LIGHT-02 votives, LIGHT-03 candelabra, LIGHT-04 moon shaft, mist 0.2-0.6m
+
+## Negative Prompt
+
+vault drawn, dry stone, modern materials, electric light, more than 5 light sources, bright colours
+
+## Notes
+
+Master environment reference for all crypt panels

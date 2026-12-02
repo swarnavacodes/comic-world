@@ -1,0 +1,18 @@
+# The Figure Face States
+
+- **Asset ID:** `CHAR-FIG-00_FE`
+- **Type:** `character_face`
+- **Source ID:** `CHAR-FIG-00`
+- **Suggested file:** `CHAR-FIG-00_FACE.png`
+
+## Prompt
+
+Sketchbook ink-wash naturalism, The Figure face states FACE-0 withheld, FACE-A older Arjun, FACE-B villager, FACE-C merged, beard distinction, glasses scratch, 6 mm diastema, no blending except FACE-C.
+
+## Negative Prompt
+
+photorealism, 3D render, anime/manga eye, chibi, cel shading, neon, gradient airbrush, lens flare, glow/bloom, double shadows, opaque white paint, texture overlay, halftone dots, watermark, signature, logo, text other than sanctioned signage/notebook, extra fingers, modern devices, plastic packaging, branded clothing, Western medical machinery.
+
+## Notes
+
+Locked face state sheet.

@@ -1,0 +1,18 @@
+# Lead Pilgrim Badge reference
+
+- **Asset ID:** `REF-PRP-09`
+- **Type:** `prop`
+- **Source ID:** `PRP-09`
+- **Suggested file:** `ref_prp09_badge.png`
+
+## Prompt
+
+[STYLE-GOTHIC-EU-01] [PRP-09] lead disc 4cm P07 P02 oxidation embossed shell one hole boot lace, states: WORN right ankle, CRACKED single fracture shell P3, DROPPED
+
+## Negative Prompt
+
+gold, silver, clean, no oxidation, different symbol
+
+## Notes
+
+Right ankle boot lace. Crack through shell Panel 3.

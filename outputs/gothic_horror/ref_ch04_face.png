@@ -1,0 +1,18 @@
+# Choir hood interior reference
+
+- **Asset ID:** `REF-CH-04-FACE`
+- **Type:** `character_face`
+- **Source ID:** `CH-04`
+- **Suggested file:** `ref_ch04_face.png`
+
+## Prompt
+
+[STYLE-GOTHIC-EU-01] [CH-04] hood interior closeup: VOID flat P01, single 2mm P12 pinprick, CANTOR-MOUTHS-OPEN widens 2cm pinprick brightens
+
+## Negative Prompt
+
+facial features, eyes, mouth, nose, individuality
+
+## Notes
+
+Hood interior only - never face

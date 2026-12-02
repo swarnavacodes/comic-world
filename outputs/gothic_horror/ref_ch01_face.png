@@ -1,0 +1,18 @@
+# Aldric face expressions
+
+- **Asset ID:** `REF-CH-01-FACE`
+- **Type:** `character_face`
+- **Source ID:** `CH-01`
+- **Suggested file:** `ref_ch01_face.png`
+
+## Prompt
+
+[STYLE-GOTHIC-EU-01] [CH-01] face closeup set: BASE neutral dread, EYE-FLARE P12 pinpoints no pupil, BLOODSPATTER right side, TEAR-TRACKS P10 spec, SWINGING rage, KNEELING resignation
+
+## Negative Prompt
+
+helmet, glowing veins, horns, pure black eyes, youthful appearance
+
+## Notes
+
+All allowed facial variations

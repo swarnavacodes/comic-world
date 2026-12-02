@@ -1,0 +1,18 @@
+# Iron Coffin reference
+
+- **Asset ID:** `REF-PRP-02`
+- **Type:** `prop`
+- **Source ID:** `PRP-02`
+- **Suggested file:** `ref_prp02_coffin.png`
+
+## Prompt
+
+[STYLE-GOTHIC-EU-01] [PRP-02] iron coffin 2.1x0.75x0.6m hammered P02/P03, six strap hinges, effigy face chiselled blank oval, VERDIGRIS velvet interior, water pool 1cm, states: SEALED, AJAR 3cm west, FINGER 7cm visible, BREACHED lid floor, EMPTY
+
+## Negative Prompt
+
+face on effigy, clean interior, dry, gold decoration
+
+## Notes
+
+Lid offset direction critical (west). Finger state specific.

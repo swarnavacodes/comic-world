@@ -1,0 +1,18 @@
+# Lady Elowen full body reference
+
+- **Asset ID:** `REF-CH-02-FB`
+- **Type:** `character_full_body`
+- **Source ID:** `CH-02`
+- **Suggested file:** `ref_ch02_fullbody.png`
+
+## Prompt
+
+[STYLE-GOTHIC-EU-01] [CH-02:VEIL-UP,STAFF-GROUNDED] full body turnaround, charcoal wool gown 128 gores, bell sleeves, widow's veil up, silver reliquary chain, four silver rings left hand, silver staff in left hand, CRYPTINK background
+
+## Negative Prompt
+
+youthful appearance, hood, crown, bare arms, black eyes, glowing eyes, staff in right hand, shoes visible
+
+## Notes
+
+Base state with veil up
